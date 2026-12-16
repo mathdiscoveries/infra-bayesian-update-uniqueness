@@ -1,0 +1,1025 @@
+{
+  "schema_version": 2,
+  "target": "InfraBayesianUpdateUniqueness",
+  "sources_sha256": "d6cc1106699847135f38707ad76be3f9cb2d3bb617425b2415948bddaae8e0aa",
+  "external_hypotheses": [],
+  "open_problems": [],
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "econ-finance",
+  "scope": {
+    "axiom_reports": 113,
+    "specification_definitions": 0,
+    "compared_theorems": 18,
+    "supporting": 95,
+    "note": "All 113 axiom reports match Verify and the imported public theorem list. The 31 modeled definitions are checked separately. axioms_out_sha256 = e905991b57825916e8db851118dc54bec0730bc5e75c2a9a9f57a8f14d8064cf"
+  },
+  "domain_model_checks": [
+    {
+      "decl": "InfraBayesianUpdateUniqueness.AMeasure",
+      "discipline": "econ-finance",
+      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Unconstrained real weights and one real offset form the ambient pair. Nonnegativity belongs to BasicInfra. For positive mass λ, m = λp with p a probability, and zero mass is allowed."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.BasicInfra",
+      "discipline": "econ-finance",
+      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "r > 0, nonnegative coordinates and offsets, minimum bias zero and minimum row scale one. The two minima can use different indices. The envelope over the convex hull is unchanged."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.DecisionProblem",
+      "discipline": "econ-finance",
+      "canonical_reference": "L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Each state gets one label, every act has a utility in [0,1] at every state, and m > 0. Nonempty fibers follow in claims from positive width or mass."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.DecisionProblem.event",
+      "discipline": "econ-finance",
+      "canonical_reference": "L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Filtering all states by equality to j gives exactly the fiber of the signal. Fibers are disjoint and exhaustive."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.DecisionProblem.policyPayoff",
+      "discipline": "econ-finance",
+      "canonical_reference": "L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "At state i the policy selects by cell(i) and utility is read at i. No state observation beyond its label enters the choice."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.IsCondOpt",
+      "discipline": "econ-finance",
+      "canonical_reference": "L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts. X. Cheng (2021), Relative Maximum Likelihood Updating of Ambiguous Beliefs, Journal of Mathematical Economics, doi:10.1016/j.jmateco.2021.102587, §§2.2-2.3 of arXiv:1911.02678v6.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Positive widths are explicit. For every cell and every listed act its updated value is at most the selected value. This permits ties."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.IsCrisp",
+      "discipline": "econ-finance",
+      "canonical_reference": "P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "All offsets vanish and every mass is one. Together with nonnegativity this gives a finite family of priors."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.IsUnitScale",
+      "discipline": "econ-finance",
+      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Each mass plus bias equals one. An offset can be positive. The maximum equals one iff all do since the minimum is one."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.Represents",
+      "discipline": "econ-finance",
+      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "All unit-cube gambles are tested on the same states. Row counts may differ. Neither equality of lists nor equality outside the cube is required."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.SeqUpdate",
+      "discipline": "econ-finance",
+      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The only constructors are nil (identity) and snoc (prefix by castSucc, then last at positive current width). Same g, n, r throughout. No intersection identity is assumed."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.StrictCondPref",
+      "discipline": "econ-finance",
+      "canonical_reference": "L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts. X. Cheng (2021), Relative Maximum Likelihood Updating of Ambiguous Beliefs, Journal of Mathematical Economics, doi:10.1016/j.jmateco.2021.102587, §§2.2-2.3 of arXiv:1911.02678v6.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Every distinct act index must have strictly smaller updated value in each cell. Duplicate best utilities at different indices rule out strictness."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.V_alpha",
+      "discipline": "econ-finance",
+      "canonical_reference": "L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts. Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6).",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The original envelope evaluates the realized policy payoff. Padding can affect selection and is absent from this function."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.V_blind",
+      "discipline": "econ-finance",
+      "canonical_reference": "L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts. Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6).",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The maximum ranges over single listed acts, equivalently constant policies. No randomization or cellwise reoptimization enters."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.V_ex",
+      "discipline": "econ-finance",
+      "canonical_reference": "L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts. Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6).",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The maximum ranges over the entire function space of deterministic policies. A constant choice witnesses nonemptiness."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.condExp",
+      "discipline": "econ-finance",
+      "canonical_reference": "P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7. X. Cheng (2021), Relative Maximum Likelihood Updating of Ambiguous Beliefs, Journal of Mathematical Economics, doi:10.1016/j.jmateco.2021.102587, §§2.2-2.3 of arXiv:1911.02678v6.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Weighted sum on the event divided by event mass, ignoring bias. C3 uses only probability rows of strictly positive event mass."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.eval",
+      "discipline": "econ-finance",
+      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "This specializes the finite lower envelope to the stored rows with their nonemptiness proof. It accepts any real gamble."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.evalRow",
+      "discipline": "econ-finance",
+      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The affine functional adds b exactly once outside the weighted sum."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.evalRows",
+      "discipline": "econ-finance",
+      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The minimum over all Fin r indices is attained since r > 0, including when some rows repeat."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.eventMass",
+      "discipline": "econ-finance",
+      "canonical_reference": "P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The sum restricts weights to the event. No offset is added. This is an event probability on crisp rows."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.gbrEval",
+      "discipline": "econ-finance",
+      "canonical_reference": "P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7. X. Cheng (2021), Relative Maximum Likelihood Updating of Ambiguous Beliefs, Journal of Mathematical Economics, doi:10.1016/j.jmateco.2021.102587, §§2.2-2.3 of arXiv:1911.02678v6.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The minimum of all conditional expectations agrees with generalized Bayes on C3’s positive lower probability domain."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.glue",
+      "discipline": "econ-finance",
+      "canonical_reference": "L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Pointwise pasting takes f on E and g off E, including the two extreme events."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.interEvents",
+      "discipline": "econ-finance",
+      "canonical_reference": "L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Universal membership over Fin t is intersection. At t = 0 this predicate holds for every state."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.lowerEventProb",
+      "discipline": "econ-finance",
+      "canonical_reference": "P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Minimum mass over all indices, a lower probability in the crisp scope of C15. This operation ignores offsets."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.mluEval",
+      "discipline": "econ-finance",
+      "canonical_reference": "I. Gilboa and D. Schmeidler (1993), Updating Ambiguous Beliefs, Journal of Economic Theory, doi:10.1006/jeth.1993.1003. X. Cheng (2021), Relative Maximum Likelihood Updating of Ambiguous Beliefs, Journal of Mathematical Economics, doi:10.1016/j.jmateco.2021.102587, §§2.2-2.3 of arXiv:1911.02678v6.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Filter by equality to the largest cell mass and minimize conditional value over all ties. Finite nonemptiness ensures an attained maximum."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.rowMass",
+      "discipline": "econ-finance",
+      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Sum of all weights is the scale factor λ in m = λp, independent of b."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.rowScale",
+      "discipline": "econ-finance",
+      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Value at the constant one is mass plus b. This report uses scale for that sum, distinguished from λ."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.update",
+      "discipline": "econ-finance",
+      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "A proof D > 0 is mandatory. The structure retains all row indices and supplies both nonnegativities and both endpoint laws."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.updateRows",
+      "discipline": "econ-finance",
+      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Restrict weights to E and divide by D. Add the complement contribution to each bias, subtract the common lower baseline and divide by D. This raw map has a guarded mathematical use."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.updateWidth",
+      "discipline": "econ-finance",
+      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Upper glued endpoint evaluation minus lower glued endpoint evaluation at fixed g. Different rows may minimize the two terms."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.upperEventProb",
+      "discipline": "econ-finance",
+      "canonical_reference": "P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Maximum row mass on the event. It is a probability bound for crisp families, and the likelihood cutoff in C3."
+    },
+    {
+      "decl": "InfraBayesianUpdateUniqueness.upperScale",
+      "discipline": "econ-finance",
+      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Maximum row value at one is representation dependent. Redundant rows count even when the envelope on the cube is unchanged."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "claim_id": "C1",
+      "is_main": true,
+      "informal_statement": "For every integer `k >= 2`, real `alpha in [0, 1]`, crisp finite basic infradistribution `h`, finite `k`-cell decision problem `dp` (finite nonempty action menu, `[0, 1]` utilities) with positive update width `D(h, E_j, alpha) > 0` in every cell `j`, and weakly conditionally optimal deterministic policy `pi`, `V_ex h dp - V_alpha h dp pi <= max (1 - alpha) (1 - 1 / k)`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper",
+      "lean_statement_sha256": "aeae58f1bfa50dae05727170ea288fea22d3efb8b7fe3ec73c420385c4ecc647",
+      "nonvacuous_witness": "InfraBayesianUpdateUniqueness.Sanity.crisp_dynamic_inconsistency_upper_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "All crisp h and bounded menus, α in [0,1], each D_j > 0, arbitrary weakly optimal π. X − P ≤ R includes ties and both endpoints."
+    },
+    {
+      "id": "C2",
+      "claim_id": "C2",
+      "is_main": true,
+      "informal_statement": "For every integer `k >= 2`, real `alpha in [0, 1]`, and `epsilon > 0`, there exist a finite state space, crisp infradistribution `h`, finite `k`-cell decision problem `dp` with positive update width in every cell, and deterministic policy `pi` satisfying strict conditional preference among listed acts such that `V_blind h dp - V_alpha h dp pi >= max (1 - alpha) (1 - 1 / k) - epsilon`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp",
+      "lean_statement_sha256": "7898004a945713a4c9a63d76e6fd03c2dc0dc2c46322e9650260352d68f58fad",
+      "nonvacuous_witness": "InfraBayesianUpdateUniqueness.Sanity.crisp_dynamic_inconsistency_sharp_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For each α in [0,1] and ε > 0, n,r,m,h,dp,positive widths and π are existential. Crispness and strict choice hold on that same instance with B − P ≥ R − ε."
+    },
+    {
+      "id": "C3",
+      "claim_id": "C3",
+      "is_main": true,
+      "informal_statement": "For every integer `k >= 2` and `epsilon > 0`, there exist a finite state space, crisp credal set `h`, finite `k`-cell decision problem `dp` with strictly positive cell mass `m_q(E_j) > 0` for every row `q` and every cell `j`, and deterministic policy `pi` that is strictly conditionally preferred among listed acts in every cell under both Walley's Generalized Bayes Rule (`gbrEval`) and Gilboa-Schmeidler's Maximum Likelihood Updating (`mluEval`), such that `V_blind h dp - V_alpha h dp pi >= 1 - epsilon`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse",
+      "lean_statement_sha256": "d790132bcb433f7e179609a2c5d336de6483fd7618f81cdb124018e720c4a106",
+      "nonvacuous_witness": "InfraBayesianUpdateUniqueness.Sanity.gbr_and_mlu_total_collapse_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For each ε > 0 one crisp family, problem and policy work simultaneously. Every row has positive mass in every cell, and both rules strictly rank π(j) above every other index there. B − P ≥ 1 − ε uses no padding."
+    },
+    {
+      "id": "C4",
+      "claim_id": "C4",
+      "is_main": true,
+      "informal_statement": "For every integer `k >= 2`, reals `alpha in [0, 1]` and `L >= 1`, finite basic infradistributions `h` and `h'` with `Represents h' h` and `upperScale h' <= L`, finite `k`-cell decision problem `dp` with positive update width in every cell, and weakly conditionally optimal deterministic policy `pi`, `V_ex h dp - V_alpha h dp pi <= min 1 (max ((k * (1 - alpha) + alpha * (k - 1) * (L - 1)) / (k - (k - 1) * alpha)) (((k - 1) / k) * L))`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.unified_scaleL_upper",
+      "lean_statement_sha256": "8ef2f0e7d269f84c74847c1e5f0f1300798b910676807202a43dc13d3f39d6c9",
+      "nonvacuous_witness": "InfraBayesianUpdateUniqueness.Sanity.unified_scaleL_upper_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For all α in [0,1], L ≥ 1, h and any representative h′, the cap S(h′) ≤ L is on the representative. Positive widths and weak optimality are on h, as is X − P ≤ T."
+    },
+    {
+      "id": "C5",
+      "claim_id": "C5",
+      "is_main": true,
+      "informal_statement": "For every integer `k >= 2`, reals `alpha in [0, 1]` and `L >= 1`, and `epsilon > 0`, there exist a finite state space, finite basic infradistribution `h` with `upperScale h <= L`, finite `k`-cell decision problem `dp` with positive update width in every cell, and deterministic policy `pi` satisfying strict conditional preference among listed acts such that `V_blind h dp - V_alpha h dp pi >= min 1 (max ((k * (1 - alpha) + alpha * (k - 1) * (L - 1)) / (k - (k - 1) * alpha)) (((k - 1) / k) * L)) - epsilon`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.unified_scaleL_sharp",
+      "lean_statement_sha256": "65ddb595b642af009db2090b393f13be2e58c025e8772321a854188ad44bda0c",
+      "nonvacuous_witness": "InfraBayesianUpdateUniqueness.Sanity.unified_scaleL_sharp_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For all α in [0,1], L ≥ 1 and ε > 0 there is an h itself satisfying S(h) ≤ L, with positive widths, strict choice and B − P ≥ T − ε. The cap is inside the ε approximation."
+    },
+    {
+      "id": "C6",
+      "claim_id": "C6",
+      "is_main": true,
+      "informal_statement": "For every integer `k >= 2` and `alpha in [0, 1]`, the `L = 1` specialization yields exact worst-case bound `max ((k * (1 - alpha)) / (k - (k - 1) * alpha)) (1 - 1 / k)` over all unit-scale basic infradistributions and finite deterministic decision problems (both upper bound over arbitrary representations of unit-scale functionals and strict-preference sharpness within `epsilon`), with exact critical threshold `alpha^*_basic = k / (2k - 1)` and strict crisp-vs-unit-scale separation for all `alpha in (0, k / (2k - 1))`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.unitScale_basic_bound",
+      "lean_statement_sha256": "7d2d1f24b6174f833864ca568c3d9cef2c04d4ce516cbad7292b08edff543da1",
+      "nonvacuous_witness": "InfraBayesianUpdateUniqueness.Sanity.unitScale_basic_bound_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For α in [0,1], a unit-scale representative suffices for the weak X bound. The strict ε witnesses themselves have unit scale and use B. Both use positive cell widths. The bound is max(A₁,1 − 1/K), with the branch comparison iff α ≤ c and strict excess over R for 0 < α < c."
+    },
+    {
+      "id": "C7",
+      "claim_id": "C7",
+      "is_main": true,
+      "informal_statement": "For every integer `k >= 2` and `alpha in (0, k / (2k - 1)]`, there exist a unit-scale basic infradistribution `h`, a finite `k`-cell decision problem `dp` containing a constant-1 act, positive update widths in every cell, and a weakly conditionally optimal deterministic policy `pi` with `V_blind h dp = 1` and exact loss `V_blind h dp - V_alpha h dp pi = (k * (1 - alpha)) / (k - (k - 1) * alpha)`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment",
+      "lean_statement_sha256": "23517b9921e32e837499f8a3a374f2b77ae4d18ca93ce34ad0a6762be71c3d0e",
+      "nonvacuous_witness": "InfraBayesianUpdateUniqueness.Sanity.weak_pref_constant_one_abandonment_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For 0 < α ≤ c, the unit-scale witness includes positive widths and a named act a₀ quantified inside the existential with utility one in every state. Weak choice, B = 1 and B − P = A₁ are exact. No cellwise exclusion of a₀ is claimed."
+    },
+    {
+      "id": "C8",
+      "claim_id": "C8",
+      "is_main": true,
+      "informal_statement": "At `alpha = 0`, for every integer `k >= 2`, finite basic infradistribution `h`, finite `k`-cell decision problem `dp` containing a constant-1 act with positive update widths `D_j = D(h, E_j, 0) > 0` in every cell, and weakly conditionally optimal deterministic policy `pi`, `sum_j D_j <= k * V_alpha h dp pi` and strictly `V_ex h dp - V_alpha h dp pi < 1`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.alpha_zero_nonattainment",
+      "lean_statement_sha256": "4ad43b791fa4f88f6cee472eb5803246a58b7a287287b0eb1995af27c91ff181",
+      "nonvacuous_witness": "InfraBayesianUpdateUniqueness.Sanity.alpha_zero_nonattainment_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "At zero, any h, positive widths, constant-one act and weak optimum give both Σ_j D_j ≤ KP and X − P < 1. Passing a particular act and its proof universally is equivalent here to assuming such an act exists."
+    },
+    {
+      "id": "C9",
+      "claim_id": "C9",
+      "is_main": true,
+      "informal_statement": "For every integer `k >= 2` and `L >= 1`, at `alpha = 1` the exact worst-case dynamic inconsistency over scale-`L` basic infradistributions and finite deterministic decision problems is `min 1 (((k - 1) / k) * L)` (both upper bound and strict-preference sharpness), hitting total collapse (`= 1`) if and only if `L >= k / (k - 1)`. Moreover, for every `1 <= L < k / (k - 1)`, the branch crossing of the unified `(alpha, L, k)` formula occurs at `alpha^*_basic = k / (2k - 1)` independently of `L`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold",
+      "lean_statement_sha256": "bedf8066aa2c3338d7ed948574b413431cfeb3ec77ff3eb9060fc808064f456e",
+      "nonvacuous_witness": "InfraBayesianUpdateUniqueness.Sanity.kosoy_scaleL_collapse_threshold_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For L ≥ 1 and padding one the weak X bound uses a capped representative. Strict B examples within every ε have S(h) ≤ L. Both require positive widths. min(1,B_L) = 1 iff L ≥ K/(K−1). Only below this threshold does the statement require B_L ≤ A_L iff α ≤ c throughout [0,1]."
+    },
+    {
+      "id": "C10",
+      "claim_id": "C10",
+      "is_main": false,
+      "informal_statement": "For every finite basic infradistribution `h`, event `E`, and real continuation `g : Fin n -> R` with `D(h, E, g) > 0`, every row of `updateRows h E g` has nonnegative weights and nonnegative offset, the pushed-forward family satisfies `h'(0) = 0` and `h'(1) = 1`, and for every real test gamble `f : Fin n -> R`, `eval (update h E g hD) f = (eval h (glue E f g) - eval h (glue E 0 g)) / D(h, E, g)`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.update_preserves_basic_infra",
+      "lean_statement_sha256": "0d7cb0e6917268c1d62c451493c74de82c3f6e9aa05ce82122bebd55a9457e74",
+      "nonvacuous_witness": "InfraBayesianUpdateUniqueness.Sanity.update_preserves_basic_infra_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Every real g with D > 0 gives nonnegative weights and offsets and raw minima 0,1. For every real f the updated value is the glued evaluation less its zero baseline, divided by D. No range guard is added."
+    },
+    {
+      "id": "C11",
+      "claim_id": "C11",
+      "is_main": false,
+      "informal_statement": "For every finite basic infradistribution `h`, events `E_1, E_2`, and unit-range continuation `g : Fin n -> [0, 1]`, `0 <= D(h, E_1 cap E_2, g) <= min (D(h, E_1, g)) (D(h, E_2, g))`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.updateWidth_inter_le_min",
+      "lean_statement_sha256": "d38cb2113b6403fc78b094faede3c8a375a4ff72e659510b7bbe55cb19488cb9",
+      "nonvacuous_witness": "InfraBayesianUpdateUniqueness.Sanity.updateWidth_inter_le_min_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "All pairs of events and unit-range g, with 0 ≤ D₁₂ ≤ min(D₁,D₂). No width positivity is required, so disjoint events are included."
+    },
+    {
+      "id": "C12",
+      "claim_id": "C12",
+      "is_main": false,
+      "informal_statement": "For every finite basic infradistribution `h`, events `E_1, E_2`, and real continuation `g : Fin n -> R` with `D(h, E_1, g) > 0`, `D(h|_{E_1}^(g), E_2, g) = D(h, E_1 cap E_2, g) / D(h, E_1, g)`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.updateWidth_compose",
+      "lean_statement_sha256": "610827766aabfedad39cf843828a33c88ac8a262ecb1749ae2ae55788037b2bf",
+      "nonvacuous_witness": "InfraBayesianUpdateUniqueness.Sanity.updateWidth_compose_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For every real g only D₁ must be positive. The second width after the first update is D₁₂/D₁, even when the numerator is zero."
+    },
+    {
+      "id": "C13",
+      "claim_id": "C13",
+      "is_main": true,
+      "informal_statement": "For every finite basic infradistribution `h`, events `E_1, E_2`, and fixed unit-range continuation `g : Fin n -> [0, 1]` with positive intersection width `D(h, E_1 cap E_2, g) > 0`, both sequential updates `(h|_{E_1}^(g))|_{E_2}^(g)` and `(h|_{E_2}^(g))|_{E_1}^(g)` are well-defined with positive intermediate widths and coincide identically with `h|_{E_1 cap E_2}^(g)` both at the indexed row level and functionally on every real test gamble `f : Fin n -> R`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.update_commutes_rows_and_eval",
+      "lean_statement_sha256": "c1ba4966a6087726194e63f9f097a2eb5ebd7352aa073ff8e8db7c1e3e565d4d",
+      "nonvacuous_witness": "InfraBayesianUpdateUniqueness.Sanity.update_commutes_rows_and_eval_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For unit-range g and D₁₂ > 0, both starting and both subsequent width proofs are outputs. Both orders agree with the intersection update as indexed row functions and on every real gamble."
+    },
+    {
+      "id": "C14",
+      "claim_id": "C14",
+      "is_main": false,
+      "informal_statement": "For every integer `t >= 0`, finite basic infradistribution `h`, `t`-step event history `F : Fin t -> Finset (Fin n)`, and fixed unit-range continuation `g : Fin n -> [0, 1]`: (1) every valid sequential run `SeqUpdate g h F h_seq` has positive intersection width `D(h, cap_s F_s, g) > 0` and coincides identically with `update h (interEvents F) g hD` at both the indexed row level and functionally on every real test gamble `f : Fin n -> R`; (2) conversely, whenever `D(h, cap_s F_s, g) > 0`, there exists a valid sequential run `SeqUpdate g h F h_seq` (with positive update width at every step, and identity at `t = 0`) coinciding identically with `update h (interEvents F) g hD`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.seqUpdate_eq_interEvents",
+      "lean_statement_sha256": "7208fc183302b94fffe66cc7ec43bb1f4d7d393846d80d649c2448621e46f476",
+      "nonvacuous_witness": "InfraBayesianUpdateUniqueness.Sanity.seqUpdate_eq_interEvents_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "All natural t including zero, any history and a fixed unit-range g. Every reachable endpoint yields D_I > 0 and equals the intersection update. Conversely each such positivity proof gives a reachable endpoint. Both directions include structure equality, row equality and evaluation on all real gambles."
+    },
+    {
+      "id": "C15",
+      "claim_id": "C15",
+      "is_main": true,
+      "informal_statement": "For every crisp infradistribution `h`, event `F`, and `alpha in [0, 1]` with `D(h, F, alpha) > 0`: (1) `D(h, F, alpha) = (1 - alpha) * P_under(F) + alpha * P_bar(F)`; (2) `upperScale (h|_F^(alpha)) = L'(F, alpha) := P_bar(F) / ((1 - alpha) * P_under(F) + alpha * P_bar(F)) >= 1`, and if `alpha > 0` then `L'(F, alpha) <= 1 / alpha`; (3) if `alpha > 0`, then for all `t in [0, alpha]`, `eval (h|_F^(alpha)) (const t) = L'(F, alpha) * t`, and every finite representation `h'` of `h|_F^(alpha)` on `[0, 1]^n` satisfies `L'(F, alpha) <= upperScale h'`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic",
+      "lean_statement_sha256": "3475296c5ee687804bdc27a9ccf344fe9e47787c6943de6a6e08a2f9463eff46",
+      "nonvacuous_witness": "InfraBayesianUpdateUniqueness.Sanity.crisp_update_scale_evolution_and_intrinsic_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "All crisp starts, events and α in [0,1] with D > 0 give D = (1−α)p + αq and S = q/D ≥ 1 for minimum and maximum masses p,q. Only for α > 0 are S ≤ 1/α, H_updated(t) = St for every constant t in [0,α], and S ≤ S(h′) for every cube representative asserted."
+    },
+    {
+      "id": "C16",
+      "claim_id": "C16",
+      "is_main": true,
+      "informal_statement": "At `alpha = 0`: (1) there exist a 2-state, 2-row crisp infradistribution `h` and singleton event `F` (`|F| = 1`) with `D(h, F, 0) > 0` whose pushed-forward scale is `upperScale (h|_F^(0)) = 9`, while a 2-state, 1-row unit-scale `h'` (`upperScale h' = 1`) represents `h|_F^(0)`; (2) there exist a 3-state, 2-row crisp infradistribution `h` and 2-state event `F` (`|F| = 2`) with `D(h, F, 0) > 0` whose pushed-forward scale is `3` and every finite representation `h'` of `h|_F^(0)` on `[0, 1]^3` satisfies `3 <= upperScale h'`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.alpha_zero_scale_drop_and_attainment",
+      "lean_statement_sha256": "7aa39aa21c46b7203473f75aff9908e2d247da8f6f77d7dd236e8e7bad874ec0",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Two separate existentials at zero, each with crispness and positive width. Sizes (n,r,card F) = (2,2,1) give pushed scale 9 with a one-row scale-1 representative. Sizes (3,2,2) give pushed scale 3 and every representative has scale ≥ 3."
+    },
+    {
+      "id": "C17",
+      "claim_id": "C17",
+      "is_main": true,
+      "informal_statement": "For every integer `k >= 2`, `t >= 1`, and `alpha in (0, 1]`: (1) for every crisp infradistribution `h`, `t`-step event history `F`, and valid sequential run `SeqUpdate (const alpha) h F h'`, every row `(m', b')` of `h'` satisfies the conservation law `alpha * m'(Omega) + b' = alpha * upperScale h' <= 1`; (2) for every subsequent finite `k`-cell decision problem `dp` with positive update widths under `h'` and weakly conditionally optimal deterministic policy `pi`, `V_ex h' dp - V_alpha h' dp pi <= min 1 ((k - 1) / (k * alpha))`; (3) for every `epsilon > 0`, there exist a finite state space, crisp infradistribution `h`, `t`-step event history `F`, valid sequential run `SeqUpdate (const alpha) h F h'`, finite `k`-cell decision problem `dp` with positive update widths under `h'`, and strictly conditionally preferred deterministic policy `pi` among listed acts under `h'` achieving `V_blind h' dp - V_alpha h' dp pi >= min 1 ((k - 1) / (k * alpha)) - epsilon`.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency",
+      "lean_statement_sha256": "e010326d962a4e557aa23d7338d174f7b5f117182db52f62851f763bf4fdf534",
+      "nonvacuous_witness": "InfraBayesianUpdateUniqueness.Sanity.post_update_conservation_and_inconsistency_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For every t ≥ 1 and 0 < α ≤ 1, every run from a crisp start has α mass + bias = αS ≤ 1 in each final row. Weak X − P ≤ min(1,(K−1)/(Kα)) holds at the endpoint. Each ε > 0 admits an actual length-t run and strict B − P within ε from below. Cell widths in both policy clauses are positive at the endpoint."
+    },
+    {
+      "id": "C18",
+      "claim_id": "C18",
+      "is_main": true,
+      "informal_statement": "(1) On every finite state space of size `n >= 2`, `g = 1` is the unique unit-range continuation `g : Fin n -> [0, 1]` under which the unit-scale class `IsUnitScale` is closed under all well-defined updates. (2) On every finite state space of size `n >= 2`, `g = 1` is likewise the unique unit-range continuation under which intrinsic unit-scale (`exists h', Represents h' (update h E g hD) and IsUnitScale h'`) is closed under all well-defined updates. (3) Among constant continuations `alpha in [0, 1]`, `alpha = 1` is the unique value simultaneously closing `IsUnitScale` under arbitrary updates, eliminating the crisp-vs-unit-scale separation for all `k >= 2`, and preserving the time-uniform `1 - 1 / k` dynamic-inconsistency bound across all `t >= 0` valid sequential updates (`SeqUpdate`) starting from any unit-scale basic infradistribution for all finite `k`-cell deterministic decision problems with positive cell widths.",
+      "lean_theorem": "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness",
+      "lean_statement_sha256": "8cdbd423c4024ada6a71738055b4725ae7c5628d6d2c6459ccfc394c34f320c1",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Two separate biconditionals each bind n ≥ 2 and every unit-range g, with all unit-scale inputs and positive-width events. The second permits any new row count and requires a unit-scale representative. For α in [0,1], α = 1 iff all three hold jointly: closure for all sizes, equality of the sharp formulas for every k ≥ 2, and X − P ≤ 1 − 1/K for every weak optimum with positive endpoint widths after every valid run from unit scale, including t = 0."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "file": "Challenge.lean",
+      "line": 452,
+      "kind": "nat_truncating_sub",
+      "declaration": "InfraBayesianUpdateUniqueness.alpha_zero_nonattainment",
+      "snippet": "V_ex h dp - V_alpha h dp π < 1",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "X and P both return real values, so their difference is signed."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 309,
+      "kind": "division_operator",
+      "declaration": "InfraBayesianUpdateUniqueness.condExp",
+      "snippet": "(∑ i ∈ E, μ.m i * f i) / eventMass μ E",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static"
+      ],
+      "justification": "C3 requires every row-cell mass positive. Zero would give zero in this total helper and is excluded from both conditional rules there."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 352,
+      "kind": "division_operator",
+      "declaration": "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp",
+      "snippet": "max (1 - α) (1 - 1 / (k : ℝ)) - ε ≤ V_blind h dp - V_alpha h dp π",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static"
+      ],
+      "justification": "The divisor is the real cast K ≥ 2, also at α = 0 or 1."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 352,
+      "kind": "nat_truncating_sub",
+      "declaration": "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp",
+      "snippet": "max (1 - α) (1 - 1 / (k : ℝ)) - ε ≤ V_blind h dp - V_alpha h dp π",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "Both branches, the ε decrement and B − P are real. A negative lower target remains negative."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 340,
+      "kind": "division_operator",
+      "declaration": "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper",
+      "snippet": "V_ex h dp - V_alpha h dp π ≤ max (1 - α) (1 - 1 / (k : ℝ))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static"
+      ],
+      "justification": "The reciprocal uses the real cast K ≥ 2."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 340,
+      "kind": "nat_truncating_sub",
+      "declaration": "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper",
+      "snippet": "V_ex h dp - V_alpha h dp π ≤ max (1 - α) (1 - 1 / (k : ℝ))",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The two complements and X − P are real differences."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 562,
+      "kind": "division_operator",
+      "declaration": "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic",
+      "snippet": "upperEventProb h F / ((1 - α) * lowerEventProb h F + α * upperEventProb h F) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static"
+      ],
+      "justification": "The mixture denominator equals D > 0 by the first conjunct. The separate reciprocal 1/α occurs only under α > 0."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 560,
+      "kind": "nat_truncating_sub",
+      "declaration": "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic",
+      "snippet": "(1 - α) * lowerEventProb h F + α * upperEventProb h F ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The coefficient 1 − α subtracts a real scalar from real one."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 367,
+      "kind": "nat_truncating_sub",
+      "declaration": "InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse",
+      "snippet": "1 - ε ≤ V_blind h dp - V_alpha h dp π",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "Both 1 − ε and B − P are real, even for ε > 1."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 644,
+      "kind": "division_operator",
+      "declaration": "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness",
+      "snippet": "max (((k : ℝ) * (1 - α)) / ((k : ℝ) - ((k : ℝ) - 1) * α)) (1 - 1 / (k : ℝ)) =",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static"
+      ],
+      "justification": "Each relevant clause has K ≥ 2. In the formula clause Q ≥ 1 since α ≤ 1. The time bound uses only K."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 644,
+      "kind": "nat_truncating_sub",
+      "declaration": "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness",
+      "snippet": "max (((k : ℝ) * (1 - α)) / ((k : ℝ) - ((k : ℝ) - 1) * α)) (1 - 1 / (k : ℝ)) =",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "K is cast before subtracting one. Complements and the final payoff gap are real."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 465,
+      "kind": "division_operator",
+      "declaration": "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold",
+      "snippet": "V_ex h dp - V_alpha h dp π ≤ min 1 ((((k : ℝ) - 1) / (k : ℝ)) * L)) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static"
+      ],
+      "justification": "K ≥ 2 gives K − 1 ≥ 1 and 2K − 1 ≥ 3. The crossing quantifier imposes α ≤ 1, so Q ≥ 1."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 465,
+      "kind": "nat_truncating_sub",
+      "declaration": "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold",
+      "snippet": "V_ex h dp - V_alpha h dp π ≤ min 1 ((((k : ℝ) - 1) / (k : ℝ)) * L)) ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "K is cast before subtraction. L, α, ε, both ratios and the payoff gaps are real."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 607,
+      "kind": "division_operator",
+      "declaration": "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency",
+      "snippet": "V_ex h' dp - V_alpha h' dp π ≤ min 1 (((k : ℝ) - 1) / ((k : ℝ) * α))) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static"
+      ],
+      "justification": "K ≥ 2 and α > 0 make Kα positive in both policy clauses."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 607,
+      "kind": "nat_truncating_sub",
+      "declaration": "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency",
+      "snippet": "V_ex h' dp - V_alpha h' dp π ≤ min 1 (((k : ℝ) - 1) / ((k : ℝ) * α))) ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The numerator subtracts after casting K. The two endpoint gaps and ε adjustment are real."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 394,
+      "kind": "division_operator",
+      "declaration": "InfraBayesianUpdateUniqueness.unified_scaleL_sharp",
+      "snippet": "min 1 (max (((k : ℝ) * (1 - α) + α * ((k : ℝ) - 1) * (L - 1)) /",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static"
+      ],
+      "justification": "Both K ≥ 2 and Q ≥ 1 hold for every admissible α and L."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 394,
+      "kind": "nat_truncating_sub",
+      "declaration": "InfraBayesianUpdateUniqueness.unified_scaleL_sharp",
+      "snippet": "min 1 (max (((k : ℝ) * (1 - α) + α * ((k : ℝ) - 1) * (L - 1)) /",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "K − 1 follows a real cast. The complements, L − 1, ε loss and blind gap are real."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 380,
+      "kind": "division_operator",
+      "declaration": "InfraBayesianUpdateUniqueness.unified_scaleL_upper",
+      "snippet": "min 1 (max (((k : ℝ) * (1 - α) + α * ((k : ℝ) - 1) * (L - 1)) /",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static"
+      ],
+      "justification": "K ≥ 2 and Q = 1 + (K−1)(1−α) ≥ 1, irrespective of which representation is capped."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 379,
+      "kind": "nat_truncating_sub",
+      "declaration": "InfraBayesianUpdateUniqueness.unified_scaleL_upper",
+      "snippet": "V_ex h dp - V_alpha h dp π ≤",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "X − P is real, and the formula uses real K, L and α throughout."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 409,
+      "kind": "division_operator",
+      "declaration": "InfraBayesianUpdateUniqueness.unitScale_basic_bound",
+      "snippet": "max (((k : ℝ) * (1 - α)) / ((k : ℝ) - ((k : ℝ) - 1) * α))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static"
+      ],
+      "justification": "K ≥ 2, 2K − 1 ≥ 3 and Q ≥ 1 cover sharpness, the upper bound and both threshold comparisons."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 408,
+      "kind": "nat_truncating_sub",
+      "declaration": "InfraBayesianUpdateUniqueness.unitScale_basic_bound",
+      "snippet": "V_ex h dp - V_alpha h dp π ≤",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The value gaps, ε decrement, complements and cast size differences are real."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 147,
+      "kind": "division_operator",
+      "declaration": "InfraBayesianUpdateUniqueness.update",
+      "snippet": "eval h (glue E (fun _ => 0) g)) / updateWidth h E g :=",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The normalization proof has the explicit argument hD giving D > 0, including for arbitrary real g."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 146,
+      "kind": "nat_truncating_sub",
+      "declaration": "InfraBayesianUpdateUniqueness.update",
+      "snippet": "(evalRow (h.rows idx) (glue E (fun _ => 0) g) -",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The baseline is a real evaluation subtracted from a real row evaluation."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 120,
+      "kind": "division_operator",
+      "declaration": "InfraBayesianUpdateUniqueness.updateRows",
+      "snippet": "{ m := fun i => if i ∈ E then (h.rows idx).m i / D else 0",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static"
+      ],
+      "justification": "The raw helper totalizes D = 0 to zeros. C10 requires D > 0 and every structured update carries the same guard for both weights and bias."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 121,
+      "kind": "nat_truncating_sub",
+      "declaration": "InfraBayesianUpdateUniqueness.updateRows",
+      "snippet": "b := (evalRow (h.rows idx) (glue E (fun _ => 0) g) - l) / D }",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The baseline is the minimum of real row values. The difference is real and nonnegative by this ordering."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 112,
+      "kind": "nat_truncating_sub",
+      "declaration": "InfraBayesianUpdateUniqueness.updateWidth",
+      "snippet": "eval h (glue E (fun _ => 1) g) - eval h (glue E (fun _ => 0) g)",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "Both glued endpoint evaluations are real. Monotonicity gives the sign without truncation."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 508,
+      "kind": "division_operator",
+      "declaration": "InfraBayesianUpdateUniqueness.updateWidth_compose",
+      "snippet": "updateWidth h (E₁ ∩ E₂) g / updateWidth h E₁ g",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static"
+      ],
+      "justification": "Only D₁ is a divisor and hD₁ gives D₁ > 0. The intersection width may vanish."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 493,
+      "kind": "division_operator",
+      "declaration": "InfraBayesianUpdateUniqueness.update_preserves_basic_infra",
+      "snippet": "(eval h (glue E f g) - eval h (glue E (fun _ => 0) g)) / updateWidth h E g",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static"
+      ],
+      "justification": "The quotient uses the very width assumed positive by hD."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 493,
+      "kind": "nat_truncating_sub",
+      "declaration": "InfraBayesianUpdateUniqueness.update_preserves_basic_infra",
+      "snippet": "(eval h (glue E f g) - eval h (glue E (fun _ => 0) g)) / updateWidth h E g",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The numerator subtracts real evaluations and may be negative for unrestricted f."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 431,
+      "kind": "division_operator",
+      "declaration": "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment",
+      "snippet": "{α : ℝ} (hα0 : 0 < α) (hα1 : α ≤ (k : ℝ) / (2 * (k : ℝ) - 1)) :",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static"
+      ],
+      "justification": "2K − 1 ≥ 3 and α ≤ K/(2K−1) < 1 give Q ≥ 1 for the exact gap."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 431,
+      "kind": "nat_truncating_sub",
+      "declaration": "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment",
+      "snippet": "{α : ℝ} (hα0 : 0 < α) (hα1 : α ≤ (k : ℝ) / (2 * (k : ℝ) - 1)) :",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "Both occurrences of K − 1 or 2K − 1 use real casts. The blind loss and 1 − α are real."
+    }
+  ]
+}

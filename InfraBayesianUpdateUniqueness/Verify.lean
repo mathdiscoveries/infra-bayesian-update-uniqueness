@@ -1,0 +1,129 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
+module
+
+public import InfraBayesianUpdateUniqueness
+
+/-!
+# Axiom Verification (`InfraBayesianUpdateUniqueness.Verify`)
+
+Audits every public theorem and lemma in the import closure of `InfraBayesianUpdateUniqueness`
+(including all 18 theorems compared in `comparator.json`) via `#print axioms`.
+-/
+
+#print axioms InfraBayesianUpdateUniqueness.Represents.V_alpha_eq
+#print axioms InfraBayesianUpdateUniqueness.Represents.V_blind_eq
+#print axioms InfraBayesianUpdateUniqueness.Represents.V_ex_eq
+#print axioms InfraBayesianUpdateUniqueness.Represents.eval_update_eq
+#print axioms InfraBayesianUpdateUniqueness.Represents.isCondOpt_iff
+#print axioms InfraBayesianUpdateUniqueness.Represents.refl
+#print axioms InfraBayesianUpdateUniqueness.Represents.symm
+#print axioms InfraBayesianUpdateUniqueness.Represents.updateWidth_eq
+#print axioms InfraBayesianUpdateUniqueness.StrictCondPref.isCondOpt
+#print axioms InfraBayesianUpdateUniqueness.V_alpha_le_one
+#print axioms InfraBayesianUpdateUniqueness.V_alpha_nonneg
+#print axioms InfraBayesianUpdateUniqueness.V_blind_le_V_ex
+#print axioms InfraBayesianUpdateUniqueness.V_ex_le_one
+#print axioms InfraBayesianUpdateUniqueness.V_ex_nonneg
+#print axioms InfraBayesianUpdateUniqueness.alpha_zero_crisp_sharp
+#print axioms InfraBayesianUpdateUniqueness.alpha_zero_nonattainment
+#print axioms InfraBayesianUpdateUniqueness.alpha_zero_scale_drop_and_attainment
+#print axioms InfraBayesianUpdateUniqueness.basicInfra_ext
+#print axioms InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp
+#print axioms InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper
+#print axioms InfraBayesianUpdateUniqueness.crisp_evalRow_glue_const
+#print axioms InfraBayesianUpdateUniqueness.crisp_eval_glue_one
+#print axioms InfraBayesianUpdateUniqueness.crisp_eval_glue_zero
+#print axioms InfraBayesianUpdateUniqueness.crisp_updateWidth
+#print axioms InfraBayesianUpdateUniqueness.crisp_update_conservation
+#print axioms InfraBayesianUpdateUniqueness.crisp_update_rowMass
+#print axioms InfraBayesianUpdateUniqueness.crisp_update_row_b
+#print axioms InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic
+#print axioms InfraBayesianUpdateUniqueness.crisp_update_upperScale
+#print axioms InfraBayesianUpdateUniqueness.crisp_vs_unitScale_strict_sep
+#print axioms InfraBayesianUpdateUniqueness.evalRow_mono
+#print axioms InfraBayesianUpdateUniqueness.evalRow_threeK_succ
+#print axioms InfraBayesianUpdateUniqueness.evalRow_threeK_zero
+#print axioms InfraBayesianUpdateUniqueness.evalRow_updateRows
+#print axioms InfraBayesianUpdateUniqueness.eval_le_one
+#print axioms InfraBayesianUpdateUniqueness.eval_le_row
+#print axioms InfraBayesianUpdateUniqueness.eval_mono
+#print axioms InfraBayesianUpdateUniqueness.eval_nonneg
+#print axioms InfraBayesianUpdateUniqueness.eval_one
+#print axioms InfraBayesianUpdateUniqueness.eval_smul_ge
+#print axioms InfraBayesianUpdateUniqueness.eval_update
+#print axioms InfraBayesianUpdateUniqueness.eval_zero
+#print axioms InfraBayesianUpdateUniqueness.eventMass_le_upperEventProb
+#print axioms InfraBayesianUpdateUniqueness.eventMass_nonneg
+#print axioms InfraBayesianUpdateUniqueness.exists_row_eq_eval
+#print axioms InfraBayesianUpdateUniqueness.exists_row_eq_lowerEventProb
+#print axioms InfraBayesianUpdateUniqueness.exists_row_eq_upperEventProb
+#print axioms InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse
+#print axioms InfraBayesianUpdateUniqueness.glue_glue
+#print axioms InfraBayesianUpdateUniqueness.glue_unit
+#print axioms InfraBayesianUpdateUniqueness.glue_univ
+#print axioms InfraBayesianUpdateUniqueness.interEvents_succ
+#print axioms InfraBayesianUpdateUniqueness.interEvents_to_seqUpdate
+#print axioms InfraBayesianUpdateUniqueness.interEvents_zero
+#print axioms InfraBayesianUpdateUniqueness.isCrisp_imp_isUnitScale
+#print axioms InfraBayesianUpdateUniqueness.isUnitScale_iff_upperScale_le_one
+#print axioms InfraBayesianUpdateUniqueness.kosoy_collapse_threshold_iff
+#print axioms InfraBayesianUpdateUniqueness.kosoy_formula_eq
+#print axioms InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness
+#print axioms InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold
+#print axioms InfraBayesianUpdateUniqueness.le_eval
+#print axioms InfraBayesianUpdateUniqueness.lowerEventProb_le_eventMass
+#print axioms InfraBayesianUpdateUniqueness.lowerEventProb_nonneg
+#print axioms InfraBayesianUpdateUniqueness.master_inequality
+#print axioms InfraBayesianUpdateUniqueness.non_one_breaks_intrinsic_unitScale_two
+#print axioms InfraBayesianUpdateUniqueness.non_one_breaks_unitScale
+#print axioms InfraBayesianUpdateUniqueness.one_le_rowScale
+#print axioms InfraBayesianUpdateUniqueness.one_le_upperScale
+#print axioms InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency
+#print axioms InfraBayesianUpdateUniqueness.post_update_inconsistency_sharp
+#print axioms InfraBayesianUpdateUniqueness.post_update_strict_improvement_iff
+#print axioms InfraBayesianUpdateUniqueness.post_update_upper_of_conservation
+#print axioms InfraBayesianUpdateUniqueness.rowScale_le_upperScale
+#print axioms InfraBayesianUpdateUniqueness.scaleL_crossing_iff
+#print axioms InfraBayesianUpdateUniqueness.seqUpdate_eq_interEvents
+#print axioms InfraBayesianUpdateUniqueness.seqUpdate_to_interEvents
+#print axioms InfraBayesianUpdateUniqueness.strict_glue_to_twoAct_pref
+#print axioms InfraBayesianUpdateUniqueness.sum_fourK
+#print axioms InfraBayesianUpdateUniqueness.sum_ite_eq_add_const
+#print axioms InfraBayesianUpdateUniqueness.sum_ite_ne_const
+#print axioms InfraBayesianUpdateUniqueness.sum_threeK
+#print axioms InfraBayesianUpdateUniqueness.threeKDP_util_bounds
+#print axioms InfraBayesianUpdateUniqueness.threeKInfra_isCrisp
+#print axioms InfraBayesianUpdateUniqueness.threeKInfra_upperScale
+#print axioms InfraBayesianUpdateUniqueness.threeKRows_b_nonneg
+#print axioms InfraBayesianUpdateUniqueness.threeKRows_m_nonneg
+#print axioms InfraBayesianUpdateUniqueness.threeKRows_norm_one
+#print axioms InfraBayesianUpdateUniqueness.threeKRows_norm_zero
+#print axioms InfraBayesianUpdateUniqueness.threeK_eval_x
+#print axioms InfraBayesianUpdateUniqueness.threeK_eval_y_zero
+#print axioms InfraBayesianUpdateUniqueness.threeK_glue_x_row0
+#print axioms InfraBayesianUpdateUniqueness.threeK_glue_x_succ_ge
+#print axioms InfraBayesianUpdateUniqueness.threeK_glue_y_zero_rowj
+#print axioms InfraBayesianUpdateUniqueness.unified_scaleL_sharp
+#print axioms InfraBayesianUpdateUniqueness.unified_scaleL_upper
+#print axioms InfraBayesianUpdateUniqueness.unified_scaleL_upper_self
+#print axioms InfraBayesianUpdateUniqueness.unitScale_basic_bound
+#print axioms InfraBayesianUpdateUniqueness.unitScale_crisp_sep_peak
+#print axioms InfraBayesianUpdateUniqueness.unitScale_formula_eq
+#print axioms InfraBayesianUpdateUniqueness.unitScale_threshold_iff
+#print axioms InfraBayesianUpdateUniqueness.univ_fin_nonempty
+#print axioms InfraBayesianUpdateUniqueness.updateWidth_compose
+#print axioms InfraBayesianUpdateUniqueness.updateWidth_inter_le_min
+#print axioms InfraBayesianUpdateUniqueness.updateWidth_mono_event
+#print axioms InfraBayesianUpdateUniqueness.updateWidth_nonneg
+#print axioms InfraBayesianUpdateUniqueness.updateWidth_univ
+#print axioms InfraBayesianUpdateUniqueness.update_commutes_rows_and_eval
+#print axioms InfraBayesianUpdateUniqueness.update_one_preserves_isUnitScale
+#print axioms InfraBayesianUpdateUniqueness.update_preserves_basic_infra
+#print axioms InfraBayesianUpdateUniqueness.update_rows_compose
+#print axioms InfraBayesianUpdateUniqueness.update_univ_rows
+#print axioms InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment
+#print axioms InfraBayesianUpdateUniqueness.zero_entry_breaks_intrinsic_unitScale

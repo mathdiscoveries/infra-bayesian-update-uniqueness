@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper",
+    "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp",
+    "InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse",
+    "InfraBayesianUpdateUniqueness.unified_scaleL_upper",
+    "InfraBayesianUpdateUniqueness.unified_scaleL_sharp",
+    "InfraBayesianUpdateUniqueness.unitScale_basic_bound",
+    "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment",
+    "InfraBayesianUpdateUniqueness.alpha_zero_nonattainment",
+    "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold",
+    "InfraBayesianUpdateUniqueness.update_preserves_basic_infra",
+    "InfraBayesianUpdateUniqueness.updateWidth_inter_le_min",
+    "InfraBayesianUpdateUniqueness.updateWidth_compose",
+    "InfraBayesianUpdateUniqueness.update_commutes_rows_and_eval",
+    "InfraBayesianUpdateUniqueness.seqUpdate_eq_interEvents",
+    "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic",
+    "InfraBayesianUpdateUniqueness.alpha_zero_scale_drop_and_attainment",
+    "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency",
+    "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}

@@ -1,0 +1,141 @@
+'InfraBayesianUpdateUniqueness.Represents.V_alpha_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.Represents.V_blind_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.Represents.V_ex_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.Represents.eval_update_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.Represents.isCondOpt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.Represents.refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.Represents.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.Represents.updateWidth_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.StrictCondPref.isCondOpt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.V_alpha_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.V_alpha_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.V_blind_le_V_ex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.V_ex_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.V_ex_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.alpha_zero_crisp_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.alpha_zero_nonattainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.alpha_zero_scale_drop_and_attainment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InfraBayesianUpdateUniqueness.basicInfra_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InfraBayesianUpdateUniqueness.crisp_evalRow_glue_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.crisp_eval_glue_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.crisp_eval_glue_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.crisp_updateWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.crisp_update_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.crisp_update_rowMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.crisp_update_row_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InfraBayesianUpdateUniqueness.crisp_update_upperScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.crisp_vs_unitScale_strict_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.evalRow_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.evalRow_threeK_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.evalRow_threeK_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.evalRow_updateRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.eval_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.eval_le_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.eval_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.eval_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.eval_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.eval_smul_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.eval_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.eval_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.eventMass_le_upperEventProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.eventMass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.exists_row_eq_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.exists_row_eq_lowerEventProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.exists_row_eq_upperEventProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.glue_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.glue_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.glue_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.interEvents_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.interEvents_to_seqUpdate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.interEvents_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.isCrisp_imp_isUnitScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.isUnitScale_iff_upperScale_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InfraBayesianUpdateUniqueness.kosoy_collapse_threshold_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.kosoy_formula_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InfraBayesianUpdateUniqueness.le_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.lowerEventProb_le_eventMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.lowerEventProb_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.master_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.non_one_breaks_intrinsic_unitScale_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InfraBayesianUpdateUniqueness.non_one_breaks_unitScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.one_le_rowScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.one_le_upperScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InfraBayesianUpdateUniqueness.post_update_inconsistency_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InfraBayesianUpdateUniqueness.post_update_strict_improvement_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InfraBayesianUpdateUniqueness.post_update_upper_of_conservation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InfraBayesianUpdateUniqueness.rowScale_le_upperScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.scaleL_crossing_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.seqUpdate_eq_interEvents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.seqUpdate_to_interEvents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.strict_glue_to_twoAct_pref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.sum_fourK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.sum_ite_eq_add_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.sum_ite_ne_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.sum_threeK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.threeKDP_util_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.threeKInfra_isCrisp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.threeKInfra_upperScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.threeKRows_b_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.threeKRows_m_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.threeKRows_norm_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.threeKRows_norm_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.threeK_eval_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.threeK_eval_y_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.threeK_glue_x_row0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.threeK_glue_x_succ_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.threeK_glue_y_zero_rowj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.unified_scaleL_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.unified_scaleL_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.unified_scaleL_upper_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.unitScale_basic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.unitScale_crisp_sep_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.unitScale_formula_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.unitScale_threshold_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.univ_fin_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.updateWidth_compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.updateWidth_inter_le_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.updateWidth_mono_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.updateWidth_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.updateWidth_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.update_commutes_rows_and_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.update_one_preserves_isUnitScale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InfraBayesianUpdateUniqueness.update_preserves_basic_infra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.update_rows_compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.update_univ_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InfraBayesianUpdateUniqueness.zero_entry_breaks_intrinsic_unitScale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

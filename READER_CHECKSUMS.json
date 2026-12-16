@@ -1,0 +1,38 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "397020146fc0c6c1fe8f83d728b3362e2880ca494154ca5902de745a6d411b2d",
+      "source_lines": 144,
+      "reader_sha256": "8dd9f87143187427923cbe3d49f0b98f03043f9dbc757825e9ee1ab0141da3c1",
+      "reader_lines": 154,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "InfraBayesianUpdateUniqueness/fidelity.json",
+      "source_sha256": "bc2c560e61c555be9b1ba77b1a31e802c952de22abc8a19f65805fd78d569b01",
+      "source_lines": 1177,
+      "reader_sha256": "51dd6f48b31ccc2a7f2176355cc146ab57d38749a2376edd99178a7410d4f5ce",
+      "reader_lines": 1025,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "InfraBayesianUpdateUniqueness/receipt.json",
+      "source_sha256": "a4c751e576f6f6913cbe8f03bba022c5321c02a218aebfb9961f71b050ddfb19",
+      "source_lines": 3155,
+      "reader_sha256": "5a1a1671e8883f0032b011f20700b60824bbc31261be131afbec0f83c171bbb7",
+      "reader_lines": 2724,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "0da0bc31cfe5e8c44e8fa2ce61ef4d22940401a33502855605b765c67ebe95c5",
+      "source_lines": 70,
+      "reader_sha256": "976ea3c0470af451710d8b4521e8acd0eb814aa1d4ed493603abcf0f32652c13",
+      "reader_lines": 72,
+      "summary": "reader checksum note added"
+    }
+  ]
+}

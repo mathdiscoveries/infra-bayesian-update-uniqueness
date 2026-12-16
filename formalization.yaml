@@ -1,0 +1,312 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Exact Dynamic-Inconsistency Phase Transitions, Post-Update Collapse, and Scale-Invariance Uniqueness of the One-Padded Infra-Bayesian Update"
+  description: "Dynamic-inconsistency loss is the best precommitted policy's ex-ante value minus a conditionally optimal policy's. For fixed k>= 2 cells, \\alpha in [0,1] and L>= 1, we find its suprema over finite basic infradistributions and menus, deterministic policies, [0,1] utilities, and positive cell widths. Crisp credal sets give supremum max(1-\\alpha,1-1/k); Generalized Bayes and Maximum Likelihood lose at least 1-\\varepsilon, for any \\varepsilon>0, on one crisp set with positive cell masses. Scale-L representations give supremum min(1,max((k(1-\\alpha)+\\alpha(k-1)(L-1))/(k-(k-1)\\alpha),((k-1)/k)L)), crossing at k/(2k-1) for L<k/(k-1), reaching 1 at \\alpha=1 exactly when L>= k/(k-1). Fixed unit-range off-event g-updating commutes under positive intersection width; valid t>= 0 histories equal intersection updates. After t>= 1 valid \\alpha-updates from crisp starts (\\alpha in (0,1]), conservation gives supremum min(1,(k-1)/(k\\alpha)). Only g= 1 preserves unit scale (n>= 2), for updated rows and up to equivalent representation; only \\alpha=1 jointly preserves this, zero crisp-versus-unit-scale separation, and loss at most 1-1/k across valid unit-scale histories. Lean 4 verifies fourteen main and four supporting results. Companion archive page: https://mathdiscoveries.org/results/infra-bayesian-update-uniqueness"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.OC", "cs.GT", "math.PR"]
+  msc2020: ["91B06", "60A86", "91B16"]
+
+sources:
+  - title: "Exact Dynamic-Inconsistency Phase Transitions, Post-Update Collapse, and Scale-Invariance Uniqueness of the One-Padded Infra-Bayesian Update"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/infra-bayesian-update-uniqueness"
+    type: paper
+    location: "https://mathdiscoveries.org/results/infra-bayesian-update-uniqueness"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion write-up and archive. Covers 18 of 18 compared statements (14 main results and 4 supporting lemmas) in pure-kernel Lean 4 (113 verified proof-library declarations queried in Verify.lean, separate from the Sanity.lean examples; zero sorry outside Challenge.lean, zero native_decide, standard axioms only). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Basic Inframeasure Theory (Infra-Bayesianism)"
+    authors:
+      - "Vanessa Kosoy"
+      - "Alexander Appel"
+    id: "Kosoy-Appel-2021-Basic-Inframeasure-Theory"
+    type: other
+    location: "Alignment Forum and LessWrong technical sequence (2020-2021)"
+    relationship: background
+    note: "Foundational online technical sequence (2020-2021; comprises A. Appel's Basic Inframeasure Theory, Alignment Forum, Sept. 2020, and Diffractor and V. Kosoy's Introduction to the Infra-Bayesianism Sequence, LessWrong, Aug. 2020, as cited in Aryal et al. 2026; secondary bibliographic summary consulted, full online sequence unread). Introduces basic infradistributions, a-measures, and counterfactual infra-Bayesian updating; our work establishes quantitative dynamic-inconsistency phase transitions, post-update scale conservation, and unit-scale-closure uniqueness of the alpha = 1 update."
+  - title: "Regret Bounds for Robust Online Decision Making"
+    authors:
+      - "Alexander Appel"
+      - "Vanessa Kosoy"
+    id: "https://arxiv.org/abs/2504.06820"
+    type: paper
+    location: "https://arxiv.org/abs/2504.06820"
+    relationship: background
+    note: "arXiv:2504.06820 (2025; arXiv API metadata re-checked; open-access arXiv:2504.06820v2 PDF read directly for the abstract, Section 1 and Section 1.1, pp. 1-4; later sections unread). Extends multivalued robust models in the infra-Bayesian research agenda to online decision-making regret bounds."
+  - title: "Statistical Reasoning with Imprecise Probabilities"
+    authors:
+      - "Peter Walley"
+    id: "https://zbmath.org/0732.62004"
+    type: book
+    location: "https://zbmath.org/0732.62004"
+    relationship: background
+    note: "Chapman & Hall, London (1991), Zbl 0732.62004 (bibliographic record consulted; print book unread). Standard reference for coherent lower previsions, credal sets, and the Generalized Bayes Rule (Full Bayesian Updating)."
+  - title: "Updating Ambiguous Beliefs"
+    authors:
+      - "Itzhak Gilboa"
+      - "David Schmeidler"
+    id: "https://doi.org/10.1006/jeth.1993.1003"
+    type: paper
+    location: "https://doi.org/10.1006/jeth.1993.1003"
+    relationship: background
+    note: "Journal of Economic Theory 59 (1993), 33-49, Zbl 0780.90001 (zbMATH and Crossref records read; paywalled full text unread). Axiomatizes Maximum Likelihood Updating (MLU) and Dempster-Shafer updating on a Choquet-expected-utility preference domain."
+  - title: "Dilation for Sets of Probabilities"
+    authors:
+      - "Teddy Seidenfeld"
+      - "Larry Wasserman"
+    id: "https://doi.org/10.1214/aos/1176349254"
+    type: paper
+    location: "https://doi.org/10.1214/aos/1176349254"
+    relationship: background
+    note: "Annals of Statistics 21(3) (1993), 1139-1154, Zbl 0796.62005 (zbMATH and Crossref metadata read; full text unread). Foundational study of dilation under full Bayesian conditioning on crisp sets of probabilities."
+  - title: "Updating Probabilities"
+    authors:
+      - "Peter D. Grünwald"
+      - "Joseph Y. Halpern"
+    id: "https://doi.org/10.1613/jair.1164"
+    type: paper
+    location: "https://doi.org/10.1613/jair.1164"
+    relationship: background
+    note: "Journal of Artificial Intelligence Research 19 (2003), 243-278 (Crossref metadata read; full text unread). Conditioning protocol analysis for probability sets."
+  - title: "When Ignorance is Bliss"
+    authors:
+      - "Peter D. Grünwald"
+      - "Joseph Y. Halpern"
+    id: "https://arxiv.org/abs/cs/0510080"
+    type: paper
+    location: "https://arxiv.org/abs/cs/0510080"
+    relationship: background
+    note: "UAI 2004 / arXiv:cs/0510080 (open-access arXiv:cs/0510080v1 PDF read directly for the abstract, Section 1, Section 2 including Proposition 2.1 and Example 2.2, and the opening of Section 3, pp. 1-3; Sections 4-6 unread). Original qualitative antecedent (credited in Grunwald and Halpern 2011, Section 1.3 and Example 2.1) demonstrating negative value of information under dilation for sets of probability measures; its decision rules may randomize, whereas gbr_and_mlu_total_collapse fixes a deterministic two-act menu and gives simultaneous near-unit loss for both GBR and MLU on one crisp credal set giving every cell positive mass under every prior."
+  - title: "Making Decisions Using Sets of Probabilities: Updating, Time Consistency, and Calibration"
+    authors:
+      - "Peter D. Grünwald"
+      - "Joseph Y. Halpern"
+    id: "https://zbmath.org/1234.68386"
+    type: paper
+    location: "https://arxiv.org/abs/1401.3906"
+    relationship: background
+    note: "J. Artif. Intell. Res. (JAIR) 42 (2011), 393-426, Zbl 1234.68386, arXiv:1401.3906 (full PDF text read directly). Direct antecedent for the Generalized Bayes Rule (Full Bayesian Updating) negative-VOI baseline; gbr_and_mlu_total_collapse differs from it in policy class and conclusion, giving simultaneous total collapse of both GBR and MLU on one crisp credal set giving every cell positive mass under every prior."
+  - title: "Weighted Sets of Probabilities and Minimax Weighted Expected Regret: A New Approach for Representing Uncertainty and Making Decisions"
+    authors:
+      - "Joseph Y. Halpern"
+      - "Samantha Leung"
+    id: "https://doi.org/10.1007/s11238-014-9471-y"
+    type: paper
+    location: "https://arxiv.org/abs/1302.5681"
+    relationship: background
+    note: "Theory and Decision 79(3) (2015), 415-450, doi:10.1007/s11238-014-9471-y, arXiv:1302.5681 (full text of open-access preprint arXiv:1302.5681v1 read directly, Section 2 and Proposition 1). Proves order independence and intersection reduction for likelihood updating of weighted probability sets, matching the unit-scale g = 1 special case on [0,1]^n (up to dropping zero-weight priors and merging identical posteriors); update_commutes_rows_and_eval and seqUpdate_eq_interEvents extend this to indexed row-level equality on all real gambles for general scale-L a-measures and arbitrary fixed unit-range g."
+  - title: "Minimizing Regret in Dynamic Decision Problems"
+    authors:
+      - "Joseph Y. Halpern"
+      - "Samantha Leung"
+    id: "https://doi.org/10.1007/s11238-015-9526-8"
+    type: paper
+    location: "https://arxiv.org/abs/1502.00152"
+    relationship: background
+    note: "Theory and Decision 81(1) (2016), 123-151, doi:10.1007/s11238-015-9526-8, arXiv:1502.00152 (open-access arXiv:1502.00152v2 read directly, Sections 2-4, pp. 3-12, including Definition 4.2, Theorem 4.3, Definition 4.4 and Theorem 4.5; appendices unread). Characterizes separability (Theorem 4.3, assuming the induced set C(P+) is closed) and chi-rectangularity (Theorem 4.5, assuming C(P+) is closed and convex) for dynamic minimax weighted expected regret; contrasted with our additive policy-loss bounds without rectangularity."
+  - title: "Tight Approximations of Dynamic Risk Measures"
+    authors:
+      - "Dan A. Iancu"
+      - "Marek Petrik"
+      - "Dharmashankar Subramanian"
+    id: "https://doi.org/10.1287/moor.2014.0689"
+    type: paper
+    location: "https://arxiv.org/abs/1106.6102"
+    relationship: background
+    note: "Mathematics of Operations Research 40(3) (2015), 655-682, doi:10.1287/moor.2014.0689, Zbl 1410.91269, arXiv:1106.6102 (open-access arXiv:1106.6102v2 read directly: abstract, Section 1, Sections 2.3-2.4, Section 3 through Theorem 3.1, section numbering of the preprint; zbMATH summary checked; published journal full text unread). Compares static versus compositional coherent risk evaluations via multiplicative approximation factors, contrasted with our additive policy-loss suprema under fixed constant-continuation updates."
+  - title: "Can Free Evidence Be Bad? Value of Information for the Imprecise Probabilist"
+    authors:
+      - "Seamus Bradley"
+      - "Katie Steele"
+    id: "https://doi.org/10.1086/684184"
+    type: paper
+    location: "https://doi.org/10.1086/684184"
+    relationship: background
+    note: "Philosophy of Science 83(1) (2016), 1-28 (Crossref metadata and abstract read; paywalled full text unread). Qualitative study of negative value of information under dilation and Gamma-maximin."
+  - title: "A Rule for Updating Ambiguous Beliefs"
+    authors:
+      - "Cesaltina Pacheco Pires"
+    id: "https://doi.org/10.1023/A:1021255808323"
+    type: paper
+    location: "https://doi.org/10.1023/A:1021255808323"
+    relationship: background
+    note: "Theory and Decision 53 (2002), 137-152, Zbl 1048.91038 (zbMATH and Crossref metadata read; paywalled full text unread). Axiomatizes full Bayesian updating via coherence for multiple priors."
+  - title: "Updating Choquet Beliefs"
+    authors:
+      - "Jürgen Eichberger"
+      - "Simon Grant"
+      - "David Kelsey"
+    id: "https://doi.org/10.1016/j.jmateco.2007.04.005"
+    type: paper
+    location: "https://doi.org/10.1016/j.jmateco.2007.04.005"
+    relationship: background
+    note: "Journal of Mathematical Economics 43 (2007), 888-899, Zbl 1193.91053 (zbMATH and Crossref metadata read; paywalled full text unread). Consequentialism and coherence characterization of full Bayesian updating for Choquet capacities."
+  - title: "Relative Maximum Likelihood Updating of Ambiguous Beliefs"
+    authors:
+      - "Xiaoyu Cheng"
+    id: "https://doi.org/10.1016/j.jmateco.2021.102587"
+    type: paper
+    location: "https://doi.org/10.1016/j.jmateco.2021.102587"
+    relationship: background
+    note: "Journal of Mathematical Economics 99 (2022), 102587, Zbl 1485.91059, arXiv:1911.02678 (full text of open-access preprint arXiv:1911.02678v6 read directly, Section 2.3 and Example 2.5). Axiomatizes linear contractions between Full Bayesian and Maximum Likelihood updating on crisp prior sets and explains why best-consequence padding diverges from MLU on general multiple-prior preferences."
+  - title: "Recursive Multiple-Priors"
+    authors:
+      - "Larry G. Epstein"
+      - "Martin Schneider"
+    id: "https://doi.org/10.1016/S0022-0531(03)00097-8"
+    type: paper
+    location: "https://doi.org/10.1016/S0022-0531(03)00097-8"
+    relationship: background
+    note: "Journal of Economic Theory 113(1) (2003), 1-31 (Crossref metadata read; paywalled full text unread). Characterizes rectangularity of crisp prior sets for dynamic consistency under full Bayesian updating."
+  - title: "Updating Preferences with Multiple Priors"
+    authors:
+      - "Eran Hanany"
+      - "Peter Klibanoff"
+    id: "https://doi.org/10.2139/ssrn.899006"
+    type: paper
+    location: "https://econtheory.org/"
+    relationship: background
+    note: "Theoretical Economics 2(3) (2007), 261-298 (Crossref working-paper metadata read; full text unread). Characterizes choice-set-dependent dynamically consistent updates for maxmin expected utility."
+  - title: "Updating Ambiguity Averse Preferences"
+    authors:
+      - "Eran Hanany"
+      - "Peter Klibanoff"
+    id: "https://doi.org/10.2202/1935-1704.1547"
+    type: paper
+    location: "https://doi.org/10.2202/1935-1704.1547"
+    relationship: background
+    note: "B.E. Journal of Theoretical Economics 9(1) (2009) (Crossref metadata read; paywalled full text unread). Extends choice-set-dependent dynamically consistent updating to smooth ambiguity-averse preferences."
+  - title: "Dynamic Choice under Ambiguity"
+    authors:
+      - "Marciano Siniscalchi"
+    id: "https://doi.org/10.3982/TE571"
+    type: paper
+    location: "https://doi.org/10.3982/TE571"
+    relationship: background
+    note: "Theoretical Economics 6(3) (2011), 379-421 (Crossref metadata read; full text unread). Axiomatizes sophisticated Strotz-style consistent planning under ambiguity."
+  - title: "Revisiting Savage in a Conditional World"
+    authors:
+      - "Paolo Ghirardato"
+    id: "https://doi.org/10.1007/s001990100188"
+    type: paper
+    location: "https://doi.org/10.1007/s001990100188"
+    relationship: background
+    note: "Economic Theory 20 (2002), 83-92 (bibliographic metadata read; paywalled full text unread). Axiomatizes conditional subjective expected utility and dynamic consistency versus consequentialism."
+  - title: "Dynamic Consistency, Valuable Information and Subjective Beliefs"
+    authors:
+      - "Spyros Galanis"
+    id: "https://doi.org/10.1007/s00199-021-01351-y"
+    type: paper
+    location: "https://doi.org/10.1007/s00199-021-01351-y"
+    relationship: background
+    note: "Economic Theory 71 (2021), 1467-1497 (Crossref metadata read; paywalled full text unread). Relates positive value of information to directions of dynamic consistency for convex monetary preferences."
+  - title: "Value of Information under Imprecise Probabilities: Decision-Rule-Specific Values and Fixed-Measure Envelopes on a Credal Set"
+    authors:
+      - "Rowan Iskandar"
+    id: "https://arxiv.org/abs/2607.06570"
+    type: paper
+    location: "https://arxiv.org/abs/2607.06570"
+    relationship: background
+    note: "arXiv:2607.06570 (2026; open-access arXiv:2607.06570v1 PDF read directly for the abstract, Section 1, pp. 1-4, and Section 3.4, Theorem 2 and Remark 5; other sections unread). Compares rule-specific value of information against fixed-measure EVPI/EVSI envelopes on crisp credal sets."
+  - title: "Infra-Bayesian Reinforcement Learning Agents Outperform Classical RL For Worst-Case Robustness"
+    authors:
+      - "Manish Aryal"
+      - "Faiyaz Azam"
+      - "Agnivo Banerjee"
+      - "Syed Mahir Ahamed"
+      - "Sai Sidhanth Manoharan Jayanthi"
+      - "Allegra Laro"
+      - "Clément Legentilhomme"
+      - "Andrew Lin"
+      - "Florian Lorkowski"
+      - "Marina Pérez del Valle"
+      - "Radman Rakhshandehroo"
+      - "Patric Rommel"
+      - "Emanuel Ruzak"
+      - "Nathan Theng"
+      - "Paul Yushin Rapoport"
+    id: "https://arxiv.org/abs/2605.23146"
+    type: paper
+    location: "https://arxiv.org/abs/2605.23146"
+    relationship: background
+    note: "arXiv:2605.23146 (2026; full text of open-access arXiv:2605.23146 PDF read directly, Sections 2.5 and 2.7, eqs. (1)-(3) and (5)-(6), and bibliography; earlier Lean intake metadata reflected initial abstract-level screening before full-text paper verification). States general finite-space a-measure updating formulas (with g = f during evaluation) and evaluates infra-Bayesian reinforcement learning empirically."
+
+related_formalizations: []
+
+status:
+  scope: "Pure-kernel Lean 4 formalization (zero sorry outside Challenge.lean, zero native_decide, standard axioms only). Covers 18 of 18 compared statements (14 main results and 4 supporting lemmas) across 113 verified proof-library declarations queried in Verify.lean (Sanity.lean examples are separate)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems operated by the author"
+      tool_setup: "The human author handled problem selection, workflow operation, and release curation; AI systems drafted proofs and Lean 4 code (specific AI model identities and versions are unrecorded in this manifest where models is empty); mechanical checking was performed by the Lean 4 v4.35.0 kernel via lake build, InfraBayesianUpdateUniqueness/Verify.lean, and comparator."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Goal-directed mathematical discovery and pure-kernel Lean 4 formalization."
+  spend_usd: "not tracked"
+  notes: "The human author performed problem selection, workflow operation, and release curation; AI systems generated and revised the formalization (specific AI model identities and versions are unrecorded where models: []). Mechanical verification used the Lean 4 v4.35.0 kernel (lake build, InfraBayesianUpdateUniqueness/Verify.lean, and comparator). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review systems operated by the author"
+  notes: "The automated statement-fidelity assessment examined the theorem statements by comparing each Lean statement against its informal mathematical statement. InfraBayesianUpdateUniqueness/fidelity.json records exact matches for 18 of 18 compared theorem statements, 31 definition checks and zero blocking findings. InfraBayesianUpdateUniqueness/Verify.lean lists the 113 declarations queried for axiom dependencies. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "InfraBayesianUpdateUniqueness"
+  theorems:
+    - name: "crisp_dynamic_inconsistency_upper"
+      informal: "Claim 1 (Crisp upper bound): for every k >= 2, alpha in [0, 1], crisp h, k-cell decision problem with positive update widths, and conditionally optimal policy pi, V_ex - V_alpha <= max(1 - alpha, 1 - 1/k)."
+    - name: "crisp_dynamic_inconsistency_sharp"
+      informal: "Claim 2 (Crisp sharpness): for every k >= 2, alpha in [0, 1], and epsilon > 0, there is a crisp strict-preference witness achieving V_blind - V_alpha >= max(1 - alpha, 1 - 1/k) - epsilon."
+    - name: "gbr_and_mlu_total_collapse"
+      informal: "Claim 3 (Simultaneous GBR and MLU collapse): for every k >= 2 and epsilon > 0, one crisp credal set giving every cell positive mass under every prior and a deterministic policy strictly preferred among listed acts under both GBR and MLU achieves V_blind - V_alpha >= 1 - epsilon."
+    - name: "unified_scaleL_upper"
+      informal: "Claim 4 (Unified scale-L upper bound): for k >= 2, alpha in [0, 1], L >= 1, and h represented by h' with upperScale h' <= L, V_ex - V_alpha <= min(1, max((k(1 - alpha) + alpha(k - 1)(L - 1)) / (k - (k - 1)alpha), ((k - 1)/k)L))."
+    - name: "unified_scaleL_sharp"
+      informal: "Claim 5 (Unified scale-L sharpness): for every k >= 2, alpha in [0, 1], L >= 1, and epsilon > 0, a strict-preference witness with upperScale h <= L achieves V_blind - V_alpha within epsilon of the unified scale-L bound."
+    - name: "unitScale_basic_bound"
+      informal: "Claim 6 (Unit-scale specialization): L = 1 upper bound and strict-preference sharpness max(k(1 - alpha)/(k - (k - 1)alpha), 1 - 1/k), exact threshold alpha*_basic = k/(2k - 1), and strict crisp-vs-unit-scale separation on (0, k/(2k - 1))."
+    - name: "weak_pref_constant_one_abandonment"
+      informal: "Claim 7 (Weak constant-1 abandonment): for k >= 2 and alpha in (0, k/(2k - 1)], a unit-scale basic infradistribution and weakly optimal policy with a constant-1 act achieves V_blind = 1 and exact loss k(1 - alpha)/(k - (k - 1)alpha)."
+    - name: "alpha_zero_nonattainment"
+      informal: "Claim 8 (Alpha = 0 nonattainment): at alpha = 0 with a constant-1 act and positive update widths D_j > 0, every conditionally optimal policy satisfies sum_j D_j <= k * V_alpha and strictly V_ex - V_alpha < 1."
+    - name: "kosoy_scaleL_collapse_threshold"
+      informal: "Claim 9 (Scale-L collapse at alpha = 1 and L-invariance): at alpha = 1 the exact scale-L bound is min(1, ((k - 1)/k)L), hitting 1 iff L >= k/(k - 1), and for 1 <= L < k/(k - 1) the unified branch crossing occurs at alpha*_basic = k/(2k - 1) independently of L."
+    - name: "update_preserves_basic_infra"
+      informal: "Claim 10 (Update preservation): whenever D(h, E, g) > 0, updateRows preserves nonnegativity and endpoint normalizations and satisfies eval(update h E g hD) f = (eval h (glue E f g) - eval h (glue E 0 g)) / D(h, E, g) for all real f."
+    - name: "updateWidth_inter_le_min"
+      informal: "Claim 11 (Width monotonicity): for unit-range g, 0 <= D(h, E_1 cap E_2, g) <= min(D(h, E_1, g), D(h, E_2, g))."
+    - name: "updateWidth_compose"
+      informal: "Claim 12 (Width composition): whenever D(h, E_1, g) > 0, D(h|_{E_1}^(g), E_2, g) = D(h, E_1 cap E_2, g) / D(h, E_1, g)."
+    - name: "update_commutes_rows_and_eval"
+      informal: "Claim 13 (Universal commutativity): for fixed unit-range g with D(h, E_1 cap E_2, g) > 0, both sequential updates are well-defined and coincide with h|_{E_1 cap E_2}^(g) at both row and functional levels on all real test gambles."
+    - name: "seqUpdate_eq_interEvents"
+      informal: "Claim 14 (Sequential t-step history equivalence, supporting): for t >= 0 and fixed unit-range g, SeqUpdate g h F h_seq exists with positive step widths iff D(h, cap_s F_s, g) > 0, and every valid sequential run coincides identically with update h (interEvents F) g hD at row and functional levels on all real test gambles."
+    - name: "crisp_update_scale_evolution_and_intrinsic"
+      informal: "Claim 15 (Crisp scale evolution and intrinsic equality): for crisp h and D(h, F, alpha) > 0, exact width D = (1 - alpha)P_under(F) + alpha P_bar(F), pushed scale L' = P_bar(F)/D in [1, 1/alpha], constant-gamble linearity on [0, alpha], and intrinsic lower bound L' <= upperScale h' for every finite representation h' when alpha > 0."
+    - name: "alpha_zero_scale_drop_and_attainment"
+      informal: "Claim 16 (Alpha = 0 scale edge cases): explicit 2-state singleton example with pushed scale 9 and 1-row unit-scale representation, and explicit 3-state 2-element event example attaining intrinsic scale 3."
+    - name: "post_update_conservation_and_inconsistency"
+      informal: "Claim 17 (Post-update conservation and inconsistency law): for k >= 2, t >= 1, and alpha in (0, 1], every crisp sequential run SeqUpdate (const alpha) h F h' satisfies alpha * m'(Omega) + b' = alpha * upperScale h' <= 1, and the exact post-update dynamic-inconsistency supremum over finite deterministic decision problems is min(1, (k - 1)/(k alpha))."
+    - name: "kosoy_one_padded_uniqueness"
+      informal: "Claim 18 (Uniqueness of the one-padded g = 1 / alpha = 1 update): g = 1 is the unique unit-range continuation closing IsUnitScale at both row and intrinsic levels (for all n >= 2), and alpha = 1 is the unique constant continuation jointly closing IsUnitScale, eliminating crisp-vs-unit-scale separation, and preserving the time-uniform 1 - 1/k bound across all t >= 0 valid sequential runs SeqUpdate starting from any unit-scale basic infradistribution."
