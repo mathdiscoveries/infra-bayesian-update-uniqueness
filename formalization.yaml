@@ -85,7 +85,7 @@ sources:
     type: paper
     location: "https://arxiv.org/abs/cs/0510080"
     relationship: background
-    note: "UAI 2004 / arXiv:cs/0510080 (open-access arXiv:cs/0510080v1 PDF read directly for the abstract, Section 1, Section 2 including Proposition 2.1 and Example 2.2, and the opening of Section 3, pp. 1-3; Sections 4-6 unread). Original qualitative antecedent (credited in Grunwald and Halpern 2011, Section 1.3 and Example 2.1) demonstrating negative value of information under dilation for sets of probability measures; its decision rules may randomize, whereas gbr_and_mlu_total_collapse fixes a deterministic two-act menu and gives simultaneous near-unit loss for both GBR and MLU on one crisp credal set giving every cell positive mass under every prior."
+    note: "UAI 2004 / arXiv:cs/0510080 (open-access arXiv:cs/0510080v1 PDF read directly for the abstract, Section 1, Section 2 including Proposition 2.1 and Example 2.2, and the opening of Section 3, pp. 1-3; Sections 4-6 unread). Original qualitative antecedent (credited in Grunwald and Halpern 2011, Section 1.3 and Example 2.1) demonstrating negative value of information under dilation for sets of probability measures; its decision rules may randomize, whereas gbr_and_mlu_total_collapse uses finite nonempty menus and deterministic policies (with the proof construction realizing total collapse on a 4k-state, deterministic two-act witness) and gives simultaneous near-unit loss for both GBR and MLU on one crisp credal set giving every cell positive mass under every prior."
   - title: "Making Decisions Using Sets of Probabilities: Updating, Time Consistency, and Calibration"
     authors:
       - "Peter D. Grünwald"
@@ -303,7 +303,7 @@ alignment:
     - name: "seqUpdate_eq_interEvents"
       informal: "Claim 14 (Sequential t-step history equivalence, supporting): for t >= 0 and fixed unit-range g, SeqUpdate g h F h_seq exists with positive step widths iff D(h, cap_s F_s, g) > 0, and every valid sequential run coincides identically with update h (interEvents F) g hD at row and functional levels on all real test gambles."
     - name: "crisp_update_scale_evolution_and_intrinsic"
-      informal: "Claim 15 (Crisp scale evolution and intrinsic equality): for crisp h and D(h, F, alpha) > 0, exact width D = (1 - alpha)P_under(F) + alpha P_bar(F), pushed scale L' = P_bar(F)/D in [1, 1/alpha], constant-gamble linearity on [0, alpha], and intrinsic lower bound L' <= upperScale h' for every finite representation h' when alpha > 0."
+      informal: "Claim 15 (Crisp scale evolution and intrinsic equality): for crisp h, alpha in [0, 1], and D(h, F, alpha) > 0, exact width D = (1 - alpha)P_under(F) + alpha P_bar(F) and pushed scale L' = P_bar(F)/D satisfying 1 <= L'; when alpha > 0, L' <= 1/alpha, constant-gamble linearity holds on [0, alpha], and every finite representation h' satisfies the intrinsic lower bound L' <= upperScale h'."
     - name: "alpha_zero_scale_drop_and_attainment"
       informal: "Claim 16 (Alpha = 0 scale edge cases): explicit 2-state singleton example with pushed scale 9 and 1-row unit-scale representation, and explicit 3-state 2-element event example attaining intrinsic scale 3."
     - name: "post_update_conservation_and_inconsistency"

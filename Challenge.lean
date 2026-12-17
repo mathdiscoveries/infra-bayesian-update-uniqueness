@@ -352,9 +352,11 @@ theorem crisp_dynamic_inconsistency_sharp {k : ℕ} (hk : 2 ≤ k)
       max (1 - α) (1 - 1 / (k : ℝ)) - ε ≤ V_blind h dp - V_alpha h dp π := by
   sorry
 
-/-- Part 1.2: Simultaneous total collapse (`V_blind - V ≥ 1 - ε`) of BOTH Walley's GBR and
-Gilboa-Schmeidler's MLU on a single `4k`-state crisp credal set with strictly positive
-`p(E_j) > 0` for all priors and cells and strict conditional preference in every cell. -/
+/-- Part 1.2: Existence of a finite crisp credal set, finite nonempty action menu, and
+deterministic policy achieving simultaneous total collapse (`V_blind - V ≥ 1 - ε`) of BOTH
+Walley's GBR and Gilboa-Schmeidler's MLU with strictly positive `p(E_j) > 0` for all priors and
+cells and strict conditional preference in every cell. The compared theorem quantifies `n, r, m`
+existentially; the proof construction realizes total collapse on a `4k`-state, `2`-act witness. -/
 theorem gbr_and_mlu_total_collapse {k : ℕ} (hk : 2 ≤ k) {ε : ℝ} (hε : 0 < ε) :
     ∃ (n r m : ℕ) (h : BasicInfra n r) (dp : DecisionProblem n k m)
       (π : Fin k → Fin m),
@@ -590,8 +592,10 @@ theorem alpha_zero_scale_drop_and_attainment :
           Represents h' (update h F (fun _ => 0) hD) → 3 ≤ upperScale h') := by
   sorry
 
-/-- Part 4.2: Exact Post-Update Conservation Law, Upper Bound, and `(3k + 1)`-State Sharpness
-across arbitrary `t ≥ 1` sequential updates (`SeqUpdate`) from a crisp credal set. -/
+/-- Part 4.2: Exact Post-Update Conservation Law, Upper Bound, and Sharpness across arbitrary
+`t ≥ 1` sequential updates (`SeqUpdate`) from a crisp credal set. The compared sharpness clause
+quantifies `n, r, m` existentially; the proof construction attains sharpness on a `(3k + 1)`-state
+witness. -/
 theorem post_update_conservation_and_inconsistency {k t : ℕ} (hk : 2 ≤ k) (ht : 1 ≤ t)
     {α : ℝ} (hα0 : 0 < α) (hα1 : α ≤ 1) :
     (∀ {n r : ℕ} (h : BasicInfra n r) (_ : IsCrisp h) (F : Fin t → Finset (Fin n))

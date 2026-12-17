@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "target": "InfraBayesianUpdateUniqueness",
-  "sources_sha256": "d6cc1106699847135f38707ad76be3f9cb2d3bb617425b2415948bddaae8e0aa",
+  "sources_sha256": "6fd59993e1b8979d769f40133807f72eca665f2d4960824c0d9b0af1d0996a37",
   "external_hypotheses": [],
   "open_problems": [],
   "verdict": "PASS",
@@ -1021,5 +1021,6 @@
       ],
       "justification": "Both occurrences of K − 1 or 2K − 1 use real casts. The blind loss and 1 − α are real."
     }
-  ]
+  ],
+  "shipped_source_files": 8
 }

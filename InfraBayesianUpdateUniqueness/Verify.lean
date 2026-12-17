@@ -10,8 +10,10 @@ public import InfraBayesianUpdateUniqueness
 /-!
 # Axiom Verification (`InfraBayesianUpdateUniqueness.Verify`)
 
-Audits every public theorem and lemma in the import closure of `InfraBayesianUpdateUniqueness`
-(including all 18 theorems compared in `comparator.json`) via `#print axioms`.
+Audits the 113 explicitly listed project theorems and lemmas of `InfraBayesianUpdateUniqueness`
+(including all 18 theorems compared in `comparator.json`) via `#print axioms`. Other declarations
+(such as `InfraBayesianUpdateUniqueness/Sanity.lean`, compiler-generated auxiliary theorems, and
+imported Mathlib theorems) are not separately queried here.
 -/
 
 #print axioms InfraBayesianUpdateUniqueness.Represents.V_alpha_eq

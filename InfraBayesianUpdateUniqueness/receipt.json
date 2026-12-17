@@ -1,13 +1,12 @@
 {
   "status": "PASS",
   "verify_file": "InfraBayesianUpdateUniqueness/Verify.lean",
-  "declarations_verified": 113,
-  "axioms_stdout_sha256": "e905991b57825916e8db851118dc54bec0730bc5e75c2a9a9f57a8f14d8064cf",
+  "print_axioms_statements": 113,
   "kernel_bound": true,
   "spec_footguns": [
     {
       "file": "Challenge.lean",
-      "line": 452,
+      "line": 454,
       "kind": "nat_truncating_sub",
       "declaration": "InfraBayesianUpdateUniqueness.alpha_zero_nonattainment",
       "snippet": "V_ex h dp - V_alpha h dp π < 1",
@@ -85,7 +84,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 562,
+      "line": 564,
       "kind": "division_operator",
       "declaration": "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic",
       "snippet": "upperEventProb h F / ((1 - α) * lowerEventProb h F + α * upperEventProb h F) ∧",
@@ -100,7 +99,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 560,
+      "line": 562,
       "kind": "nat_truncating_sub",
       "declaration": "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic",
       "snippet": "(1 - α) * lowerEventProb h F + α * upperEventProb h F ∧",
@@ -111,7 +110,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 367,
+      "line": 369,
       "kind": "nat_truncating_sub",
       "declaration": "InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse",
       "snippet": "1 - ε ≤ V_blind h dp - V_alpha h dp π",
@@ -122,7 +121,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 644,
+      "line": 648,
       "kind": "division_operator",
       "declaration": "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness",
       "snippet": "max (((k : ℝ) * (1 - α)) / ((k : ℝ) - ((k : ℝ) - 1) * α)) (1 - 1 / (k : ℝ)) =",
@@ -137,7 +136,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 644,
+      "line": 648,
       "kind": "nat_truncating_sub",
       "declaration": "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness",
       "snippet": "max (((k : ℝ) * (1 - α)) / ((k : ℝ) - ((k : ℝ) - 1) * α)) (1 - 1 / (k : ℝ)) =",
@@ -148,7 +147,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 465,
+      "line": 467,
       "kind": "division_operator",
       "declaration": "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold",
       "snippet": "V_ex h dp - V_alpha h dp π ≤ min 1 ((((k : ℝ) - 1) / (k : ℝ)) * L)) ∧",
@@ -163,7 +162,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 465,
+      "line": 467,
       "kind": "nat_truncating_sub",
       "declaration": "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold",
       "snippet": "V_ex h dp - V_alpha h dp π ≤ min 1 ((((k : ℝ) - 1) / (k : ℝ)) * L)) ∧",
@@ -174,7 +173,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 607,
+      "line": 611,
       "kind": "division_operator",
       "declaration": "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency",
       "snippet": "V_ex h' dp - V_alpha h' dp π ≤ min 1 (((k : ℝ) - 1) / ((k : ℝ) * α))) ∧",
@@ -189,7 +188,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 607,
+      "line": 611,
       "kind": "nat_truncating_sub",
       "declaration": "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency",
       "snippet": "V_ex h' dp - V_alpha h' dp π ≤ min 1 (((k : ℝ) - 1) / ((k : ℝ) * α))) ∧",
@@ -200,7 +199,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 394,
+      "line": 396,
       "kind": "division_operator",
       "declaration": "InfraBayesianUpdateUniqueness.unified_scaleL_sharp",
       "snippet": "min 1 (max (((k : ℝ) * (1 - α) + α * ((k : ℝ) - 1) * (L - 1)) /",
@@ -215,7 +214,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 394,
+      "line": 396,
       "kind": "nat_truncating_sub",
       "declaration": "InfraBayesianUpdateUniqueness.unified_scaleL_sharp",
       "snippet": "min 1 (max (((k : ℝ) * (1 - α) + α * ((k : ℝ) - 1) * (L - 1)) /",
@@ -226,7 +225,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 380,
+      "line": 382,
       "kind": "division_operator",
       "declaration": "InfraBayesianUpdateUniqueness.unified_scaleL_upper",
       "snippet": "min 1 (max (((k : ℝ) * (1 - α) + α * ((k : ℝ) - 1) * (L - 1)) /",
@@ -241,7 +240,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 379,
+      "line": 381,
       "kind": "nat_truncating_sub",
       "declaration": "InfraBayesianUpdateUniqueness.unified_scaleL_upper",
       "snippet": "V_ex h dp - V_alpha h dp π ≤",
@@ -252,7 +251,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 409,
+      "line": 411,
       "kind": "division_operator",
       "declaration": "InfraBayesianUpdateUniqueness.unitScale_basic_bound",
       "snippet": "max (((k : ℝ) * (1 - α)) / ((k : ℝ) - ((k : ℝ) - 1) * α))",
@@ -267,7 +266,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 408,
+      "line": 410,
       "kind": "nat_truncating_sub",
       "declaration": "InfraBayesianUpdateUniqueness.unitScale_basic_bound",
       "snippet": "V_ex h dp - V_alpha h dp π ≤",
@@ -337,7 +336,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 508,
+      "line": 510,
       "kind": "division_operator",
       "declaration": "InfraBayesianUpdateUniqueness.updateWidth_compose",
       "snippet": "updateWidth h (E₁ ∩ E₂) g / updateWidth h E₁ g",
@@ -352,7 +351,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 493,
+      "line": 495,
       "kind": "division_operator",
       "declaration": "InfraBayesianUpdateUniqueness.update_preserves_basic_infra",
       "snippet": "(eval h (glue E f g) - eval h (glue E (fun _ => 0) g)) / updateWidth h E g",
@@ -367,7 +366,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 493,
+      "line": 495,
       "kind": "nat_truncating_sub",
       "declaration": "InfraBayesianUpdateUniqueness.update_preserves_basic_infra",
       "snippet": "(eval h (glue E f g) - eval h (glue E (fun _ => 0) g)) / updateWidth h E g",
@@ -378,7 +377,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 431,
+      "line": 433,
       "kind": "division_operator",
       "declaration": "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment",
       "snippet": "{α : ℝ} (hα0 : 0 < α) (hα1 : α ≤ (k : ℝ) / (2 * (k : ℝ) - 1)) :",
@@ -393,7 +392,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 431,
+      "line": 433,
       "kind": "nat_truncating_sub",
       "declaration": "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment",
       "snippet": "{α : ℝ} (hα0 : 0 < α) (hα1 : α ≤ (k : ℝ) / (2 * (k : ℝ) - 1)) :",
@@ -420,6 +419,669 @@
     },
     "errors": []
   },
+  "target": "InfraBayesianUpdateUniqueness",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "InfraBayesianUpdateUniqueness/Sanity.lean",
+  "source_files": 8,
+  "sources_sha256": "6fd59993e1b8979d769f40133807f72eca665f2d4960824c0d9b0af1d0996a37",
+  "per_file_sha256": {
+    "InfraBayesianUpdateUniqueness.lean": "e7aa35580bdba8fb9ce130f68804d67baa05ddf3c8d6c7d5011428fecbfc3613",
+    "InfraBayesianUpdateUniqueness/Commutativity.lean": "9bf7a90cf4cc39423f5bf7b36bb48667591f49fb236bfb858b07d0868a111195",
+    "InfraBayesianUpdateUniqueness/Defs.lean": "dfcc8fe5630ccdfc70b13d471bacc39698bf87aa0a23642795b12f61f7280f5d",
+    "InfraBayesianUpdateUniqueness/MasterUpper.lean": "d214bfacd20c73fddce0a6e1ded03103b71a40b71505ddce7701ee1413cd83c2",
+    "InfraBayesianUpdateUniqueness/Sanity.lean": "37a097ba9d157efe1852c7e22687b1b65c253c8cb5331988879a13d6c7cecae6",
+    "InfraBayesianUpdateUniqueness/ScaleAndPostUpdate.lean": "32eaf9f206ad62a3688580511bca735af45949a4d78517b91576a52fd0be821c",
+    "InfraBayesianUpdateUniqueness/SharpWitnesses.lean": "0871269d0ae4da87391454e3ec83593b4bd2c0044736bb966e5616d289229a52",
+    "InfraBayesianUpdateUniqueness/Verify.lean": "94d1a05863a134315ad84d422b3f758015cbe2119046779342c7c0a6a8e6ac31"
+  },
+  "inputs_sha256": {
+    "InfraBayesianUpdateUniqueness/Verify.lean": "94d1a05863a134315ad84d422b3f758015cbe2119046779342c7c0a6a8e6ac31",
+    "InfraBayesianUpdateUniqueness.lean": "e7aa35580bdba8fb9ce130f68804d67baa05ddf3c8d6c7d5011428fecbfc3613",
+    "InfraBayesianUpdateUniqueness/Commutativity.lean": "9bf7a90cf4cc39423f5bf7b36bb48667591f49fb236bfb858b07d0868a111195",
+    "InfraBayesianUpdateUniqueness/Defs.lean": "dfcc8fe5630ccdfc70b13d471bacc39698bf87aa0a23642795b12f61f7280f5d",
+    "InfraBayesianUpdateUniqueness/MasterUpper.lean": "d214bfacd20c73fddce0a6e1ded03103b71a40b71505ddce7701ee1413cd83c2",
+    "InfraBayesianUpdateUniqueness/ScaleAndPostUpdate.lean": "32eaf9f206ad62a3688580511bca735af45949a4d78517b91576a52fd0be821c",
+    "InfraBayesianUpdateUniqueness/SharpWitnesses.lean": "0871269d0ae4da87391454e3ec83593b4bd2c0044736bb966e5616d289229a52",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "e1bb296f58112558459ce4dc037341002ad643835f21ec139fbe5ce4d6821339"
+  },
+  "per_file_code_signatures": {
+    "InfraBayesianUpdateUniqueness.lean": {
+      "code_sha256": "5ab7337f180ca7102dc632b0a85e035f69b267e7b93f243f44848a0ed0ff8ea3",
+      "code_lines": 6,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "InfraBayesianUpdateUniqueness/Commutativity.lean": {
+      "code_sha256": "fe06d028d00959d43a30700b77b355b0c0a53545cffdf11c57714e9b54f37ccf",
+      "code_lines": 426,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          87,
+          false,
+          "mod_doc"
+        ],
+        [
+          135,
+          false,
+          "mod_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "decl_doc"
+        ],
+        [
+          222,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "mod_doc"
+        ],
+        [
+          349,
+          false,
+          "decl_doc"
+        ],
+        [
+          370,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "InfraBayesianUpdateUniqueness/Defs.lean": {
+      "code_sha256": "7800b816b4123999c1baf068bac17621aee048c0bc1ea00f67bc493377b24492",
+      "code_lines": 234,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          190,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          218,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          225,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "InfraBayesianUpdateUniqueness/MasterUpper.lean": {
+      "code_sha256": "6c16ef8cf7564d89e06610860a39a3f5f6b51d5f32b978b22a99d48dd07e2273",
+      "code_lines": 483,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          226,
+          false,
+          "decl_doc"
+        ],
+        [
+          245,
+          false,
+          "mod_doc"
+        ],
+        [
+          387,
+          false,
+          "decl_doc"
+        ],
+        [
+          448,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "InfraBayesianUpdateUniqueness/Sanity.lean": {
+      "code_sha256": "e5337b0581cfc985aa6b1ae96b2249c85dcf046a580c31b0259a0dc106e57d65",
+      "code_lines": 453,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "mod_doc"
+        ],
+        [
+          263,
+          false,
+          "mod_doc"
+        ],
+        [
+          372,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "InfraBayesianUpdateUniqueness/ScaleAndPostUpdate.lean": {
+      "code_sha256": "ceaa2441b00b2fe5d0d6798963bb6a07c866dc46e8a3e0ffd737a5d7cfd98274",
+      "code_lines": 1029,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          271,
+          false,
+          "mod_doc"
+        ],
+        [
+          271,
+          false,
+          "decl_doc"
+        ],
+        [
+          484,
+          false,
+          "mod_doc"
+        ],
+        [
+          502,
+          false,
+          "decl_doc"
+        ],
+        [
+          669,
+          false,
+          "decl_doc"
+        ],
+        [
+          824,
+          false,
+          "decl_doc"
+        ],
+        [
+          934,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "InfraBayesianUpdateUniqueness/SharpWitnesses.lean": {
+      "code_sha256": "2b1865bf82a7a3d8ef7013673387368352a57e2cf2e4bc4850c12130ade5ce68",
+      "code_lines": 1953,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "mod_doc"
+        ],
+        [
+          43,
+          false,
+          "mod_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          233,
+          false,
+          "decl_doc"
+        ],
+        [
+          388,
+          false,
+          "decl_doc"
+        ],
+        [
+          487,
+          false,
+          "decl_doc"
+        ],
+        [
+          608,
+          false,
+          "decl_doc"
+        ],
+        [
+          834,
+          false,
+          "mod_doc"
+        ],
+        [
+          834,
+          false,
+          "decl_doc"
+        ],
+        [
+          868,
+          false,
+          "decl_doc"
+        ],
+        [
+          988,
+          false,
+          "decl_doc"
+        ],
+        [
+          1020,
+          false,
+          "mod_doc"
+        ],
+        [
+          1020,
+          false,
+          "decl_doc"
+        ],
+        [
+          1022,
+          false,
+          "decl_doc"
+        ],
+        [
+          1031,
+          false,
+          "decl_doc"
+        ],
+        [
+          1366,
+          false,
+          "mod_doc"
+        ],
+        [
+          1366,
+          false,
+          "decl_doc"
+        ],
+        [
+          1718,
+          false,
+          "decl_doc"
+        ],
+        [
+          1761,
+          false,
+          "decl_doc"
+        ],
+        [
+          1870,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "InfraBayesianUpdateUniqueness/Verify.lean": {
+      "code_sha256": "68071b97492a4781bdc62f67442c15a71470acae7bcff2f04dcebc5d65a13083",
+      "code_lines": 115,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "e1bb296f58112558459ce4dc037341002ad643835f21ec139fbe5ce4d6821339",
+    "lakefile.toml": "cea112dd44f13190d2ecf6eeb89daaab60036b87c6fa46428190712f2a1fe22c"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "InfraBayesianUpdateUniqueness.Sanity.basicInfra_zero_states_false",
+      "InfraBayesianUpdateUniqueness.Sanity.unitScale_basic_bound_nonvacuous",
+      "InfraBayesianUpdateUniqueness.Sanity.values_and_condOpt_tests",
+      "InfraBayesianUpdateUniqueness.Sanity.weak_pref_constant_one_abandonment_nonvacuous",
+      "InfraBayesianUpdateUniqueness.Sanity.evalRows_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.decisionProblem_policyPayoff_pos",
+      "InfraBayesianUpdateUniqueness.Sanity.gbr_and_mlu_total_collapse_nonvacuous",
+      "InfraBayesianUpdateUniqueness.Sanity.seqUpdate_eq_interEvents_nonvacuous",
+      "InfraBayesianUpdateUniqueness.Sanity.represents_affirmative_and_negative",
+      "InfraBayesianUpdateUniqueness.Sanity.kosoy_scaleL_collapse_threshold_nonvacuous",
+      "InfraBayesianUpdateUniqueness.Sanity.eventMass_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.seqUpdate_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.crisp_dynamic_inconsistency_sharp_nonvacuous",
+      "InfraBayesianUpdateUniqueness.Sanity.eval_and_upperScale_tests",
+      "InfraBayesianUpdateUniqueness.Sanity.lowerEventProb_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.evalRows_pos",
+      "InfraBayesianUpdateUniqueness.Sanity.update_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.alpha_zero_nonattainment_nonvacuous",
+      "InfraBayesianUpdateUniqueness.Sanity.strictCondPref_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.isCrisp_affirmative_and_negative",
+      "InfraBayesianUpdateUniqueness.Sanity.gbr_and_mlu_tests",
+      "InfraBayesianUpdateUniqueness.Sanity.isUnitScale_affirmative_and_negative",
+      "InfraBayesianUpdateUniqueness.Sanity.updateRows_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.condExp_pos",
+      "InfraBayesianUpdateUniqueness.Sanity.evalRow_and_scale_affirmative",
+      "InfraBayesianUpdateUniqueness.Sanity.unified_scaleL_upper_nonvacuous",
+      "InfraBayesianUpdateUniqueness.Sanity.update_preserves_basic_infra_nonvacuous",
+      "InfraBayesianUpdateUniqueness.Sanity.isCrisp_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.interEvents_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.condExp_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.gbrEval_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.uniformTwo_width_zero_pos",
+      "InfraBayesianUpdateUniqueness.Sanity.upperEventProb_pos",
+      "InfraBayesianUpdateUniqueness.Sanity.decisionProblem_event_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.rowScale_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.crisp_update_scale_evolution_and_intrinsic_nonvacuous",
+      "InfraBayesianUpdateUniqueness.Sanity.glue_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.updateWidth_and_update_tests",
+      "InfraBayesianUpdateUniqueness.Sanity.isUnitScale_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.seqUpdate_pos",
+      "InfraBayesianUpdateUniqueness.Sanity.update_commutes_rows_and_eval_nonvacuous",
+      "InfraBayesianUpdateUniqueness.Sanity.post_update_conservation_and_inconsistency_nonvacuous",
+      "InfraBayesianUpdateUniqueness.Sanity.isCondOpt_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.V_ex_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.unified_scaleL_sharp_nonvacuous",
+      "InfraBayesianUpdateUniqueness.Sanity.represents_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.evalRow_negative",
+      "InfraBayesianUpdateUniqueness.Sanity.updateWidth_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.updateWidth_compose_nonvacuous",
+      "InfraBayesianUpdateUniqueness.Sanity.decisionProblem_zero_acts_false",
+      "InfraBayesianUpdateUniqueness.Sanity.lowerEventProb_pos",
+      "InfraBayesianUpdateUniqueness.Sanity.updateRows_pos",
+      "InfraBayesianUpdateUniqueness.Sanity.crisp_dynamic_inconsistency_upper_nonvacuous",
+      "InfraBayesianUpdateUniqueness.Sanity.decisionProblem_policyPayoff_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.uniformTwo_zero_width_pos",
+      "InfraBayesianUpdateUniqueness.Sanity.uniformTwo_width_pos",
+      "InfraBayesianUpdateUniqueness.Sanity.eval_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.upperEventProb_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.mluEval_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.uniformTwo_isCrisp",
+      "InfraBayesianUpdateUniqueness.Sanity.upperScale_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.V_alpha_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.updateWidth_inter_le_min_nonvacuous",
+      "InfraBayesianUpdateUniqueness.Sanity.rowMass_neg",
+      "InfraBayesianUpdateUniqueness.Sanity.glue_and_interEvents_tests",
+      "InfraBayesianUpdateUniqueness.Sanity.V_blind_neg"
+    ],
+    "nonvacuous_witnesses": 16,
+    "positive_tests": 20,
+    "negative_tests": 28,
+    "errors": []
+  },
+  "declarations_verified": 113,
+  "axioms_stdout_sha256": "e905991b57825916e8db851118dc54bec0730bc5e75c2a9a9f57a8f14d8064cf",
+  "axioms_out": "InfraBayesianUpdateUniqueness/axioms.out",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -2059,666 +2721,5 @@
         "InfraBayesianUpdateUniqueness.Sanity.upperScale_neg"
       ]
     }
-  },
-  "target": "InfraBayesianUpdateUniqueness",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "InfraBayesianUpdateUniqueness/Sanity.lean",
-  "source_files": 8,
-  "sources_sha256": "d6cc1106699847135f38707ad76be3f9cb2d3bb617425b2415948bddaae8e0aa",
-  "per_file_sha256": {
-    "InfraBayesianUpdateUniqueness.lean": "e7aa35580bdba8fb9ce130f68804d67baa05ddf3c8d6c7d5011428fecbfc3613",
-    "InfraBayesianUpdateUniqueness/Commutativity.lean": "9bf7a90cf4cc39423f5bf7b36bb48667591f49fb236bfb858b07d0868a111195",
-    "InfraBayesianUpdateUniqueness/Defs.lean": "dfcc8fe5630ccdfc70b13d471bacc39698bf87aa0a23642795b12f61f7280f5d",
-    "InfraBayesianUpdateUniqueness/MasterUpper.lean": "d214bfacd20c73fddce0a6e1ded03103b71a40b71505ddce7701ee1413cd83c2",
-    "InfraBayesianUpdateUniqueness/Sanity.lean": "37a097ba9d157efe1852c7e22687b1b65c253c8cb5331988879a13d6c7cecae6",
-    "InfraBayesianUpdateUniqueness/ScaleAndPostUpdate.lean": "32eaf9f206ad62a3688580511bca735af45949a4d78517b91576a52fd0be821c",
-    "InfraBayesianUpdateUniqueness/SharpWitnesses.lean": "0871269d0ae4da87391454e3ec83593b4bd2c0044736bb966e5616d289229a52",
-    "InfraBayesianUpdateUniqueness/Verify.lean": "6d8f7d616b63f7fbeadeccf6aa2ebb628cc28be5f2d259e0083d98bec4b5f59c"
-  },
-  "inputs_sha256": {
-    "InfraBayesianUpdateUniqueness/Verify.lean": "6d8f7d616b63f7fbeadeccf6aa2ebb628cc28be5f2d259e0083d98bec4b5f59c",
-    "InfraBayesianUpdateUniqueness.lean": "e7aa35580bdba8fb9ce130f68804d67baa05ddf3c8d6c7d5011428fecbfc3613",
-    "InfraBayesianUpdateUniqueness/Commutativity.lean": "9bf7a90cf4cc39423f5bf7b36bb48667591f49fb236bfb858b07d0868a111195",
-    "InfraBayesianUpdateUniqueness/Defs.lean": "dfcc8fe5630ccdfc70b13d471bacc39698bf87aa0a23642795b12f61f7280f5d",
-    "InfraBayesianUpdateUniqueness/MasterUpper.lean": "d214bfacd20c73fddce0a6e1ded03103b71a40b71505ddce7701ee1413cd83c2",
-    "InfraBayesianUpdateUniqueness/ScaleAndPostUpdate.lean": "32eaf9f206ad62a3688580511bca735af45949a4d78517b91576a52fd0be821c",
-    "InfraBayesianUpdateUniqueness/SharpWitnesses.lean": "0871269d0ae4da87391454e3ec83593b4bd2c0044736bb966e5616d289229a52",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "e1bb296f58112558459ce4dc037341002ad643835f21ec139fbe5ce4d6821339"
-  },
-  "per_file_code_signatures": {
-    "InfraBayesianUpdateUniqueness.lean": {
-      "code_sha256": "5ab7337f180ca7102dc632b0a85e035f69b267e7b93f243f44848a0ed0ff8ea3",
-      "code_lines": 6,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "InfraBayesianUpdateUniqueness/Commutativity.lean": {
-      "code_sha256": "fe06d028d00959d43a30700b77b355b0c0a53545cffdf11c57714e9b54f37ccf",
-      "code_lines": 426,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          87,
-          false,
-          "mod_doc"
-        ],
-        [
-          135,
-          false,
-          "mod_doc"
-        ],
-        [
-          135,
-          false,
-          "decl_doc"
-        ],
-        [
-          179,
-          false,
-          "decl_doc"
-        ],
-        [
-          186,
-          false,
-          "decl_doc"
-        ],
-        [
-          222,
-          false,
-          "decl_doc"
-        ],
-        [
-          257,
-          false,
-          "mod_doc"
-        ],
-        [
-          349,
-          false,
-          "decl_doc"
-        ],
-        [
-          370,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "InfraBayesianUpdateUniqueness/Defs.lean": {
-      "code_sha256": "7800b816b4123999c1baf068bac17621aee048c0bc1ea00f67bc493377b24492",
-      "code_lines": 234,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          38,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ],
-        [
-          54,
-          false,
-          "decl_doc"
-        ],
-        [
-          57,
-          false,
-          "decl_doc"
-        ],
-        [
-          64,
-          false,
-          "decl_doc"
-        ],
-        [
-          174,
-          false,
-          "decl_doc"
-        ],
-        [
-          182,
-          false,
-          "decl_doc"
-        ],
-        [
-          187,
-          false,
-          "decl_doc"
-        ],
-        [
-          190,
-          false,
-          "decl_doc"
-        ],
-        [
-          193,
-          false,
-          "decl_doc"
-        ],
-        [
-          198,
-          false,
-          "decl_doc"
-        ],
-        [
-          203,
-          false,
-          "decl_doc"
-        ],
-        [
-          206,
-          false,
-          "decl_doc"
-        ],
-        [
-          212,
-          false,
-          "decl_doc"
-        ],
-        [
-          218,
-          false,
-          "decl_doc"
-        ],
-        [
-          221,
-          false,
-          "decl_doc"
-        ],
-        [
-          225,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "InfraBayesianUpdateUniqueness/MasterUpper.lean": {
-      "code_sha256": "6c16ef8cf7564d89e06610860a39a3f5f6b51d5f32b978b22a99d48dd07e2273",
-      "code_lines": 483,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          60,
-          false,
-          "decl_doc"
-        ],
-        [
-          136,
-          false,
-          "decl_doc"
-        ],
-        [
-          164,
-          false,
-          "decl_doc"
-        ],
-        [
-          226,
-          false,
-          "decl_doc"
-        ],
-        [
-          245,
-          false,
-          "mod_doc"
-        ],
-        [
-          387,
-          false,
-          "decl_doc"
-        ],
-        [
-          448,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "InfraBayesianUpdateUniqueness/Sanity.lean": {
-      "code_sha256": "e5337b0581cfc985aa6b1ae96b2249c85dcf046a580c31b0259a0dc106e57d65",
-      "code_lines": 453,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          88,
-          false,
-          "mod_doc"
-        ],
-        [
-          263,
-          false,
-          "mod_doc"
-        ],
-        [
-          372,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "InfraBayesianUpdateUniqueness/ScaleAndPostUpdate.lean": {
-      "code_sha256": "ceaa2441b00b2fe5d0d6798963bb6a07c866dc46e8a3e0ffd737a5d7cfd98274",
-      "code_lines": 1029,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "mod_doc"
-        ],
-        [
-          141,
-          false,
-          "decl_doc"
-        ],
-        [
-          162,
-          false,
-          "decl_doc"
-        ],
-        [
-          271,
-          false,
-          "mod_doc"
-        ],
-        [
-          271,
-          false,
-          "decl_doc"
-        ],
-        [
-          484,
-          false,
-          "mod_doc"
-        ],
-        [
-          502,
-          false,
-          "decl_doc"
-        ],
-        [
-          669,
-          false,
-          "decl_doc"
-        ],
-        [
-          824,
-          false,
-          "decl_doc"
-        ],
-        [
-          934,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "InfraBayesianUpdateUniqueness/SharpWitnesses.lean": {
-      "code_sha256": "2b1865bf82a7a3d8ef7013673387368352a57e2cf2e4bc4850c12130ade5ce68",
-      "code_lines": 1953,
-      "doc_slots": [
-        [
-          14,
-          false,
-          "mod_doc"
-        ],
-        [
-          16,
-          false,
-          "mod_doc"
-        ],
-        [
-          43,
-          false,
-          "mod_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          64,
-          false,
-          "decl_doc"
-        ],
-        [
-          157,
-          false,
-          "decl_doc"
-        ],
-        [
-          233,
-          false,
-          "decl_doc"
-        ],
-        [
-          388,
-          false,
-          "decl_doc"
-        ],
-        [
-          487,
-          false,
-          "decl_doc"
-        ],
-        [
-          608,
-          false,
-          "decl_doc"
-        ],
-        [
-          834,
-          false,
-          "mod_doc"
-        ],
-        [
-          834,
-          false,
-          "decl_doc"
-        ],
-        [
-          868,
-          false,
-          "decl_doc"
-        ],
-        [
-          988,
-          false,
-          "decl_doc"
-        ],
-        [
-          1020,
-          false,
-          "mod_doc"
-        ],
-        [
-          1020,
-          false,
-          "decl_doc"
-        ],
-        [
-          1022,
-          false,
-          "decl_doc"
-        ],
-        [
-          1031,
-          false,
-          "decl_doc"
-        ],
-        [
-          1366,
-          false,
-          "mod_doc"
-        ],
-        [
-          1366,
-          false,
-          "decl_doc"
-        ],
-        [
-          1718,
-          false,
-          "decl_doc"
-        ],
-        [
-          1761,
-          false,
-          "decl_doc"
-        ],
-        [
-          1870,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "InfraBayesianUpdateUniqueness/Verify.lean": {
-      "code_sha256": "68071b97492a4781bdc62f67442c15a71470acae7bcff2f04dcebc5d65a13083",
-      "code_lines": 115,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "e1bb296f58112558459ce4dc037341002ad643835f21ec139fbe5ce4d6821339",
-    "lakefile.toml": "cea112dd44f13190d2ecf6eeb89daaab60036b87c6fa46428190712f2a1fe22c"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "InfraBayesianUpdateUniqueness.Sanity.basicInfra_zero_states_false",
-      "InfraBayesianUpdateUniqueness.Sanity.unitScale_basic_bound_nonvacuous",
-      "InfraBayesianUpdateUniqueness.Sanity.values_and_condOpt_tests",
-      "InfraBayesianUpdateUniqueness.Sanity.weak_pref_constant_one_abandonment_nonvacuous",
-      "InfraBayesianUpdateUniqueness.Sanity.evalRows_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.decisionProblem_policyPayoff_pos",
-      "InfraBayesianUpdateUniqueness.Sanity.gbr_and_mlu_total_collapse_nonvacuous",
-      "InfraBayesianUpdateUniqueness.Sanity.seqUpdate_eq_interEvents_nonvacuous",
-      "InfraBayesianUpdateUniqueness.Sanity.represents_affirmative_and_negative",
-      "InfraBayesianUpdateUniqueness.Sanity.kosoy_scaleL_collapse_threshold_nonvacuous",
-      "InfraBayesianUpdateUniqueness.Sanity.eventMass_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.seqUpdate_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.crisp_dynamic_inconsistency_sharp_nonvacuous",
-      "InfraBayesianUpdateUniqueness.Sanity.eval_and_upperScale_tests",
-      "InfraBayesianUpdateUniqueness.Sanity.lowerEventProb_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.evalRows_pos",
-      "InfraBayesianUpdateUniqueness.Sanity.update_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.alpha_zero_nonattainment_nonvacuous",
-      "InfraBayesianUpdateUniqueness.Sanity.strictCondPref_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.isCrisp_affirmative_and_negative",
-      "InfraBayesianUpdateUniqueness.Sanity.gbr_and_mlu_tests",
-      "InfraBayesianUpdateUniqueness.Sanity.isUnitScale_affirmative_and_negative",
-      "InfraBayesianUpdateUniqueness.Sanity.updateRows_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.condExp_pos",
-      "InfraBayesianUpdateUniqueness.Sanity.evalRow_and_scale_affirmative",
-      "InfraBayesianUpdateUniqueness.Sanity.unified_scaleL_upper_nonvacuous",
-      "InfraBayesianUpdateUniqueness.Sanity.update_preserves_basic_infra_nonvacuous",
-      "InfraBayesianUpdateUniqueness.Sanity.isCrisp_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.interEvents_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.condExp_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.gbrEval_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.uniformTwo_width_zero_pos",
-      "InfraBayesianUpdateUniqueness.Sanity.upperEventProb_pos",
-      "InfraBayesianUpdateUniqueness.Sanity.decisionProblem_event_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.rowScale_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.crisp_update_scale_evolution_and_intrinsic_nonvacuous",
-      "InfraBayesianUpdateUniqueness.Sanity.glue_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.updateWidth_and_update_tests",
-      "InfraBayesianUpdateUniqueness.Sanity.isUnitScale_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.seqUpdate_pos",
-      "InfraBayesianUpdateUniqueness.Sanity.update_commutes_rows_and_eval_nonvacuous",
-      "InfraBayesianUpdateUniqueness.Sanity.post_update_conservation_and_inconsistency_nonvacuous",
-      "InfraBayesianUpdateUniqueness.Sanity.isCondOpt_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.V_ex_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.unified_scaleL_sharp_nonvacuous",
-      "InfraBayesianUpdateUniqueness.Sanity.represents_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.evalRow_negative",
-      "InfraBayesianUpdateUniqueness.Sanity.updateWidth_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.updateWidth_compose_nonvacuous",
-      "InfraBayesianUpdateUniqueness.Sanity.decisionProblem_zero_acts_false",
-      "InfraBayesianUpdateUniqueness.Sanity.lowerEventProb_pos",
-      "InfraBayesianUpdateUniqueness.Sanity.updateRows_pos",
-      "InfraBayesianUpdateUniqueness.Sanity.crisp_dynamic_inconsistency_upper_nonvacuous",
-      "InfraBayesianUpdateUniqueness.Sanity.decisionProblem_policyPayoff_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.uniformTwo_zero_width_pos",
-      "InfraBayesianUpdateUniqueness.Sanity.uniformTwo_width_pos",
-      "InfraBayesianUpdateUniqueness.Sanity.eval_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.upperEventProb_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.mluEval_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.uniformTwo_isCrisp",
-      "InfraBayesianUpdateUniqueness.Sanity.upperScale_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.V_alpha_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.updateWidth_inter_le_min_nonvacuous",
-      "InfraBayesianUpdateUniqueness.Sanity.rowMass_neg",
-      "InfraBayesianUpdateUniqueness.Sanity.glue_and_interEvents_tests",
-      "InfraBayesianUpdateUniqueness.Sanity.V_blind_neg"
-    ],
-    "nonvacuous_witnesses": 16,
-    "positive_tests": 20,
-    "negative_tests": 28,
-    "errors": []
-  },
-  "axioms_out": "InfraBayesianUpdateUniqueness/axioms.out"
+  }
 }
