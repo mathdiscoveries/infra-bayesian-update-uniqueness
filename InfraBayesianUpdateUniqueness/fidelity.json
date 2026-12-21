@@ -18,7 +18,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.AMeasure",
       "discipline": "econ-finance",
-      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "canonical_reference": "Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
       "restrictions": [],
       "stated_in": [
         "definition",
@@ -30,7 +30,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.BasicInfra",
       "discipline": "econ-finance",
-      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "canonical_reference": "Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
       "restrictions": [],
       "stated_in": [
         "definition",
@@ -102,7 +102,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.IsUnitScale",
       "discipline": "econ-finance",
-      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "canonical_reference": "Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
       "restrictions": [],
       "stated_in": [
         "definition",
@@ -114,7 +114,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.Represents",
       "discipline": "econ-finance",
-      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "canonical_reference": "Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
       "restrictions": [],
       "stated_in": [
         "definition",
@@ -126,7 +126,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.SeqUpdate",
       "discipline": "econ-finance",
-      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts.",
+      "canonical_reference": "Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts.",
       "restrictions": [],
       "stated_in": [
         "definition",
@@ -150,7 +150,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.V_alpha",
       "discipline": "econ-finance",
-      "canonical_reference": "L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts. Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6).",
+      "canonical_reference": "L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts. Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6).",
       "restrictions": [],
       "stated_in": [
         "definition",
@@ -162,7 +162,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.V_blind",
       "discipline": "econ-finance",
-      "canonical_reference": "L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts. Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6).",
+      "canonical_reference": "L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts. Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6).",
       "restrictions": [],
       "stated_in": [
         "definition",
@@ -174,7 +174,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.V_ex",
       "discipline": "econ-finance",
-      "canonical_reference": "L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts. Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6).",
+      "canonical_reference": "L. J. Savage (1954), The Foundations of Statistics, Wiley, ch. 2, states, events and acts. Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6).",
       "restrictions": [],
       "stated_in": [
         "definition",
@@ -198,7 +198,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.eval",
       "discipline": "econ-finance",
-      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "canonical_reference": "Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
       "restrictions": [],
       "stated_in": [
         "definition",
@@ -210,7 +210,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.evalRow",
       "discipline": "econ-finance",
-      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "canonical_reference": "Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
       "restrictions": [],
       "stated_in": [
         "definition",
@@ -222,7 +222,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.evalRows",
       "discipline": "econ-finance",
-      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "canonical_reference": "Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
       "restrictions": [],
       "stated_in": [
         "definition",
@@ -306,7 +306,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.rowMass",
       "discipline": "econ-finance",
-      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "canonical_reference": "Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
       "restrictions": [],
       "stated_in": [
         "definition",
@@ -318,7 +318,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.rowScale",
       "discipline": "econ-finance",
-      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "canonical_reference": "Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
       "restrictions": [],
       "stated_in": [
         "definition",
@@ -330,7 +330,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.update",
       "discipline": "econ-finance",
-      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "canonical_reference": "Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
       "restrictions": [],
       "stated_in": [
         "definition",
@@ -342,7 +342,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.updateRows",
       "discipline": "econ-finance",
-      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "canonical_reference": "Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
       "restrictions": [],
       "stated_in": [
         "definition",
@@ -354,7 +354,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.updateWidth",
       "discipline": "econ-finance",
-      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "canonical_reference": "Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
       "restrictions": [],
       "stated_in": [
         "definition",
@@ -378,7 +378,7 @@
     {
       "decl": "InfraBayesianUpdateUniqueness.upperScale",
       "discipline": "econ-finance",
-      "canonical_reference": "Appel and Kosoy, Basic Inframeasure Theory (infra-Bayesian series, 2020-21, attribution as supplied). Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
+      "canonical_reference": "Diffractor, Basic Inframeasure Theory (LessWrong, 27 August 2020, https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory); distinct later work by A. Appel and V. Kosoy, Regret Bounds for Robust Online Decision Making (2025), arXiv:2504.06820. Finite formulas checked in Aryal et al., arXiv:2605.23146v1, §§2.5 and 2.7, eqs. (1)-(3), (5)-(6). P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, lower previsions and conditioning, doi:10.1007/978-1-4899-3472-7.",
       "restrictions": [],
       "stated_in": [
         "definition",

@@ -594,8 +594,9 @@ theorem alpha_zero_scale_drop_and_attainment :
 
 /-- Part 4.2: Exact Post-Update Conservation Law, Upper Bound, and Sharpness across arbitrary
 `t ≥ 1` sequential updates (`SeqUpdate`) from a crisp credal set. The compared sharpness clause
-quantifies `n, r, m` existentially; the proof construction attains sharpness on a `(3k + 1)`-state
-witness. -/
+quantifies `n, r, m` existentially; for each `ε > 0`, the proof construction provides a
+`(3k + 1)`-state strict-preference witness whose gap `V_blind - V_α` comes within `ε` of the
+post-update supremum `min 1 ((k - 1) / (k * α))`. -/
 theorem post_update_conservation_and_inconsistency {k t : ℕ} (hk : 2 ≤ k) (ht : 1 ≤ t)
     {α : ℝ} (hα0 : 0 < α) (hα1 : α ≤ 1) :
     (∀ {n r : ℕ} (h : BasicInfra n r) (_ : IsCrisp h) (F : Fin t → Finset (Fin n))

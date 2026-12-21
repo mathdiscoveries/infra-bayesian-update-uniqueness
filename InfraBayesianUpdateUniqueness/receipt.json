@@ -121,7 +121,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 648,
+      "line": 649,
       "kind": "division_operator",
       "declaration": "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness",
       "snippet": "max (((k : ℝ) * (1 - α)) / ((k : ℝ) - ((k : ℝ) - 1) * α)) (1 - 1 / (k : ℝ)) =",
@@ -136,7 +136,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 648,
+      "line": 649,
       "kind": "nat_truncating_sub",
       "declaration": "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness",
       "snippet": "max (((k : ℝ) * (1 - α)) / ((k : ℝ) - ((k : ℝ) - 1) * α)) (1 - 1 / (k : ℝ)) =",
@@ -173,7 +173,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 611,
+      "line": 612,
       "kind": "division_operator",
       "declaration": "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency",
       "snippet": "V_ex h' dp - V_alpha h' dp π ≤ min 1 (((k : ℝ) - 1) / ((k : ℝ) * α))) ∧",
@@ -188,7 +188,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 611,
+      "line": 612,
       "kind": "nat_truncating_sub",
       "declaration": "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency",
       "snippet": "V_ex h' dp - V_alpha h' dp π ≤ min 1 (((k : ℝ) - 1) / ((k : ℝ) * α))) ∧",
@@ -1081,7 +1081,6 @@
   },
   "declarations_verified": 113,
   "axioms_stdout_sha256": "e905991b57825916e8db851118dc54bec0730bc5e75c2a9a9f57a8f14d8064cf",
-  "axioms_out": "InfraBayesianUpdateUniqueness/axioms.out",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -2721,5 +2720,6 @@
         "InfraBayesianUpdateUniqueness.Sanity.upperScale_neg"
       ]
     }
-  }
+  },
+  "axioms_out": "InfraBayesianUpdateUniqueness/axioms.out"
 }
