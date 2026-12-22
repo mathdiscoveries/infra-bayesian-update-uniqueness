@@ -18,12 +18,12 @@ sources:
   - title: "Exact Dynamic-Inconsistency Phase Transitions, Post-Update Collapse, and Scale-Invariance Uniqueness of the One-Padded Infra-Bayesian Update"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/infra-bayesian-update-uniqueness"
+    id: "https://doi.org/10.5281/zenodo.25515315"
     type: paper
-    location: "https://mathdiscoveries.org/results/infra-bayesian-update-uniqueness"
+    location: "https://doi.org/10.5281/zenodo.25515315"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion write-up and archive. Covers 18 of 18 compared statements (14 main results and 4 supporting lemmas) in pure-kernel Lean 4 (113 verified proof-library declarations queried in Verify.lean, separate from the Sanity.lean examples; zero sorry outside Challenge.lean, zero native_decide, standard axioms only). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion write-up and archive. Covers 18 of 18 compared statements (14 main results and 4 supporting lemmas) in pure-kernel Lean 4 (113 verified proof-library declarations queried in Verify.lean, separate from the Sanity.lean examples; zero sorry outside Challenge.lean, zero native_decide, standard axioms only). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/infra-bayesian-update-uniqueness."
   - title: "Basic Inframeasure Theory"
     authors:
       - "Diffractor"
