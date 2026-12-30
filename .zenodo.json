@@ -153,6 +153,21 @@
       "identifier": "https://doi.org/10.1287/moor.2014.0689",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.lesswrong.com/posts/idP5E5XhJGh9T5Yq9/less-basic-inframeasure-theory",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1712.08946",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ],
   "notes": "Generated and checked by AI systems directed by the author. Covers 18 of 18 compared statements (14 main results and 4 supporting lemmas, 113 verified public theorems/lemmas) in pure-kernel Lean 4. No human mathematician has yet refereed the proof."
