@@ -65,7 +65,7 @@ sources:
     type: paper
     location: "https://doi.org/10.1006/jeth.1993.1003"
     relationship: background
-    note: "Journal of Economic Theory 59 (1993), 33-49, Zbl 0780.90001 (zbMATH and Crossref records read; paywalled full text unread). Axiomatizes Maximum Likelihood Updating (MLU) and Dempster-Shafer updating on a Choquet-expected-utility preference domain."
+    note: "Journal of Economic Theory 59 (1993), 33-49, Zbl 0780.90001 (zbMATH and Crossref records read; paywalled full text unread). Gilboa and Schmeidler define maximum likelihood updating for multiple priors. Its identification with Dempster–Shafer updating holds for preferences admitting both maxmin and Choquet expected utility representations."
   - title: "Dilation for Sets of Probabilities"
     authors:
       - "Teddy Seidenfeld"
@@ -255,7 +255,7 @@ sources:
     location: "https://arxiv.org/abs/1712.08946"
     relationship: background
     author_endorsement: not-contacted
-    note: "Background prior-work reference surfaced in litsearch."
+    note: "The abstract of the 2017 preprint compares the generalized Bayes, Dempster and geometric rules for Choquet capacities of order two."
 
 related_formalizations: []
 
@@ -292,23 +292,23 @@ alignment:
   namespace: "InfraBayesianUpdateUniqueness"
   theorems:
     - name: "crisp_dynamic_inconsistency_upper"
-      informal: "Claim 1 (Crisp upper bound): for every k >= 2, alpha in [0, 1], crisp h, k-cell decision problem with positive update widths, and conditionally optimal policy pi, V_ex - V_alpha <= max(1 - alpha, 1 - 1/k)."
+      informal: "Claim 1 (Crisp upper bound): for every k >= 2, alpha in [0, 1], crisp h, k-cell decision problem with positive update widths, and weakly conditionally optimal deterministic policy pi, V_ex - V_alpha <= max(1 - alpha, 1 - 1/k)."
     - name: "crisp_dynamic_inconsistency_sharp"
       informal: "Claim 2 (Crisp sharpness): for every k >= 2, alpha in [0, 1], and epsilon > 0, there is a crisp strict-preference witness achieving V_blind - V_alpha >= max(1 - alpha, 1 - 1/k) - epsilon."
     - name: "gbr_and_mlu_total_collapse"
       informal: "Claim 3 (Simultaneous GBR and MLU collapse): for every k >= 2 and epsilon > 0, one crisp credal set giving every cell positive mass under every prior and a deterministic policy strictly preferred among listed acts under both GBR and MLU achieves V_blind - V_alpha >= 1 - epsilon."
     - name: "unified_scaleL_upper"
-      informal: "Claim 4 (Unified scale-L upper bound): for k >= 2, alpha in [0, 1], L >= 1, and h represented by h' with upperScale h' <= L, V_ex - V_alpha <= min(1, max((k(1 - alpha) + alpha(k - 1)(L - 1)) / (k - (k - 1)alpha), ((k - 1)/k)L))."
+      informal: "Claim 4 (Unified scale-L upper bound): for k >= 2, alpha in [0, 1], L >= 1, and h represented by h' with upperScale h' <= L, every weakly conditionally optimal deterministic policy on a problem with positive cell widths satisfies V_ex - V_alpha <= min(1, max((k(1 - alpha) + alpha(k - 1)(L - 1)) / (k - (k - 1)alpha), ((k - 1)/k)L))."
     - name: "unified_scaleL_sharp"
       informal: "Claim 5 (Unified scale-L sharpness): for every k >= 2, alpha in [0, 1], L >= 1, and epsilon > 0, a strict-preference witness with upperScale h <= L achieves V_blind - V_alpha within epsilon of the unified scale-L bound."
     - name: "unitScale_basic_bound"
-      informal: "Claim 6 (Unit-scale specialization): L = 1 upper bound and strict-preference sharpness max(k(1 - alpha)/(k - (k - 1)alpha), 1 - 1/k), exact threshold alpha*_basic = k/(2k - 1), and strict crisp-vs-unit-scale separation on (0, k/(2k - 1))."
+      informal: "Claim 6 (Unit-scale specialization): for k >= 2 and alpha in [0, 1] with positive cell widths and weakly conditionally optimal deterministic policies, L = 1 upper bound and strict-preference sharpness max(k(1 - alpha)/(k - (k - 1)alpha), 1 - 1/k), exact threshold alpha*_basic = k/(2k - 1), and strict crisp-vs-unit-scale separation on (0, k/(2k - 1))."
     - name: "weak_pref_constant_one_abandonment"
       informal: "Claim 7 (Weak constant-1 abandonment): for k >= 2 and alpha in (0, k/(2k - 1)], a unit-scale basic infradistribution and weakly optimal policy with a constant-1 act achieves V_blind = 1 and exact loss k(1 - alpha)/(k - (k - 1)alpha)."
     - name: "alpha_zero_nonattainment"
-      informal: "Claim 8 (Alpha = 0 nonattainment): at alpha = 0 with a constant-1 act and positive update widths D_j > 0, every conditionally optimal policy satisfies sum_j D_j <= k * V_alpha and strictly V_ex - V_alpha < 1."
+      informal: "Claim 8 (Alpha = 0 nonattainment): for k >= 2 at alpha = 0 with a constant-1 act and positive update widths D_j > 0, every weakly conditionally optimal deterministic policy satisfies sum_j D_j <= k * V_alpha and strictly V_ex - V_alpha < 1."
     - name: "kosoy_scaleL_collapse_threshold"
-      informal: "Claim 9 (Scale-L collapse at alpha = 1 and L-invariance): at alpha = 1 the exact scale-L bound is min(1, ((k - 1)/k)L), hitting 1 iff L >= k/(k - 1), and for 1 <= L < k/(k - 1) the unified branch crossing occurs at alpha*_basic = k/(2k - 1) independently of L."
+      informal: "Claim 9 (Scale-L collapse at alpha = 1 and L-invariance): for k >= 2 and L >= 1 at alpha = 1 with positive cell widths and weakly conditionally optimal deterministic policies, the exact scale-L bound is min(1, ((k - 1)/k)L), hitting 1 iff L >= k/(k - 1), and for 1 <= L < k/(k - 1) the unified branch crossing occurs at alpha*_basic = k/(2k - 1) independently of L."
     - name: "update_preserves_basic_infra"
       informal: "Claim 10 (Update preservation): whenever D(h, E, g) > 0, updateRows preserves nonnegativity and endpoint normalizations and satisfies eval(update h E g hD) f = (eval h (glue E f g) - eval h (glue E 0 g)) / D(h, E, g) for all real f."
     - name: "updateWidth_inter_le_min"
@@ -324,6 +324,6 @@ alignment:
     - name: "alpha_zero_scale_drop_and_attainment"
       informal: "Claim 16 (Alpha = 0 scale edge cases): explicit 2-state singleton example with pushed scale 9 and 1-row unit-scale representation, and explicit 3-state 2-element event example attaining intrinsic scale 3."
     - name: "post_update_conservation_and_inconsistency"
-      informal: "Claim 17 (Post-update conservation and inconsistency law): for k >= 2, t >= 1, and alpha in (0, 1], every crisp sequential run SeqUpdate (const alpha) h F h' satisfies alpha * m'(Omega) + b' = alpha * upperScale h' <= 1, and the exact post-update dynamic-inconsistency supremum over finite deterministic decision problems is min(1, (k - 1)/(k alpha))."
+      informal: "Claim 17 (Post-update conservation and inconsistency law): for k >= 2, t >= 1, and alpha in (0, 1], every valid sequential run from a crisp start SeqUpdate (const alpha) h F h' satisfies alpha * m'(Omega) + b' = alpha * upperScale h' <= 1. Over such runs and subsequent finite k-cell problems at the same alpha with positive cell widths and weakly conditionally optimal deterministic policies, the loss supremum is min(1, (k - 1)/(k alpha))."
     - name: "kosoy_one_padded_uniqueness"
-      informal: "Claim 18 (Uniqueness of the one-padded g = 1 / alpha = 1 update): g = 1 is the unique unit-range continuation closing IsUnitScale at both row and intrinsic levels (for all n >= 2), and alpha = 1 is the unique constant continuation jointly closing IsUnitScale, eliminating crisp-vs-unit-scale separation, and preserving the time-uniform 1 - 1/k bound across all t >= 0 valid sequential runs SeqUpdate starting from any unit-scale basic infradistribution."
+      informal: "Claim 18 (Uniqueness of the one-padded g = 1 / alpha = 1 update): g = 1 is the unique unit-range continuation closing IsUnitScale at both row and intrinsic levels (for all n >= 2), and alpha = 1 is the unique constant continuation jointly closing IsUnitScale, eliminating crisp-vs-unit-scale separation, and preserving the time-uniform 1 - 1/k bound for k >= 2, positive cell widths and weakly conditionally optimal deterministic policies across all t >= 0 valid sequential runs SeqUpdate starting from any unit-scale basic infradistribution."
