@@ -423,25 +423,25 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "InfraBayesianUpdateUniqueness/Sanity.lean",
   "source_files": 8,
-  "sources_sha256": "6fd59993e1b8979d769f40133807f72eca665f2d4960824c0d9b0af1d0996a37",
+  "sources_sha256": "01a2e1ece76647fee9785d47664e92b751c89fecd2e25ccc08dc50d8690db582",
   "per_file_sha256": {
     "InfraBayesianUpdateUniqueness.lean": "e7aa35580bdba8fb9ce130f68804d67baa05ddf3c8d6c7d5011428fecbfc3613",
     "InfraBayesianUpdateUniqueness/Commutativity.lean": "9bf7a90cf4cc39423f5bf7b36bb48667591f49fb236bfb858b07d0868a111195",
-    "InfraBayesianUpdateUniqueness/Defs.lean": "dfcc8fe5630ccdfc70b13d471bacc39698bf87aa0a23642795b12f61f7280f5d",
+    "InfraBayesianUpdateUniqueness/Defs.lean": "26f085d8085278f0179b3de17a9481ca036207f6ccecbe8d1c0e8322ffef40c0",
     "InfraBayesianUpdateUniqueness/MasterUpper.lean": "d214bfacd20c73fddce0a6e1ded03103b71a40b71505ddce7701ee1413cd83c2",
-    "InfraBayesianUpdateUniqueness/Sanity.lean": "37a097ba9d157efe1852c7e22687b1b65c253c8cb5331988879a13d6c7cecae6",
-    "InfraBayesianUpdateUniqueness/ScaleAndPostUpdate.lean": "32eaf9f206ad62a3688580511bca735af45949a4d78517b91576a52fd0be821c",
-    "InfraBayesianUpdateUniqueness/SharpWitnesses.lean": "0871269d0ae4da87391454e3ec83593b4bd2c0044736bb966e5616d289229a52",
+    "InfraBayesianUpdateUniqueness/Sanity.lean": "568be43a85d05f50b26f634b27937ae346e80623776a98e23f1876f68978cf46",
+    "InfraBayesianUpdateUniqueness/ScaleAndPostUpdate.lean": "0bba87b2666cefd8b92caa3abe50e0b7a515cc38875af440be9ada648bbd4f0a",
+    "InfraBayesianUpdateUniqueness/SharpWitnesses.lean": "8cffc9a6b7738c40d25598e10c8065047dfa3894636da1a61910f73898be1e85",
     "InfraBayesianUpdateUniqueness/Verify.lean": "94d1a05863a134315ad84d422b3f758015cbe2119046779342c7c0a6a8e6ac31"
   },
   "inputs_sha256": {
     "InfraBayesianUpdateUniqueness/Verify.lean": "94d1a05863a134315ad84d422b3f758015cbe2119046779342c7c0a6a8e6ac31",
     "InfraBayesianUpdateUniqueness.lean": "e7aa35580bdba8fb9ce130f68804d67baa05ddf3c8d6c7d5011428fecbfc3613",
     "InfraBayesianUpdateUniqueness/Commutativity.lean": "9bf7a90cf4cc39423f5bf7b36bb48667591f49fb236bfb858b07d0868a111195",
-    "InfraBayesianUpdateUniqueness/Defs.lean": "dfcc8fe5630ccdfc70b13d471bacc39698bf87aa0a23642795b12f61f7280f5d",
+    "InfraBayesianUpdateUniqueness/Defs.lean": "26f085d8085278f0179b3de17a9481ca036207f6ccecbe8d1c0e8322ffef40c0",
     "InfraBayesianUpdateUniqueness/MasterUpper.lean": "d214bfacd20c73fddce0a6e1ded03103b71a40b71505ddce7701ee1413cd83c2",
-    "InfraBayesianUpdateUniqueness/ScaleAndPostUpdate.lean": "32eaf9f206ad62a3688580511bca735af45949a4d78517b91576a52fd0be821c",
-    "InfraBayesianUpdateUniqueness/SharpWitnesses.lean": "0871269d0ae4da87391454e3ec83593b4bd2c0044736bb966e5616d289229a52",
+    "InfraBayesianUpdateUniqueness/ScaleAndPostUpdate.lean": "0bba87b2666cefd8b92caa3abe50e0b7a515cc38875af440be9ada648bbd4f0a",
+    "InfraBayesianUpdateUniqueness/SharpWitnesses.lean": "8cffc9a6b7738c40d25598e10c8065047dfa3894636da1a61910f73898be1e85",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "e1bb296f58112558459ce4dc037341002ad643835f21ec139fbe5ce4d6821339"
   },
@@ -1082,7 +1082,12 @@
   "declarations_verified": 113,
   "axioms_stdout_sha256": "e905991b57825916e8db851118dc54bec0730bc5e75c2a9a9f57a8f14d8064cf",
   "kernel_audit": {
+    "custom_definition_count": 57,
     "ok": true,
+    "spec_comparator_checked": 60,
+    "spec_comparator_definitions_checked": 42,
+    "spec_comparator_theorems_checked": 18,
+    "spec_mismatches": [],
     "theorem_types": {
       "InfraBayesianUpdateUniqueness.Represents.V_alpha_eq": "∀ {n r₁ r₂ k m : Nat} {h₁ : InfraBayesianUpdateUniqueness.BasicInfra n r₁}   {h₂ : InfraBayesianUpdateUniqueness.BasicInfra n r₂},   InfraBayesianUpdateUniqueness.Represents h₁ h₂ →     ∀ (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (π : Fin k → Fin m),       Eq (InfraBayesianUpdateUniqueness.V_alpha h₁ dp π) (InfraBayesianUpdateUniqueness.V_alpha h₂ dp π)",
       "InfraBayesianUpdateUniqueness.Represents.V_blind_eq": "∀ {n r₁ r₂ k m : Nat} {h₁ : InfraBayesianUpdateUniqueness.BasicInfra n r₁}   {h₂ : InfraBayesianUpdateUniqueness.BasicInfra n r₂},   InfraBayesianUpdateUniqueness.Represents h₁ h₂ →     ∀ (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m),       Eq (InfraBayesianUpdateUniqueness.V_blind h₁ dp) (InfraBayesianUpdateUniqueness.V_blind h₂ dp)",
@@ -1198,7 +1203,6 @@
       "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment": "∀ {k : Nat},   instLENat.le 2 k →     ∀ {α : Real},       Real.instLT.lt 0 α →         Real.instLE.le α (instHDiv.hDiv k.cast (instHSub.hSub (instHMul.hMul 2 k.cast) 1)) →           Exists fun n =>             Exists fun r =>               Exists fun m =>                 Exists fun h =>                   Exists fun dp =>                     Exists fun hD =>                       Exists fun a₀ =>                         Exists fun π =>                           And (InfraBayesianUpdateUniqueness.IsUnitScale h)                             (And (∀ (i : Fin n), Eq (dp.util a₀ i) 1)                               (And (InfraBayesianUpdateUniqueness.IsCondOpt h dp α hD π)                                 (And (Eq (InfraBayesianUpdateUniqueness.V_blind h dp) 1)                                   (Eq                                     (instHSub.hSub (InfraBayesianUpdateUniqueness.V_blind h dp)                                       (InfraBayesianUpdateUniqueness.V_alpha h dp π))                                     (instHDiv.hDiv (instHMul.hMul k.cast (instHSub.hSub 1 α))                                       (instHSub.hSub k.cast (instHMul.hMul (instHSub.hSub k.cast 1) α)))))))",
       "InfraBayesianUpdateUniqueness.zero_entry_breaks_intrinsic_unitScale": "∀ {n : Nat},   instLENat.le 3 n →     ∀ {g : Fin n → Real} {z : Fin n},       Eq (g z) 0 →         Exists fun h =>           Exists fun E =>             Exists fun hD =>               And (InfraBayesianUpdateUniqueness.IsCrisp h)                 (∀ {r' : Nat} (h' : InfraBayesianUpdateUniqueness.BasicInfra n r'),                   InfraBayesianUpdateUniqueness.Represents h' (InfraBayesianUpdateUniqueness.update h E g hD) →                     Not (InfraBayesianUpdateUniqueness.IsUnitScale h'))"
     },
-    "verify_axiom_queries_count": 113,
     "trusted_definition_surface": [
       "InfraBayesianUpdateUniqueness.AMeasure (InfraBayesianUpdateUniqueness.Defs)",
       "InfraBayesianUpdateUniqueness.AMeasure.b (InfraBayesianUpdateUniqueness.Defs)",
@@ -1258,206 +1262,83 @@
       "InfraBayesianUpdateUniqueness.upperScale (InfraBayesianUpdateUniqueness.Defs)",
       "InfraBayesianUpdateUniqueness.upperScale._proof_1 (InfraBayesianUpdateUniqueness.Defs)"
     ],
-    "custom_definition_count": 57,
-    "spec_comparator_checked": 60,
-    "spec_comparator_theorems_checked": 18,
-    "spec_comparator_definitions_checked": 42,
-    "spec_mismatches": []
+    "verify_axiom_queries_count": 113
   },
   "kernel_fidelity": {
-    "ok": true,
-    "errors": [],
-    "spec_module": "Challenge",
-    "statements": {
-      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper": "∀ {n r k m : ℕ}, 2 ≤ k → ∀ {α : ℝ}, 0 ≤ α → α ≤ 1 → ∀ (h : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.IsCrisp h → ∀ (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCondOpt h dp α hD π → InfraBayesianUpdateUniqueness.V_ex h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π ≤ max (1 - α) (1 - 1 / ↑k)",
-      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp": "∀ {k : ℕ}, 2 ≤ k → ∀ {α : ℝ}, 0 ≤ α → α ≤ 1 → ∀ {ε : ℝ}, 0 < ε → ∃ (n : ℕ) (r : ℕ) (m : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCrisp h ∧ InfraBayesianUpdateUniqueness.StrictCondPref h dp α hD π ∧ max (1 - α) (1 - 1 / ↑k) - ε ≤ InfraBayesianUpdateUniqueness.V_blind h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π",
-      "InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse": "∀ {k : ℕ}, 2 ≤ k → ∀ {ε : ℝ}, 0 < ε → ∃ (n : ℕ) (r : ℕ) (m : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCrisp h ∧ (∀ (idx : Fin r) (j : Fin k), 0 < InfraBayesianUpdateUniqueness.eventMass (h.rows idx) (dp.event j)) ∧ (∀ (j : Fin k) (a : Fin m), a ≠ π j → InfraBayesianUpdateUniqueness.gbrEval h (dp.event j) (dp.util a) < InfraBayesianUpdateUniqueness.gbrEval h (dp.event j) (dp.util (π j))) ∧ (∀ (j : Fin k) (a : Fin m), a ≠ π j → InfraBayesianUpdateUniqueness.mluEval h (dp.event j) (dp.util a) < InfraBayesianUpdateUniqueness.mluEval h (dp.event j) (dp.util (π j))) ∧ 1 - ε ≤ InfraBayesianUpdateUniqueness.V_blind h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π",
-      "InfraBayesianUpdateUniqueness.unified_scaleL_upper": "∀ {n r r' k m : ℕ}, 2 ≤ k → ∀ {α L : ℝ}, 0 ≤ α → α ≤ 1 → 1 ≤ L → ∀ (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r'), InfraBayesianUpdateUniqueness.Represents h' h → InfraBayesianUpdateUniqueness.upperScale h' ≤ L → ∀ (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCondOpt h dp α hD π → InfraBayesianUpdateUniqueness.V_ex h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π ≤ min 1 (max ((↑k * (1 - α) + α * (↑k - 1) * (L - 1)) / (↑k - (↑k - 1) * α)) ((↑k - 1) / ↑k * L))",
-      "InfraBayesianUpdateUniqueness.unified_scaleL_sharp": "∀ {k : ℕ}, 2 ≤ k → ∀ {α L : ℝ}, 0 ≤ α → α ≤ 1 → 1 ≤ L → ∀ {ε : ℝ}, 0 < ε → ∃ (n : ℕ) (r : ℕ) (m : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.upperScale h ≤ L ∧ InfraBayesianUpdateUniqueness.StrictCondPref h dp α hD π ∧ min 1 (max ((↑k * (1 - α) + α * (↑k - 1) * (L - 1)) / (↑k - (↑k - 1) * α)) ((↑k - 1) / ↑k * L)) - ε ≤ InfraBayesianUpdateUniqueness.V_blind h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π",
-      "InfraBayesianUpdateUniqueness.unitScale_basic_bound": "∀ {k : ℕ}, 2 ≤ k → ∀ {α : ℝ}, 0 ≤ α → α ≤ 1 → (∀ {n r r' m : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r'), InfraBayesianUpdateUniqueness.Represents h' h → InfraBayesianUpdateUniqueness.IsUnitScale h' → ∀ (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCondOpt h dp α hD π → InfraBayesianUpdateUniqueness.V_ex h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π ≤ max (↑k * (1 - α) / (↑k - (↑k - 1) * α)) (1 - 1 / ↑k)) ∧ (∀ {ε : ℝ}, 0 < ε → ∃ (n : ℕ) (r : ℕ) (m : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsUnitScale h ∧ InfraBayesianUpdateUniqueness.StrictCondPref h dp α hD π ∧ max (↑k * (1 - α) / (↑k - (↑k - 1) * α)) (1 - 1 / ↑k) - ε ≤ InfraBayesianUpdateUniqueness.V_blind h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π) ∧ (1 - 1 / ↑k ≤ ↑k * (1 - α) / (↑k - (↑k - 1) * α) ↔ α ≤ ↑k / (2 * ↑k - 1)) ∧ (0 < α → α < ↑k / (2 * ↑k - 1) → max (1 - α) (1 - 1 / ↑k) < max (↑k * (1 - α) / (↑k - (↑k - 1) * α)) (1 - 1 / ↑k))",
-      "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment": "∀ {k : ℕ}, 2 ≤ k → ∀ {α : ℝ}, 0 < α → α ≤ ↑k / (2 * ↑k - 1) → ∃ (n : ℕ) (r : ℕ) (m : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (a₀ : Fin m) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsUnitScale h ∧ (∀ (i : Fin n), dp.util a₀ i = 1) ∧ InfraBayesianUpdateUniqueness.IsCondOpt h dp α hD π ∧ InfraBayesianUpdateUniqueness.V_blind h dp = 1 ∧ InfraBayesianUpdateUniqueness.V_blind h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π = ↑k * (1 - α) / (↑k - (↑k - 1) * α)",
-      "InfraBayesianUpdateUniqueness.alpha_zero_nonattainment": "∀ {n r k m : ℕ}, 2 ≤ k → ∀ (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => 0) (a₀ : Fin m), (∀ (i : Fin n), dp.util a₀ i = 1) → ∀ (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCondOpt h dp 0 hD π → (∑ j : Fin k, InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => 0) ≤ ↑k * InfraBayesianUpdateUniqueness.V_alpha h dp π ∧ InfraBayesianUpdateUniqueness.V_ex h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π < 1",
-      "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold": "∀ {k : ℕ}, 2 ≤ k → ∀ {L : ℝ}, 1 ≤ L → (∀ {n r r' m : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r'), InfraBayesianUpdateUniqueness.Represents h' h → InfraBayesianUpdateUniqueness.upperScale h' ≤ L → ∀ (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => 1) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCondOpt h dp 1 hD π → InfraBayesianUpdateUniqueness.V_ex h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π ≤ min 1 ((↑k - 1) / ↑k * L)) ∧ (∀ {ε : ℝ}, 0 < ε → ∃ (n : ℕ) (r : ℕ) (m : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => 1) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.upperScale h ≤ L ∧ InfraBayesianUpdateUniqueness.StrictCondPref h dp 1 hD π ∧ min 1 ((↑k - 1) / ↑k * L) - ε ≤ InfraBayesianUpdateUniqueness.V_blind h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π) ∧ (min 1 ((↑k - 1) / ↑k * L) = 1 ↔ ↑k / (↑k - 1) ≤ L) ∧ (L < ↑k / (↑k - 1) → ∀ {α : ℝ}, 0 ≤ α → α ≤ 1 → ((↑k - 1) / ↑k * L ≤ (↑k * (1 - α) + α * (↑k - 1) * (L - 1)) / (↑k - (↑k - 1) * α) ↔ α ≤ ↑k / (2 * ↑k - 1)))",
-      "InfraBayesianUpdateUniqueness.update_preserves_basic_infra": "∀ {n r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (E : Finset (Fin n)) (g : Fin n → ℝ) (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h E g), (∀ (idx : Fin r) (i : Fin n), 0 ≤ (InfraBayesianUpdateUniqueness.updateRows h E g idx).m i) ∧ (∀ (idx : Fin r), 0 ≤ (InfraBayesianUpdateUniqueness.updateRows h E g idx).b) ∧ (InfraBayesianUpdateUniqueness.evalRows (InfraBayesianUpdateUniqueness.updateRows h E g) ⋯ fun (x : Fin n) => 0) = 0 ∧ (InfraBayesianUpdateUniqueness.evalRows (InfraBayesianUpdateUniqueness.updateRows h E g) ⋯ fun (x : Fin n) => 1) = 1 ∧ ∀ (f : Fin n → ℝ), InfraBayesianUpdateUniqueness.eval (InfraBayesianUpdateUniqueness.update h E g hD) f = (InfraBayesianUpdateUniqueness.eval h (InfraBayesianUpdateUniqueness.glue E f g) - InfraBayesianUpdateUniqueness.eval h (InfraBayesianUpdateUniqueness.glue E (fun (x : Fin n) => 0) g)) / InfraBayesianUpdateUniqueness.updateWidth h E g",
-      "InfraBayesianUpdateUniqueness.updateWidth_inter_le_min": "∀ {n r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (E₁ E₂ : Finset (Fin n)) (g : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ g i ∧ g i ≤ 1) → 0 ≤ InfraBayesianUpdateUniqueness.updateWidth h (E₁ ∩ E₂) g ∧ InfraBayesianUpdateUniqueness.updateWidth h (E₁ ∩ E₂) g ≤ min (InfraBayesianUpdateUniqueness.updateWidth h E₁ g) (InfraBayesianUpdateUniqueness.updateWidth h E₂ g)",
-      "InfraBayesianUpdateUniqueness.updateWidth_compose": "∀ {n r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (E₁ E₂ : Finset (Fin n)) (g : Fin n → ℝ) (hD₁ : 0 < InfraBayesianUpdateUniqueness.updateWidth h E₁ g), InfraBayesianUpdateUniqueness.updateWidth (InfraBayesianUpdateUniqueness.update h E₁ g hD₁) E₂ g = InfraBayesianUpdateUniqueness.updateWidth h (E₁ ∩ E₂) g / InfraBayesianUpdateUniqueness.updateWidth h E₁ g",
-      "InfraBayesianUpdateUniqueness.update_commutes_rows_and_eval": "∀ {n r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (E₁ E₂ : Finset (Fin n)) (g : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ g i ∧ g i ≤ 1) → ∀ (hD₁₂ : 0 < InfraBayesianUpdateUniqueness.updateWidth h (E₁ ∩ E₂) g), ∃ (hD₁ : 0 < InfraBayesianUpdateUniqueness.updateWidth h E₁ g) (hD₂ : 0 < InfraBayesianUpdateUniqueness.updateWidth h E₂ g) (hD₁₂' : 0 < InfraBayesianUpdateUniqueness.updateWidth (InfraBayesianUpdateUniqueness.update h E₁ g hD₁) E₂ g) (hD₂₁' : 0 < InfraBayesianUpdateUniqueness.updateWidth (InfraBayesianUpdateUniqueness.update h E₂ g hD₂) E₁ g), (InfraBayesianUpdateUniqueness.update (InfraBayesianUpdateUniqueness.update h E₁ g hD₁) E₂ g hD₁₂').rows = (InfraBayesianUpdateUniqueness.update h (E₁ ∩ E₂) g hD₁₂).rows ∧ (InfraBayesianUpdateUniqueness.update (InfraBayesianUpdateUniqueness.update h E₂ g hD₂) E₁ g hD₂₁').rows = (InfraBayesianUpdateUniqueness.update h (E₁ ∩ E₂) g hD₁₂).rows ∧ (∀ (f : Fin n → ℝ), InfraBayesianUpdateUniqueness.eval (InfraBayesianUpdateUniqueness.update (InfraBayesianUpdateUniqueness.update h E₁ g hD₁) E₂ g hD₁₂') f = InfraBayesianUpdateUniqueness.eval (InfraBayesianUpdateUniqueness.update h (E₁ ∩ E₂) g hD₁₂) f) ∧ ∀ (f : Fin n → ℝ), InfraBayesianUpdateUniqueness.eval (InfraBayesianUpdateUniqueness.update (InfraBayesianUpdateUniqueness.update h E₂ g hD₂) E₁ g hD₂₁') f = InfraBayesianUpdateUniqueness.eval (InfraBayesianUpdateUniqueness.update h (E₁ ∩ E₂) g hD₁₂) f",
-      "InfraBayesianUpdateUniqueness.seqUpdate_eq_interEvents": "∀ {n r t : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (F : Fin t → Finset (Fin n)) (g : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ g i ∧ g i ≤ 1) → (∀ (h_seq : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.SeqUpdate g h F h_seq → ∃ (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h (InfraBayesianUpdateUniqueness.interEvents F) g), h_seq = InfraBayesianUpdateUniqueness.update h (InfraBayesianUpdateUniqueness.interEvents F) g hD ∧ h_seq.rows = (InfraBayesianUpdateUniqueness.update h (InfraBayesianUpdateUniqueness.interEvents F) g hD).rows ∧ ∀ (f : Fin n → ℝ), InfraBayesianUpdateUniqueness.eval h_seq f = InfraBayesianUpdateUniqueness.eval (InfraBayesianUpdateUniqueness.update h (InfraBayesianUpdateUniqueness.interEvents F) g hD) f) ∧ ∀ (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h (InfraBayesianUpdateUniqueness.interEvents F) g), ∃ (h_seq : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.SeqUpdate g h F h_seq ∧ h_seq = InfraBayesianUpdateUniqueness.update h (InfraBayesianUpdateUniqueness.interEvents F) g hD ∧ h_seq.rows = (InfraBayesianUpdateUniqueness.update h (InfraBayesianUpdateUniqueness.interEvents F) g hD).rows ∧ ∀ (f : Fin n → ℝ), InfraBayesianUpdateUniqueness.eval h_seq f = InfraBayesianUpdateUniqueness.eval (InfraBayesianUpdateUniqueness.update h (InfraBayesianUpdateUniqueness.interEvents F) g hD) f",
-      "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic": "∀ {n r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.IsCrisp h → ∀ (F : Finset (Fin n)) {α : ℝ}, 0 ≤ α → α ≤ 1 → ∀ (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h F fun (x : Fin n) => α), (InfraBayesianUpdateUniqueness.updateWidth h F fun (x : Fin n) => α) = (1 - α) * InfraBayesianUpdateUniqueness.lowerEventProb h F + α * InfraBayesianUpdateUniqueness.upperEventProb h F ∧ InfraBayesianUpdateUniqueness.upperScale (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin n) => α) hD) = InfraBayesianUpdateUniqueness.upperEventProb h F / ((1 - α) * InfraBayesianUpdateUniqueness.lowerEventProb h F + α * InfraBayesianUpdateUniqueness.upperEventProb h F) ∧ 1 ≤ InfraBayesianUpdateUniqueness.upperScale (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin n) => α) hD) ∧ (0 < α → InfraBayesianUpdateUniqueness.upperScale (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin n) => α) hD) ≤ 1 / α) ∧ (0 < α → ∀ (t : ℝ), 0 ≤ t → t ≤ α → (InfraBayesianUpdateUniqueness.eval (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin n) => α) hD) fun (x : Fin n) => t) = InfraBayesianUpdateUniqueness.upperScale (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin n) => α) hD) * t) ∧ (0 < α → ∀ {r' : ℕ} (h' : InfraBayesianUpdateUniqueness.BasicInfra n r'), InfraBayesianUpdateUniqueness.Represents h' (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin n) => α) hD) → InfraBayesianUpdateUniqueness.upperEventProb h F / ((1 - α) * InfraBayesianUpdateUniqueness.lowerEventProb h F + α * InfraBayesianUpdateUniqueness.upperEventProb h F) ≤ InfraBayesianUpdateUniqueness.upperScale h')",
-      "InfraBayesianUpdateUniqueness.alpha_zero_scale_drop_and_attainment": "(∃ (h : InfraBayesianUpdateUniqueness.BasicInfra 2 2) (F : Finset (Fin 2)) (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h F fun (x : Fin 2) => 0) (h' : InfraBayesianUpdateUniqueness.BasicInfra 2 1), InfraBayesianUpdateUniqueness.IsCrisp h ∧ F.card = 1 ∧ InfraBayesianUpdateUniqueness.upperScale (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin 2) => 0) hD) = 9 ∧ InfraBayesianUpdateUniqueness.Represents h' (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin 2) => 0) hD) ∧ InfraBayesianUpdateUniqueness.upperScale h' = 1) ∧ ∃ (h : InfraBayesianUpdateUniqueness.BasicInfra 3 2) (F : Finset (Fin 3)) (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h F fun (x : Fin 3) => 0), InfraBayesianUpdateUniqueness.IsCrisp h ∧ F.card = 2 ∧ InfraBayesianUpdateUniqueness.upperScale (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin 3) => 0) hD) = 3 ∧ ∀ {r' : ℕ} (h' : InfraBayesianUpdateUniqueness.BasicInfra 3 r'), InfraBayesianUpdateUniqueness.Represents h' (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin 3) => 0) hD) → 3 ≤ InfraBayesianUpdateUniqueness.upperScale h'",
-      "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency": "∀ {k t : ℕ}, 2 ≤ k → 1 ≤ t → ∀ {α : ℝ}, 0 < α → α ≤ 1 → (∀ {n r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.IsCrisp h → ∀ (F : Fin t → Finset (Fin n)) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.SeqUpdate (fun (x : Fin n) => α) h F h' → ∀ (idx : Fin r), α * InfraBayesianUpdateUniqueness.rowMass (h'.rows idx) + (h'.rows idx).b = α * InfraBayesianUpdateUniqueness.upperScale h' ∧ α * InfraBayesianUpdateUniqueness.upperScale h' ≤ 1) ∧ (∀ {n r m : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.IsCrisp h → ∀ (F : Fin t → Finset (Fin n)) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.SeqUpdate (fun (x : Fin n) => α) h F h' → ∀ (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h' (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCondOpt h' dp α hD π → InfraBayesianUpdateUniqueness.V_ex h' dp - InfraBayesianUpdateUniqueness.V_alpha h' dp π ≤ min 1 ((↑k - 1) / (↑k * α))) ∧ ∀ {ε : ℝ}, 0 < ε → ∃ (n : ℕ) (r : ℕ) (m : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (F : Fin t → Finset (Fin n)) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h' (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCrisp h ∧ InfraBayesianUpdateUniqueness.SeqUpdate (fun (x : Fin n) => α) h F h' ∧ InfraBayesianUpdateUniqueness.StrictCondPref h' dp α hD π ∧ min 1 ((↑k - 1) / (↑k * α)) - ε ≤ InfraBayesianUpdateUniqueness.V_blind h' dp - InfraBayesianUpdateUniqueness.V_alpha h' dp π",
-      "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness": "(∀ {n : ℕ}, 2 ≤ n → ∀ (g : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ g i ∧ g i ≤ 1) → ((g = fun (x : Fin n) => 1) ↔ ∀ {r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.IsUnitScale h → ∀ (E : Finset (Fin n)) (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h E g), InfraBayesianUpdateUniqueness.IsUnitScale (InfraBayesianUpdateUniqueness.update h E g hD))) ∧ (∀ {n : ℕ}, 2 ≤ n → ∀ (g : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ g i ∧ g i ≤ 1) → ((g = fun (x : Fin n) => 1) ↔ ∀ {r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.IsUnitScale h → ∀ (E : Finset (Fin n)) (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h E g), ∃ (r' : ℕ) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r'), InfraBayesianUpdateUniqueness.Represents h' (InfraBayesianUpdateUniqueness.update h E g hD) ∧ InfraBayesianUpdateUniqueness.IsUnitScale h')) ∧ ∀ {α : ℝ}, 0 ≤ α → α ≤ 1 → (α = 1 ↔ (∀ {n r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.IsUnitScale h → ∀ (E : Finset (Fin n)) (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h E fun (x : Fin n) => α), InfraBayesianUpdateUniqueness.IsUnitScale (InfraBayesianUpdateUniqueness.update h E (fun (x : Fin n) => α) hD)) ∧ (∀ {k : ℕ}, 2 ≤ k → max (↑k * (1 - α) / (↑k - (↑k - 1) * α)) (1 - 1 / ↑k) = max (1 - α) (1 - 1 / ↑k)) ∧ ∀ {n r k m t : ℕ}, 2 ≤ k → ∀ (h : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.IsUnitScale h → ∀ (F : Fin t → Finset (Fin n)) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.SeqUpdate (fun (x : Fin n) => α) h F h' → ∀ (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h' (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCondOpt h' dp α hD π → InfraBayesianUpdateUniqueness.V_ex h' dp - InfraBayesianUpdateUniqueness.V_alpha h' dp π ≤ 1 - 1 / ↑k)"
-    },
-    "statement_sha256": {
-      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper": "aeae58f1bfa50dae05727170ea288fea22d3efb8b7fe3ec73c420385c4ecc647",
-      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp": "7898004a945713a4c9a63d76e6fd03c2dc0dc2c46322e9650260352d68f58fad",
-      "InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse": "d790132bcb433f7e179609a2c5d336de6483fd7618f81cdb124018e720c4a106",
-      "InfraBayesianUpdateUniqueness.unified_scaleL_upper": "8ef2f0e7d269f84c74847c1e5f0f1300798b910676807202a43dc13d3f39d6c9",
-      "InfraBayesianUpdateUniqueness.unified_scaleL_sharp": "65ddb595b642af009db2090b393f13be2e58c025e8772321a854188ad44bda0c",
-      "InfraBayesianUpdateUniqueness.unitScale_basic_bound": "7d2d1f24b6174f833864ca568c3d9cef2c04d4ce516cbad7292b08edff543da1",
-      "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment": "23517b9921e32e837499f8a3a374f2b77ae4d18ca93ce34ad0a6762be71c3d0e",
-      "InfraBayesianUpdateUniqueness.alpha_zero_nonattainment": "4ad43b791fa4f88f6cee472eb5803246a58b7a287287b0eb1995af27c91ff181",
-      "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold": "bedf8066aa2c3338d7ed948574b413431cfeb3ec77ff3eb9060fc808064f456e",
-      "InfraBayesianUpdateUniqueness.update_preserves_basic_infra": "0d7cb0e6917268c1d62c451493c74de82c3f6e9aa05ce82122bebd55a9457e74",
-      "InfraBayesianUpdateUniqueness.updateWidth_inter_le_min": "d38cb2113b6403fc78b094faede3c8a375a4ff72e659510b7bbe55cb19488cb9",
-      "InfraBayesianUpdateUniqueness.updateWidth_compose": "610827766aabfedad39cf843828a33c88ac8a262ecb1749ae2ae55788037b2bf",
-      "InfraBayesianUpdateUniqueness.update_commutes_rows_and_eval": "c1ba4966a6087726194e63f9f097a2eb5ebd7352aa073ff8e8db7c1e3e565d4d",
-      "InfraBayesianUpdateUniqueness.seqUpdate_eq_interEvents": "7208fc183302b94fffe66cc7ec43bb1f4d7d393846d80d649c2448621e46f476",
-      "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic": "3475296c5ee687804bdc27a9ccf344fe9e47787c6943de6a6e08a2f9463eff46",
-      "InfraBayesianUpdateUniqueness.alpha_zero_scale_drop_and_attainment": "7aa39aa21c46b7203473f75aff9908e2d247da8f6f77d7dd236e8e7bad874ec0",
-      "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency": "e010326d962a4e557aa23d7338d174f7b5f117182db52f62851f763bf4fdf534",
-      "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness": "8cdbd423c4024ada6a71738055b4725ae7c5628d6d2c6459ccfc394c34f320c1"
-    },
     "binders": {
-      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper": 14,
-      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp": 7,
-      "InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse": 4,
-      "InfraBayesianUpdateUniqueness.unified_scaleL_upper": 19,
-      "InfraBayesianUpdateUniqueness.unified_scaleL_sharp": 9,
-      "InfraBayesianUpdateUniqueness.unitScale_basic_bound": 5,
-      "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment": 5,
       "InfraBayesianUpdateUniqueness.alpha_zero_nonattainment": 12,
-      "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold": 4,
-      "InfraBayesianUpdateUniqueness.update_preserves_basic_infra": 6,
-      "InfraBayesianUpdateUniqueness.updateWidth_inter_le_min": 7,
-      "InfraBayesianUpdateUniqueness.updateWidth_compose": 7,
-      "InfraBayesianUpdateUniqueness.update_commutes_rows_and_eval": 8,
-      "InfraBayesianUpdateUniqueness.seqUpdate_eq_interEvents": 7,
-      "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic": 9,
       "InfraBayesianUpdateUniqueness.alpha_zero_scale_drop_and_attainment": 0,
+      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp": 7,
+      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper": 14,
+      "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic": 9,
+      "InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse": 4,
+      "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness": 0,
+      "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold": 4,
       "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency": 7,
-      "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness": 0
+      "InfraBayesianUpdateUniqueness.seqUpdate_eq_interEvents": 7,
+      "InfraBayesianUpdateUniqueness.unified_scaleL_sharp": 9,
+      "InfraBayesianUpdateUniqueness.unified_scaleL_upper": 19,
+      "InfraBayesianUpdateUniqueness.unitScale_basic_bound": 5,
+      "InfraBayesianUpdateUniqueness.updateWidth_compose": 7,
+      "InfraBayesianUpdateUniqueness.updateWidth_inter_le_min": 7,
+      "InfraBayesianUpdateUniqueness.update_commutes_rows_and_eval": 8,
+      "InfraBayesianUpdateUniqueness.update_preserves_basic_infra": 6,
+      "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment": 5
     },
-    "witness_coverage": {
-      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper": "required",
-      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp": "required",
-      "InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse": "required",
-      "InfraBayesianUpdateUniqueness.unified_scaleL_upper": "required",
-      "InfraBayesianUpdateUniqueness.unified_scaleL_sharp": "required",
-      "InfraBayesianUpdateUniqueness.unitScale_basic_bound": "required",
-      "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment": "required",
-      "InfraBayesianUpdateUniqueness.alpha_zero_nonattainment": "required",
-      "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold": "required",
-      "InfraBayesianUpdateUniqueness.update_preserves_basic_infra": "required",
-      "InfraBayesianUpdateUniqueness.updateWidth_inter_le_min": "required",
-      "InfraBayesianUpdateUniqueness.updateWidth_compose": "required",
-      "InfraBayesianUpdateUniqueness.update_commutes_rows_and_eval": "required",
-      "InfraBayesianUpdateUniqueness.seqUpdate_eq_interEvents": "required",
-      "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic": "required",
-      "InfraBayesianUpdateUniqueness.alpha_zero_scale_drop_and_attainment": "inapplicable",
-      "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency": "required",
-      "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness": "inapplicable"
-    },
-    "nonvacuity": {
-      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper": "∃ (n : ℕ) (r : ℕ) (k : ℕ) (m : ℕ) (_ : 2 ≤ k) (α : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (_ : InfraBayesianUpdateUniqueness.IsCrisp h) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m) (_ : InfraBayesianUpdateUniqueness.IsCondOpt h dp α hD π), True",
-      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp": "∃ (k : ℕ) (_ : 2 ≤ k) (α : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1) (ε : ℝ) (_ : 0 < ε), True",
-      "InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse": "∃ (k : ℕ) (_ : 2 ≤ k) (ε : ℝ) (_ : 0 < ε), True",
-      "InfraBayesianUpdateUniqueness.unified_scaleL_upper": "∃ (n : ℕ) (r : ℕ) (r' : ℕ) (k : ℕ) (m : ℕ) (_ : 2 ≤ k) (α : ℝ) (L : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1) (_ : 1 ≤ L) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r') (_ : InfraBayesianUpdateUniqueness.Represents h' h) (_ : InfraBayesianUpdateUniqueness.upperScale h' ≤ L) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m) (_ : InfraBayesianUpdateUniqueness.IsCondOpt h dp α hD π), True",
-      "InfraBayesianUpdateUniqueness.unified_scaleL_sharp": "∃ (k : ℕ) (_ : 2 ≤ k) (α : ℝ) (L : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1) (_ : 1 ≤ L) (ε : ℝ) (_ : 0 < ε), True",
-      "InfraBayesianUpdateUniqueness.unitScale_basic_bound": "∃ (k : ℕ) (_ : 2 ≤ k) (α : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1), True",
-      "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment": "∃ (k : ℕ) (_ : 2 ≤ k) (α : ℝ) (_ : 0 < α) (_ : α ≤ ↑k / (2 * ↑k - 1)), True",
-      "InfraBayesianUpdateUniqueness.alpha_zero_nonattainment": "∃ (n : ℕ) (r : ℕ) (k : ℕ) (m : ℕ) (_ : 2 ≤ k) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => 0) (a₀ : Fin m) (_ : ∀ (i : Fin n), dp.util a₀ i = 1) (π : Fin k → Fin m) (_ : InfraBayesianUpdateUniqueness.IsCondOpt h dp 0 hD π), True",
-      "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold": "∃ (k : ℕ) (_ : 2 ≤ k) (L : ℝ) (_ : 1 ≤ L), True",
-      "InfraBayesianUpdateUniqueness.update_preserves_basic_infra": "∃ (n : ℕ) (r : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (E : Finset (Fin n)) (g : Fin n → ℝ) (_ : 0 < InfraBayesianUpdateUniqueness.updateWidth h E g), True",
-      "InfraBayesianUpdateUniqueness.updateWidth_inter_le_min": "∃ (n : ℕ) (r : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (E₁ : Finset (Fin n)) (E₂ : Finset (Fin n)) (g : Fin n → ℝ) (_ : ∀ (i : Fin n), 0 ≤ g i ∧ g i ≤ 1), True",
-      "InfraBayesianUpdateUniqueness.updateWidth_compose": "∃ (n : ℕ) (r : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (E₁ : Finset (Fin n)) (E₂ : Finset (Fin n)) (g : Fin n → ℝ) (_ : 0 < InfraBayesianUpdateUniqueness.updateWidth h E₁ g), True",
-      "InfraBayesianUpdateUniqueness.update_commutes_rows_and_eval": "∃ (n : ℕ) (r : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (E₁ : Finset (Fin n)) (E₂ : Finset (Fin n)) (g : Fin n → ℝ) (_ : ∀ (i : Fin n), 0 ≤ g i ∧ g i ≤ 1) (_ : 0 < InfraBayesianUpdateUniqueness.updateWidth h (E₁ ∩ E₂) g), True",
-      "InfraBayesianUpdateUniqueness.seqUpdate_eq_interEvents": "∃ (n : ℕ) (r : ℕ) (t : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (F : Fin t → Finset (Fin n)) (g : Fin n → ℝ) (_ : ∀ (i : Fin n), 0 ≤ g i ∧ g i ≤ 1), True",
-      "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic": "∃ (n : ℕ) (r : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (_ : InfraBayesianUpdateUniqueness.IsCrisp h) (F : Finset (Fin n)) (α : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1) (_ : 0 < InfraBayesianUpdateUniqueness.updateWidth h F fun (x : Fin n) => α), True",
-      "InfraBayesianUpdateUniqueness.alpha_zero_scale_drop_and_attainment": "True",
-      "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency": "∃ (k : ℕ) (t : ℕ) (_ : 2 ≤ k) (_ : 1 ≤ t) (α : ℝ) (_ : 0 < α) (_ : α ≤ 1), True",
-      "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness": "True"
-    },
-    "witnesses": {
-      "InfraBayesianUpdateUniqueness.alpha_zero_nonattainment": [
-        "InfraBayesianUpdateUniqueness.Sanity.alpha_zero_nonattainment_nonvacuous"
+    "definition_tests": {
+      "affirmative": [
+        "InfraBayesianUpdateUniqueness.Sanity.condExp_pos",
+        "InfraBayesianUpdateUniqueness.Sanity.decisionProblem_policyPayoff_pos",
+        "InfraBayesianUpdateUniqueness.Sanity.evalRow_and_scale_affirmative",
+        "InfraBayesianUpdateUniqueness.Sanity.evalRows_pos",
+        "InfraBayesianUpdateUniqueness.Sanity.eval_and_upperScale_tests",
+        "InfraBayesianUpdateUniqueness.Sanity.gbr_and_mlu_tests",
+        "InfraBayesianUpdateUniqueness.Sanity.glue_and_interEvents_tests",
+        "InfraBayesianUpdateUniqueness.Sanity.isCrisp_affirmative_and_negative",
+        "InfraBayesianUpdateUniqueness.Sanity.isUnitScale_affirmative_and_negative",
+        "InfraBayesianUpdateUniqueness.Sanity.lowerEventProb_pos",
+        "InfraBayesianUpdateUniqueness.Sanity.represents_affirmative_and_negative",
+        "InfraBayesianUpdateUniqueness.Sanity.seqUpdate_pos",
+        "InfraBayesianUpdateUniqueness.Sanity.uniformTwo_isCrisp",
+        "InfraBayesianUpdateUniqueness.Sanity.uniformTwo_width_pos",
+        "InfraBayesianUpdateUniqueness.Sanity.uniformTwo_width_zero_pos",
+        "InfraBayesianUpdateUniqueness.Sanity.uniformTwo_zero_width_pos",
+        "InfraBayesianUpdateUniqueness.Sanity.updateRows_pos",
+        "InfraBayesianUpdateUniqueness.Sanity.updateWidth_and_update_tests",
+        "InfraBayesianUpdateUniqueness.Sanity.upperEventProb_pos",
+        "InfraBayesianUpdateUniqueness.Sanity.values_and_condOpt_tests"
       ],
-      "InfraBayesianUpdateUniqueness.alpha_zero_scale_drop_and_attainment": [],
-      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp": [
-        "InfraBayesianUpdateUniqueness.Sanity.crisp_dynamic_inconsistency_sharp_nonvacuous"
-      ],
-      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper": [
-        "InfraBayesianUpdateUniqueness.Sanity.crisp_dynamic_inconsistency_upper_nonvacuous"
-      ],
-      "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic": [
-        "InfraBayesianUpdateUniqueness.Sanity.crisp_update_scale_evolution_and_intrinsic_nonvacuous"
-      ],
-      "InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse": [
-        "InfraBayesianUpdateUniqueness.Sanity.gbr_and_mlu_total_collapse_nonvacuous"
-      ],
-      "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness": [],
-      "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold": [
-        "InfraBayesianUpdateUniqueness.Sanity.kosoy_scaleL_collapse_threshold_nonvacuous"
-      ],
-      "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency": [
-        "InfraBayesianUpdateUniqueness.Sanity.post_update_conservation_and_inconsistency_nonvacuous"
-      ],
-      "InfraBayesianUpdateUniqueness.seqUpdate_eq_interEvents": [
-        "InfraBayesianUpdateUniqueness.Sanity.seqUpdate_eq_interEvents_nonvacuous"
-      ],
-      "InfraBayesianUpdateUniqueness.unified_scaleL_sharp": [
-        "InfraBayesianUpdateUniqueness.Sanity.unified_scaleL_sharp_nonvacuous"
-      ],
-      "InfraBayesianUpdateUniqueness.unified_scaleL_upper": [
-        "InfraBayesianUpdateUniqueness.Sanity.unified_scaleL_upper_nonvacuous"
-      ],
-      "InfraBayesianUpdateUniqueness.unitScale_basic_bound": [
-        "InfraBayesianUpdateUniqueness.Sanity.unitScale_basic_bound_nonvacuous"
-      ],
-      "InfraBayesianUpdateUniqueness.updateWidth_compose": [
-        "InfraBayesianUpdateUniqueness.Sanity.updateWidth_compose_nonvacuous"
-      ],
-      "InfraBayesianUpdateUniqueness.updateWidth_inter_le_min": [
-        "InfraBayesianUpdateUniqueness.Sanity.updateWidth_inter_le_min_nonvacuous"
-      ],
-      "InfraBayesianUpdateUniqueness.update_commutes_rows_and_eval": [
-        "InfraBayesianUpdateUniqueness.Sanity.update_commutes_rows_and_eval_nonvacuous"
-      ],
-      "InfraBayesianUpdateUniqueness.update_preserves_basic_infra": [
-        "InfraBayesianUpdateUniqueness.Sanity.update_preserves_basic_infra_nonvacuous"
-      ],
-      "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment": [
-        "InfraBayesianUpdateUniqueness.Sanity.weak_pref_constant_one_abandonment_nonvacuous"
+      "negative": [
+        "InfraBayesianUpdateUniqueness.Sanity.V_alpha_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.V_blind_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.V_ex_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.condExp_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.decisionProblem_event_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.decisionProblem_policyPayoff_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.evalRow_negative",
+        "InfraBayesianUpdateUniqueness.Sanity.evalRows_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.eval_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.eventMass_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.gbrEval_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.glue_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.interEvents_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.isCondOpt_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.isCrisp_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.isUnitScale_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.lowerEventProb_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.mluEval_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.represents_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.rowMass_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.rowScale_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.seqUpdate_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.strictCondPref_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.updateRows_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.updateWidth_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.update_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.upperEventProb_neg",
+        "InfraBayesianUpdateUniqueness.Sanity.upperScale_neg"
       ]
     },
-    "surface": [
-      "InfraBayesianUpdateUniqueness.V_alpha",
-      "InfraBayesianUpdateUniqueness.DecisionProblem.policyPayoff",
-      "InfraBayesianUpdateUniqueness.DecisionProblem",
-      "InfraBayesianUpdateUniqueness.DecisionProblem.mk",
-      "InfraBayesianUpdateUniqueness.eval",
-      "InfraBayesianUpdateUniqueness.BasicInfra",
-      "InfraBayesianUpdateUniqueness.BasicInfra.mk",
-      "InfraBayesianUpdateUniqueness.evalRows",
-      "InfraBayesianUpdateUniqueness.evalRow",
-      "InfraBayesianUpdateUniqueness.AMeasure",
-      "InfraBayesianUpdateUniqueness.AMeasure.mk",
-      "InfraBayesianUpdateUniqueness.V_ex",
-      "InfraBayesianUpdateUniqueness.IsCondOpt",
-      "InfraBayesianUpdateUniqueness.update",
-      "InfraBayesianUpdateUniqueness.updateRows",
-      "InfraBayesianUpdateUniqueness.updateWidth",
-      "InfraBayesianUpdateUniqueness.glue",
-      "InfraBayesianUpdateUniqueness.DecisionProblem.event",
-      "InfraBayesianUpdateUniqueness.IsCrisp",
-      "InfraBayesianUpdateUniqueness.rowMass",
-      "InfraBayesianUpdateUniqueness.V_blind",
-      "InfraBayesianUpdateUniqueness.StrictCondPref",
-      "InfraBayesianUpdateUniqueness.mluEval",
-      "InfraBayesianUpdateUniqueness.condExp",
-      "InfraBayesianUpdateUniqueness.eventMass",
-      "InfraBayesianUpdateUniqueness.upperEventProb",
-      "InfraBayesianUpdateUniqueness.gbrEval",
-      "InfraBayesianUpdateUniqueness.upperScale",
-      "InfraBayesianUpdateUniqueness.rowScale",
-      "InfraBayesianUpdateUniqueness.Represents",
-      "InfraBayesianUpdateUniqueness.IsUnitScale",
-      "InfraBayesianUpdateUniqueness.interEvents",
-      "InfraBayesianUpdateUniqueness.SeqUpdate",
-      "InfraBayesianUpdateUniqueness.SeqUpdate.snoc",
-      "InfraBayesianUpdateUniqueness.SeqUpdate.nil",
-      "InfraBayesianUpdateUniqueness.lowerEventProb"
-    ],
     "domain_model_surface": [
       "InfraBayesianUpdateUniqueness.V_alpha",
       "InfraBayesianUpdateUniqueness.DecisionProblem.policyPayoff",
@@ -1491,162 +1372,184 @@
       "InfraBayesianUpdateUniqueness.SeqUpdate",
       "InfraBayesianUpdateUniqueness.lowerEventProb"
     ],
+    "errors": [],
     "footguns": [
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "InfraBayesianUpdateUniqueness.condExp",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "InfraBayesianUpdateUniqueness.unified_scaleL_sharp",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "InfraBayesianUpdateUniqueness.unified_scaleL_upper",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "InfraBayesianUpdateUniqueness.unitScale_basic_bound",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "InfraBayesianUpdateUniqueness.updateRows",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "InfraBayesianUpdateUniqueness.updateWidth_compose",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "InfraBayesianUpdateUniqueness.update_preserves_basic_infra",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       }
     ],
+    "nonvacuity": {
+      "InfraBayesianUpdateUniqueness.alpha_zero_nonattainment": "∃ (n : ℕ) (r : ℕ) (k : ℕ) (m : ℕ) (_ : 2 ≤ k) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => 0) (a₀ : Fin m) (_ : ∀ (i : Fin n), dp.util a₀ i = 1) (π : Fin k → Fin m) (_ : InfraBayesianUpdateUniqueness.IsCondOpt h dp 0 hD π), True",
+      "InfraBayesianUpdateUniqueness.alpha_zero_scale_drop_and_attainment": "True",
+      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp": "∃ (k : ℕ) (_ : 2 ≤ k) (α : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1) (ε : ℝ) (_ : 0 < ε), True",
+      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper": "∃ (n : ℕ) (r : ℕ) (k : ℕ) (m : ℕ) (_ : 2 ≤ k) (α : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (_ : InfraBayesianUpdateUniqueness.IsCrisp h) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m) (_ : InfraBayesianUpdateUniqueness.IsCondOpt h dp α hD π), True",
+      "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic": "∃ (n : ℕ) (r : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (_ : InfraBayesianUpdateUniqueness.IsCrisp h) (F : Finset (Fin n)) (α : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1) (_ : 0 < InfraBayesianUpdateUniqueness.updateWidth h F fun (x : Fin n) => α), True",
+      "InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse": "∃ (k : ℕ) (_ : 2 ≤ k) (ε : ℝ) (_ : 0 < ε), True",
+      "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness": "True",
+      "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold": "∃ (k : ℕ) (_ : 2 ≤ k) (L : ℝ) (_ : 1 ≤ L), True",
+      "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency": "∃ (k : ℕ) (t : ℕ) (_ : 2 ≤ k) (_ : 1 ≤ t) (α : ℝ) (_ : 0 < α) (_ : α ≤ 1), True",
+      "InfraBayesianUpdateUniqueness.seqUpdate_eq_interEvents": "∃ (n : ℕ) (r : ℕ) (t : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (F : Fin t → Finset (Fin n)) (g : Fin n → ℝ) (_ : ∀ (i : Fin n), 0 ≤ g i ∧ g i ≤ 1), True",
+      "InfraBayesianUpdateUniqueness.unified_scaleL_sharp": "∃ (k : ℕ) (_ : 2 ≤ k) (α : ℝ) (L : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1) (_ : 1 ≤ L) (ε : ℝ) (_ : 0 < ε), True",
+      "InfraBayesianUpdateUniqueness.unified_scaleL_upper": "∃ (n : ℕ) (r : ℕ) (r' : ℕ) (k : ℕ) (m : ℕ) (_ : 2 ≤ k) (α : ℝ) (L : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1) (_ : 1 ≤ L) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r') (_ : InfraBayesianUpdateUniqueness.Represents h' h) (_ : InfraBayesianUpdateUniqueness.upperScale h' ≤ L) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m) (_ : InfraBayesianUpdateUniqueness.IsCondOpt h dp α hD π), True",
+      "InfraBayesianUpdateUniqueness.unitScale_basic_bound": "∃ (k : ℕ) (_ : 2 ≤ k) (α : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1), True",
+      "InfraBayesianUpdateUniqueness.updateWidth_compose": "∃ (n : ℕ) (r : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (E₁ : Finset (Fin n)) (E₂ : Finset (Fin n)) (g : Fin n → ℝ) (_ : 0 < InfraBayesianUpdateUniqueness.updateWidth h E₁ g), True",
+      "InfraBayesianUpdateUniqueness.updateWidth_inter_le_min": "∃ (n : ℕ) (r : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (E₁ : Finset (Fin n)) (E₂ : Finset (Fin n)) (g : Fin n → ℝ) (_ : ∀ (i : Fin n), 0 ≤ g i ∧ g i ≤ 1), True",
+      "InfraBayesianUpdateUniqueness.update_commutes_rows_and_eval": "∃ (n : ℕ) (r : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (E₁ : Finset (Fin n)) (E₂ : Finset (Fin n)) (g : Fin n → ℝ) (_ : ∀ (i : Fin n), 0 ≤ g i ∧ g i ≤ 1) (_ : 0 < InfraBayesianUpdateUniqueness.updateWidth h (E₁ ∩ E₂) g), True",
+      "InfraBayesianUpdateUniqueness.update_preserves_basic_infra": "∃ (n : ℕ) (r : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (E : Finset (Fin n)) (g : Fin n → ℝ) (_ : 0 < InfraBayesianUpdateUniqueness.updateWidth h E g), True",
+      "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment": "∃ (k : ℕ) (_ : 2 ≤ k) (α : ℝ) (_ : 0 < α) (_ : α ≤ ↑k / (2 * ↑k - 1)), True"
+    },
+    "ok": true,
     "orphan_instances": [],
     "sanity_theorems": [
       {
@@ -2666,58 +2569,155 @@
         "statement": "InfraBayesianUpdateUniqueness.V_blind InfraBayesianUpdateUniqueness.Sanity.uniformTwo InfraBayesianUpdateUniqueness.Sanity.simpleDP ≠ 0"
       }
     ],
-    "definition_tests": {
-      "affirmative": [
-        "InfraBayesianUpdateUniqueness.Sanity.condExp_pos",
-        "InfraBayesianUpdateUniqueness.Sanity.decisionProblem_policyPayoff_pos",
-        "InfraBayesianUpdateUniqueness.Sanity.evalRow_and_scale_affirmative",
-        "InfraBayesianUpdateUniqueness.Sanity.evalRows_pos",
-        "InfraBayesianUpdateUniqueness.Sanity.eval_and_upperScale_tests",
-        "InfraBayesianUpdateUniqueness.Sanity.gbr_and_mlu_tests",
-        "InfraBayesianUpdateUniqueness.Sanity.glue_and_interEvents_tests",
-        "InfraBayesianUpdateUniqueness.Sanity.isCrisp_affirmative_and_negative",
-        "InfraBayesianUpdateUniqueness.Sanity.isUnitScale_affirmative_and_negative",
-        "InfraBayesianUpdateUniqueness.Sanity.lowerEventProb_pos",
-        "InfraBayesianUpdateUniqueness.Sanity.represents_affirmative_and_negative",
-        "InfraBayesianUpdateUniqueness.Sanity.seqUpdate_pos",
-        "InfraBayesianUpdateUniqueness.Sanity.uniformTwo_isCrisp",
-        "InfraBayesianUpdateUniqueness.Sanity.uniformTwo_width_pos",
-        "InfraBayesianUpdateUniqueness.Sanity.uniformTwo_width_zero_pos",
-        "InfraBayesianUpdateUniqueness.Sanity.uniformTwo_zero_width_pos",
-        "InfraBayesianUpdateUniqueness.Sanity.updateRows_pos",
-        "InfraBayesianUpdateUniqueness.Sanity.updateWidth_and_update_tests",
-        "InfraBayesianUpdateUniqueness.Sanity.upperEventProb_pos",
-        "InfraBayesianUpdateUniqueness.Sanity.values_and_condOpt_tests"
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "InfraBayesianUpdateUniqueness.alpha_zero_nonattainment": "4ad43b791fa4f88f6cee472eb5803246a58b7a287287b0eb1995af27c91ff181",
+      "InfraBayesianUpdateUniqueness.alpha_zero_scale_drop_and_attainment": "7aa39aa21c46b7203473f75aff9908e2d247da8f6f77d7dd236e8e7bad874ec0",
+      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp": "7898004a945713a4c9a63d76e6fd03c2dc0dc2c46322e9650260352d68f58fad",
+      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper": "aeae58f1bfa50dae05727170ea288fea22d3efb8b7fe3ec73c420385c4ecc647",
+      "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic": "3475296c5ee687804bdc27a9ccf344fe9e47787c6943de6a6e08a2f9463eff46",
+      "InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse": "d790132bcb433f7e179609a2c5d336de6483fd7618f81cdb124018e720c4a106",
+      "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness": "8cdbd423c4024ada6a71738055b4725ae7c5628d6d2c6459ccfc394c34f320c1",
+      "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold": "bedf8066aa2c3338d7ed948574b413431cfeb3ec77ff3eb9060fc808064f456e",
+      "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency": "e010326d962a4e557aa23d7338d174f7b5f117182db52f62851f763bf4fdf534",
+      "InfraBayesianUpdateUniqueness.seqUpdate_eq_interEvents": "7208fc183302b94fffe66cc7ec43bb1f4d7d393846d80d649c2448621e46f476",
+      "InfraBayesianUpdateUniqueness.unified_scaleL_sharp": "65ddb595b642af009db2090b393f13be2e58c025e8772321a854188ad44bda0c",
+      "InfraBayesianUpdateUniqueness.unified_scaleL_upper": "8ef2f0e7d269f84c74847c1e5f0f1300798b910676807202a43dc13d3f39d6c9",
+      "InfraBayesianUpdateUniqueness.unitScale_basic_bound": "7d2d1f24b6174f833864ca568c3d9cef2c04d4ce516cbad7292b08edff543da1",
+      "InfraBayesianUpdateUniqueness.updateWidth_compose": "610827766aabfedad39cf843828a33c88ac8a262ecb1749ae2ae55788037b2bf",
+      "InfraBayesianUpdateUniqueness.updateWidth_inter_le_min": "d38cb2113b6403fc78b094faede3c8a375a4ff72e659510b7bbe55cb19488cb9",
+      "InfraBayesianUpdateUniqueness.update_commutes_rows_and_eval": "c1ba4966a6087726194e63f9f097a2eb5ebd7352aa073ff8e8db7c1e3e565d4d",
+      "InfraBayesianUpdateUniqueness.update_preserves_basic_infra": "0d7cb0e6917268c1d62c451493c74de82c3f6e9aa05ce82122bebd55a9457e74",
+      "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment": "23517b9921e32e837499f8a3a374f2b77ae4d18ca93ce34ad0a6762be71c3d0e"
+    },
+    "statements": {
+      "InfraBayesianUpdateUniqueness.alpha_zero_nonattainment": "∀ {n r k m : ℕ}, 2 ≤ k → ∀ (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => 0) (a₀ : Fin m), (∀ (i : Fin n), dp.util a₀ i = 1) → ∀ (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCondOpt h dp 0 hD π → (∑ j : Fin k, InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => 0) ≤ ↑k * InfraBayesianUpdateUniqueness.V_alpha h dp π ∧ InfraBayesianUpdateUniqueness.V_ex h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π < 1",
+      "InfraBayesianUpdateUniqueness.alpha_zero_scale_drop_and_attainment": "(∃ (h : InfraBayesianUpdateUniqueness.BasicInfra 2 2) (F : Finset (Fin 2)) (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h F fun (x : Fin 2) => 0) (h' : InfraBayesianUpdateUniqueness.BasicInfra 2 1), InfraBayesianUpdateUniqueness.IsCrisp h ∧ F.card = 1 ∧ InfraBayesianUpdateUniqueness.upperScale (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin 2) => 0) hD) = 9 ∧ InfraBayesianUpdateUniqueness.Represents h' (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin 2) => 0) hD) ∧ InfraBayesianUpdateUniqueness.upperScale h' = 1) ∧ ∃ (h : InfraBayesianUpdateUniqueness.BasicInfra 3 2) (F : Finset (Fin 3)) (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h F fun (x : Fin 3) => 0), InfraBayesianUpdateUniqueness.IsCrisp h ∧ F.card = 2 ∧ InfraBayesianUpdateUniqueness.upperScale (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin 3) => 0) hD) = 3 ∧ ∀ {r' : ℕ} (h' : InfraBayesianUpdateUniqueness.BasicInfra 3 r'), InfraBayesianUpdateUniqueness.Represents h' (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin 3) => 0) hD) → 3 ≤ InfraBayesianUpdateUniqueness.upperScale h'",
+      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp": "∀ {k : ℕ}, 2 ≤ k → ∀ {α : ℝ}, 0 ≤ α → α ≤ 1 → ∀ {ε : ℝ}, 0 < ε → ∃ (n : ℕ) (r : ℕ) (m : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCrisp h ∧ InfraBayesianUpdateUniqueness.StrictCondPref h dp α hD π ∧ max (1 - α) (1 - 1 / ↑k) - ε ≤ InfraBayesianUpdateUniqueness.V_blind h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π",
+      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper": "∀ {n r k m : ℕ}, 2 ≤ k → ∀ {α : ℝ}, 0 ≤ α → α ≤ 1 → ∀ (h : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.IsCrisp h → ∀ (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCondOpt h dp α hD π → InfraBayesianUpdateUniqueness.V_ex h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π ≤ max (1 - α) (1 - 1 / ↑k)",
+      "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic": "∀ {n r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.IsCrisp h → ∀ (F : Finset (Fin n)) {α : ℝ}, 0 ≤ α → α ≤ 1 → ∀ (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h F fun (x : Fin n) => α), (InfraBayesianUpdateUniqueness.updateWidth h F fun (x : Fin n) => α) = (1 - α) * InfraBayesianUpdateUniqueness.lowerEventProb h F + α * InfraBayesianUpdateUniqueness.upperEventProb h F ∧ InfraBayesianUpdateUniqueness.upperScale (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin n) => α) hD) = InfraBayesianUpdateUniqueness.upperEventProb h F / ((1 - α) * InfraBayesianUpdateUniqueness.lowerEventProb h F + α * InfraBayesianUpdateUniqueness.upperEventProb h F) ∧ 1 ≤ InfraBayesianUpdateUniqueness.upperScale (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin n) => α) hD) ∧ (0 < α → InfraBayesianUpdateUniqueness.upperScale (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin n) => α) hD) ≤ 1 / α) ∧ (0 < α → ∀ (t : ℝ), 0 ≤ t → t ≤ α → (InfraBayesianUpdateUniqueness.eval (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin n) => α) hD) fun (x : Fin n) => t) = InfraBayesianUpdateUniqueness.upperScale (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin n) => α) hD) * t) ∧ (0 < α → ∀ {r' : ℕ} (h' : InfraBayesianUpdateUniqueness.BasicInfra n r'), InfraBayesianUpdateUniqueness.Represents h' (InfraBayesianUpdateUniqueness.update h F (fun (x : Fin n) => α) hD) → InfraBayesianUpdateUniqueness.upperEventProb h F / ((1 - α) * InfraBayesianUpdateUniqueness.lowerEventProb h F + α * InfraBayesianUpdateUniqueness.upperEventProb h F) ≤ InfraBayesianUpdateUniqueness.upperScale h')",
+      "InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse": "∀ {k : ℕ}, 2 ≤ k → ∀ {ε : ℝ}, 0 < ε → ∃ (n : ℕ) (r : ℕ) (m : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCrisp h ∧ (∀ (idx : Fin r) (j : Fin k), 0 < InfraBayesianUpdateUniqueness.eventMass (h.rows idx) (dp.event j)) ∧ (∀ (j : Fin k) (a : Fin m), a ≠ π j → InfraBayesianUpdateUniqueness.gbrEval h (dp.event j) (dp.util a) < InfraBayesianUpdateUniqueness.gbrEval h (dp.event j) (dp.util (π j))) ∧ (∀ (j : Fin k) (a : Fin m), a ≠ π j → InfraBayesianUpdateUniqueness.mluEval h (dp.event j) (dp.util a) < InfraBayesianUpdateUniqueness.mluEval h (dp.event j) (dp.util (π j))) ∧ 1 - ε ≤ InfraBayesianUpdateUniqueness.V_blind h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π",
+      "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness": "(∀ {n : ℕ}, 2 ≤ n → ∀ (g : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ g i ∧ g i ≤ 1) → ((g = fun (x : Fin n) => 1) ↔ ∀ {r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.IsUnitScale h → ∀ (E : Finset (Fin n)) (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h E g), InfraBayesianUpdateUniqueness.IsUnitScale (InfraBayesianUpdateUniqueness.update h E g hD))) ∧ (∀ {n : ℕ}, 2 ≤ n → ∀ (g : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ g i ∧ g i ≤ 1) → ((g = fun (x : Fin n) => 1) ↔ ∀ {r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.IsUnitScale h → ∀ (E : Finset (Fin n)) (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h E g), ∃ (r' : ℕ) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r'), InfraBayesianUpdateUniqueness.Represents h' (InfraBayesianUpdateUniqueness.update h E g hD) ∧ InfraBayesianUpdateUniqueness.IsUnitScale h')) ∧ ∀ {α : ℝ}, 0 ≤ α → α ≤ 1 → (α = 1 ↔ (∀ {n r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.IsUnitScale h → ∀ (E : Finset (Fin n)) (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h E fun (x : Fin n) => α), InfraBayesianUpdateUniqueness.IsUnitScale (InfraBayesianUpdateUniqueness.update h E (fun (x : Fin n) => α) hD)) ∧ (∀ {k : ℕ}, 2 ≤ k → max (↑k * (1 - α) / (↑k - (↑k - 1) * α)) (1 - 1 / ↑k) = max (1 - α) (1 - 1 / ↑k)) ∧ ∀ {n r k m t : ℕ}, 2 ≤ k → ∀ (h : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.IsUnitScale h → ∀ (F : Fin t → Finset (Fin n)) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.SeqUpdate (fun (x : Fin n) => α) h F h' → ∀ (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h' (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCondOpt h' dp α hD π → InfraBayesianUpdateUniqueness.V_ex h' dp - InfraBayesianUpdateUniqueness.V_alpha h' dp π ≤ 1 - 1 / ↑k)",
+      "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold": "∀ {k : ℕ}, 2 ≤ k → ∀ {L : ℝ}, 1 ≤ L → (∀ {n r r' m : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r'), InfraBayesianUpdateUniqueness.Represents h' h → InfraBayesianUpdateUniqueness.upperScale h' ≤ L → ∀ (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => 1) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCondOpt h dp 1 hD π → InfraBayesianUpdateUniqueness.V_ex h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π ≤ min 1 ((↑k - 1) / ↑k * L)) ∧ (∀ {ε : ℝ}, 0 < ε → ∃ (n : ℕ) (r : ℕ) (m : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => 1) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.upperScale h ≤ L ∧ InfraBayesianUpdateUniqueness.StrictCondPref h dp 1 hD π ∧ min 1 ((↑k - 1) / ↑k * L) - ε ≤ InfraBayesianUpdateUniqueness.V_blind h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π) ∧ (min 1 ((↑k - 1) / ↑k * L) = 1 ↔ ↑k / (↑k - 1) ≤ L) ∧ (L < ↑k / (↑k - 1) → ∀ {α : ℝ}, 0 ≤ α → α ≤ 1 → ((↑k - 1) / ↑k * L ≤ (↑k * (1 - α) + α * (↑k - 1) * (L - 1)) / (↑k - (↑k - 1) * α) ↔ α ≤ ↑k / (2 * ↑k - 1)))",
+      "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency": "∀ {k t : ℕ}, 2 ≤ k → 1 ≤ t → ∀ {α : ℝ}, 0 < α → α ≤ 1 → (∀ {n r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.IsCrisp h → ∀ (F : Fin t → Finset (Fin n)) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.SeqUpdate (fun (x : Fin n) => α) h F h' → ∀ (idx : Fin r), α * InfraBayesianUpdateUniqueness.rowMass (h'.rows idx) + (h'.rows idx).b = α * InfraBayesianUpdateUniqueness.upperScale h' ∧ α * InfraBayesianUpdateUniqueness.upperScale h' ≤ 1) ∧ (∀ {n r m : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.IsCrisp h → ∀ (F : Fin t → Finset (Fin n)) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.SeqUpdate (fun (x : Fin n) => α) h F h' → ∀ (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h' (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCondOpt h' dp α hD π → InfraBayesianUpdateUniqueness.V_ex h' dp - InfraBayesianUpdateUniqueness.V_alpha h' dp π ≤ min 1 ((↑k - 1) / (↑k * α))) ∧ ∀ {ε : ℝ}, 0 < ε → ∃ (n : ℕ) (r : ℕ) (m : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (F : Fin t → Finset (Fin n)) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h' (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCrisp h ∧ InfraBayesianUpdateUniqueness.SeqUpdate (fun (x : Fin n) => α) h F h' ∧ InfraBayesianUpdateUniqueness.StrictCondPref h' dp α hD π ∧ min 1 ((↑k - 1) / (↑k * α)) - ε ≤ InfraBayesianUpdateUniqueness.V_blind h' dp - InfraBayesianUpdateUniqueness.V_alpha h' dp π",
+      "InfraBayesianUpdateUniqueness.seqUpdate_eq_interEvents": "∀ {n r t : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (F : Fin t → Finset (Fin n)) (g : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ g i ∧ g i ≤ 1) → (∀ (h_seq : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.SeqUpdate g h F h_seq → ∃ (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h (InfraBayesianUpdateUniqueness.interEvents F) g), h_seq = InfraBayesianUpdateUniqueness.update h (InfraBayesianUpdateUniqueness.interEvents F) g hD ∧ h_seq.rows = (InfraBayesianUpdateUniqueness.update h (InfraBayesianUpdateUniqueness.interEvents F) g hD).rows ∧ ∀ (f : Fin n → ℝ), InfraBayesianUpdateUniqueness.eval h_seq f = InfraBayesianUpdateUniqueness.eval (InfraBayesianUpdateUniqueness.update h (InfraBayesianUpdateUniqueness.interEvents F) g hD) f) ∧ ∀ (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h (InfraBayesianUpdateUniqueness.interEvents F) g), ∃ (h_seq : InfraBayesianUpdateUniqueness.BasicInfra n r), InfraBayesianUpdateUniqueness.SeqUpdate g h F h_seq ∧ h_seq = InfraBayesianUpdateUniqueness.update h (InfraBayesianUpdateUniqueness.interEvents F) g hD ∧ h_seq.rows = (InfraBayesianUpdateUniqueness.update h (InfraBayesianUpdateUniqueness.interEvents F) g hD).rows ∧ ∀ (f : Fin n → ℝ), InfraBayesianUpdateUniqueness.eval h_seq f = InfraBayesianUpdateUniqueness.eval (InfraBayesianUpdateUniqueness.update h (InfraBayesianUpdateUniqueness.interEvents F) g hD) f",
+      "InfraBayesianUpdateUniqueness.unified_scaleL_sharp": "∀ {k : ℕ}, 2 ≤ k → ∀ {α L : ℝ}, 0 ≤ α → α ≤ 1 → 1 ≤ L → ∀ {ε : ℝ}, 0 < ε → ∃ (n : ℕ) (r : ℕ) (m : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.upperScale h ≤ L ∧ InfraBayesianUpdateUniqueness.StrictCondPref h dp α hD π ∧ min 1 (max ((↑k * (1 - α) + α * (↑k - 1) * (L - 1)) / (↑k - (↑k - 1) * α)) ((↑k - 1) / ↑k * L)) - ε ≤ InfraBayesianUpdateUniqueness.V_blind h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π",
+      "InfraBayesianUpdateUniqueness.unified_scaleL_upper": "∀ {n r r' k m : ℕ}, 2 ≤ k → ∀ {α L : ℝ}, 0 ≤ α → α ≤ 1 → 1 ≤ L → ∀ (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r'), InfraBayesianUpdateUniqueness.Represents h' h → InfraBayesianUpdateUniqueness.upperScale h' ≤ L → ∀ (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCondOpt h dp α hD π → InfraBayesianUpdateUniqueness.V_ex h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π ≤ min 1 (max ((↑k * (1 - α) + α * (↑k - 1) * (L - 1)) / (↑k - (↑k - 1) * α)) ((↑k - 1) / ↑k * L))",
+      "InfraBayesianUpdateUniqueness.unitScale_basic_bound": "∀ {k : ℕ}, 2 ≤ k → ∀ {α : ℝ}, 0 ≤ α → α ≤ 1 → (∀ {n r r' m : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (h' : InfraBayesianUpdateUniqueness.BasicInfra n r'), InfraBayesianUpdateUniqueness.Represents h' h → InfraBayesianUpdateUniqueness.IsUnitScale h' → ∀ (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsCondOpt h dp α hD π → InfraBayesianUpdateUniqueness.V_ex h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π ≤ max (↑k * (1 - α) / (↑k - (↑k - 1) * α)) (1 - 1 / ↑k)) ∧ (∀ {ε : ℝ}, 0 < ε → ∃ (n : ℕ) (r : ℕ) (m : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsUnitScale h ∧ InfraBayesianUpdateUniqueness.StrictCondPref h dp α hD π ∧ max (↑k * (1 - α) / (↑k - (↑k - 1) * α)) (1 - 1 / ↑k) - ε ≤ InfraBayesianUpdateUniqueness.V_blind h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π) ∧ (1 - 1 / ↑k ≤ ↑k * (1 - α) / (↑k - (↑k - 1) * α) ↔ α ≤ ↑k / (2 * ↑k - 1)) ∧ (0 < α → α < ↑k / (2 * ↑k - 1) → max (1 - α) (1 - 1 / ↑k) < max (↑k * (1 - α) / (↑k - (↑k - 1) * α)) (1 - 1 / ↑k))",
+      "InfraBayesianUpdateUniqueness.updateWidth_compose": "∀ {n r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (E₁ E₂ : Finset (Fin n)) (g : Fin n → ℝ) (hD₁ : 0 < InfraBayesianUpdateUniqueness.updateWidth h E₁ g), InfraBayesianUpdateUniqueness.updateWidth (InfraBayesianUpdateUniqueness.update h E₁ g hD₁) E₂ g = InfraBayesianUpdateUniqueness.updateWidth h (E₁ ∩ E₂) g / InfraBayesianUpdateUniqueness.updateWidth h E₁ g",
+      "InfraBayesianUpdateUniqueness.updateWidth_inter_le_min": "∀ {n r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (E₁ E₂ : Finset (Fin n)) (g : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ g i ∧ g i ≤ 1) → 0 ≤ InfraBayesianUpdateUniqueness.updateWidth h (E₁ ∩ E₂) g ∧ InfraBayesianUpdateUniqueness.updateWidth h (E₁ ∩ E₂) g ≤ min (InfraBayesianUpdateUniqueness.updateWidth h E₁ g) (InfraBayesianUpdateUniqueness.updateWidth h E₂ g)",
+      "InfraBayesianUpdateUniqueness.update_commutes_rows_and_eval": "∀ {n r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (E₁ E₂ : Finset (Fin n)) (g : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ g i ∧ g i ≤ 1) → ∀ (hD₁₂ : 0 < InfraBayesianUpdateUniqueness.updateWidth h (E₁ ∩ E₂) g), ∃ (hD₁ : 0 < InfraBayesianUpdateUniqueness.updateWidth h E₁ g) (hD₂ : 0 < InfraBayesianUpdateUniqueness.updateWidth h E₂ g) (hD₁₂' : 0 < InfraBayesianUpdateUniqueness.updateWidth (InfraBayesianUpdateUniqueness.update h E₁ g hD₁) E₂ g) (hD₂₁' : 0 < InfraBayesianUpdateUniqueness.updateWidth (InfraBayesianUpdateUniqueness.update h E₂ g hD₂) E₁ g), (InfraBayesianUpdateUniqueness.update (InfraBayesianUpdateUniqueness.update h E₁ g hD₁) E₂ g hD₁₂').rows = (InfraBayesianUpdateUniqueness.update h (E₁ ∩ E₂) g hD₁₂).rows ∧ (InfraBayesianUpdateUniqueness.update (InfraBayesianUpdateUniqueness.update h E₂ g hD₂) E₁ g hD₂₁').rows = (InfraBayesianUpdateUniqueness.update h (E₁ ∩ E₂) g hD₁₂).rows ∧ (∀ (f : Fin n → ℝ), InfraBayesianUpdateUniqueness.eval (InfraBayesianUpdateUniqueness.update (InfraBayesianUpdateUniqueness.update h E₁ g hD₁) E₂ g hD₁₂') f = InfraBayesianUpdateUniqueness.eval (InfraBayesianUpdateUniqueness.update h (E₁ ∩ E₂) g hD₁₂) f) ∧ ∀ (f : Fin n → ℝ), InfraBayesianUpdateUniqueness.eval (InfraBayesianUpdateUniqueness.update (InfraBayesianUpdateUniqueness.update h E₂ g hD₂) E₁ g hD₂₁') f = InfraBayesianUpdateUniqueness.eval (InfraBayesianUpdateUniqueness.update h (E₁ ∩ E₂) g hD₁₂) f",
+      "InfraBayesianUpdateUniqueness.update_preserves_basic_infra": "∀ {n r : ℕ} (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (E : Finset (Fin n)) (g : Fin n → ℝ) (hD : 0 < InfraBayesianUpdateUniqueness.updateWidth h E g), (∀ (idx : Fin r) (i : Fin n), 0 ≤ (InfraBayesianUpdateUniqueness.updateRows h E g idx).m i) ∧ (∀ (idx : Fin r), 0 ≤ (InfraBayesianUpdateUniqueness.updateRows h E g idx).b) ∧ (InfraBayesianUpdateUniqueness.evalRows (InfraBayesianUpdateUniqueness.updateRows h E g) ⋯ fun (x : Fin n) => 0) = 0 ∧ (InfraBayesianUpdateUniqueness.evalRows (InfraBayesianUpdateUniqueness.updateRows h E g) ⋯ fun (x : Fin n) => 1) = 1 ∧ ∀ (f : Fin n → ℝ), InfraBayesianUpdateUniqueness.eval (InfraBayesianUpdateUniqueness.update h E g hD) f = (InfraBayesianUpdateUniqueness.eval h (InfraBayesianUpdateUniqueness.glue E f g) - InfraBayesianUpdateUniqueness.eval h (InfraBayesianUpdateUniqueness.glue E (fun (x : Fin n) => 0) g)) / InfraBayesianUpdateUniqueness.updateWidth h E g",
+      "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment": "∀ {k : ℕ}, 2 ≤ k → ∀ {α : ℝ}, 0 < α → α ≤ ↑k / (2 * ↑k - 1) → ∃ (n : ℕ) (r : ℕ) (m : ℕ) (h : InfraBayesianUpdateUniqueness.BasicInfra n r) (dp : InfraBayesianUpdateUniqueness.DecisionProblem n k m) (hD : ∀ (j : Fin k), 0 < InfraBayesianUpdateUniqueness.updateWidth h (dp.event j) fun (x : Fin n) => α) (a₀ : Fin m) (π : Fin k → Fin m), InfraBayesianUpdateUniqueness.IsUnitScale h ∧ (∀ (i : Fin n), dp.util a₀ i = 1) ∧ InfraBayesianUpdateUniqueness.IsCondOpt h dp α hD π ∧ InfraBayesianUpdateUniqueness.V_blind h dp = 1 ∧ InfraBayesianUpdateUniqueness.V_blind h dp - InfraBayesianUpdateUniqueness.V_alpha h dp π = ↑k * (1 - α) / (↑k - (↑k - 1) * α)"
+    },
+    "surface": [
+      "InfraBayesianUpdateUniqueness.V_alpha",
+      "InfraBayesianUpdateUniqueness.DecisionProblem.policyPayoff",
+      "InfraBayesianUpdateUniqueness.DecisionProblem",
+      "InfraBayesianUpdateUniqueness.DecisionProblem.mk",
+      "InfraBayesianUpdateUniqueness.eval",
+      "InfraBayesianUpdateUniqueness.BasicInfra",
+      "InfraBayesianUpdateUniqueness.BasicInfra.mk",
+      "InfraBayesianUpdateUniqueness.evalRows",
+      "InfraBayesianUpdateUniqueness.evalRow",
+      "InfraBayesianUpdateUniqueness.AMeasure",
+      "InfraBayesianUpdateUniqueness.AMeasure.mk",
+      "InfraBayesianUpdateUniqueness.V_ex",
+      "InfraBayesianUpdateUniqueness.IsCondOpt",
+      "InfraBayesianUpdateUniqueness.update",
+      "InfraBayesianUpdateUniqueness.updateRows",
+      "InfraBayesianUpdateUniqueness.updateWidth",
+      "InfraBayesianUpdateUniqueness.glue",
+      "InfraBayesianUpdateUniqueness.DecisionProblem.event",
+      "InfraBayesianUpdateUniqueness.IsCrisp",
+      "InfraBayesianUpdateUniqueness.rowMass",
+      "InfraBayesianUpdateUniqueness.V_blind",
+      "InfraBayesianUpdateUniqueness.StrictCondPref",
+      "InfraBayesianUpdateUniqueness.mluEval",
+      "InfraBayesianUpdateUniqueness.condExp",
+      "InfraBayesianUpdateUniqueness.eventMass",
+      "InfraBayesianUpdateUniqueness.upperEventProb",
+      "InfraBayesianUpdateUniqueness.gbrEval",
+      "InfraBayesianUpdateUniqueness.upperScale",
+      "InfraBayesianUpdateUniqueness.rowScale",
+      "InfraBayesianUpdateUniqueness.Represents",
+      "InfraBayesianUpdateUniqueness.IsUnitScale",
+      "InfraBayesianUpdateUniqueness.interEvents",
+      "InfraBayesianUpdateUniqueness.SeqUpdate",
+      "InfraBayesianUpdateUniqueness.SeqUpdate.snoc",
+      "InfraBayesianUpdateUniqueness.SeqUpdate.nil",
+      "InfraBayesianUpdateUniqueness.lowerEventProb"
+    ],
+    "witness_coverage": {
+      "InfraBayesianUpdateUniqueness.alpha_zero_nonattainment": "required",
+      "InfraBayesianUpdateUniqueness.alpha_zero_scale_drop_and_attainment": "inapplicable",
+      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp": "required",
+      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper": "required",
+      "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic": "required",
+      "InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse": "required",
+      "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness": "inapplicable",
+      "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold": "required",
+      "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency": "required",
+      "InfraBayesianUpdateUniqueness.seqUpdate_eq_interEvents": "required",
+      "InfraBayesianUpdateUniqueness.unified_scaleL_sharp": "required",
+      "InfraBayesianUpdateUniqueness.unified_scaleL_upper": "required",
+      "InfraBayesianUpdateUniqueness.unitScale_basic_bound": "required",
+      "InfraBayesianUpdateUniqueness.updateWidth_compose": "required",
+      "InfraBayesianUpdateUniqueness.updateWidth_inter_le_min": "required",
+      "InfraBayesianUpdateUniqueness.update_commutes_rows_and_eval": "required",
+      "InfraBayesianUpdateUniqueness.update_preserves_basic_infra": "required",
+      "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment": "required"
+    },
+    "witnesses": {
+      "InfraBayesianUpdateUniqueness.alpha_zero_nonattainment": [
+        "InfraBayesianUpdateUniqueness.Sanity.alpha_zero_nonattainment_nonvacuous"
       ],
-      "negative": [
-        "InfraBayesianUpdateUniqueness.Sanity.V_alpha_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.V_blind_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.V_ex_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.condExp_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.decisionProblem_event_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.decisionProblem_policyPayoff_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.evalRow_negative",
-        "InfraBayesianUpdateUniqueness.Sanity.evalRows_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.eval_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.eventMass_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.gbrEval_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.glue_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.interEvents_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.isCondOpt_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.isCrisp_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.isUnitScale_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.lowerEventProb_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.mluEval_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.represents_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.rowMass_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.rowScale_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.seqUpdate_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.strictCondPref_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.updateRows_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.updateWidth_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.update_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.upperEventProb_neg",
-        "InfraBayesianUpdateUniqueness.Sanity.upperScale_neg"
+      "InfraBayesianUpdateUniqueness.alpha_zero_scale_drop_and_attainment": [],
+      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_sharp": [
+        "InfraBayesianUpdateUniqueness.Sanity.crisp_dynamic_inconsistency_sharp_nonvacuous"
+      ],
+      "InfraBayesianUpdateUniqueness.crisp_dynamic_inconsistency_upper": [
+        "InfraBayesianUpdateUniqueness.Sanity.crisp_dynamic_inconsistency_upper_nonvacuous"
+      ],
+      "InfraBayesianUpdateUniqueness.crisp_update_scale_evolution_and_intrinsic": [
+        "InfraBayesianUpdateUniqueness.Sanity.crisp_update_scale_evolution_and_intrinsic_nonvacuous"
+      ],
+      "InfraBayesianUpdateUniqueness.gbr_and_mlu_total_collapse": [
+        "InfraBayesianUpdateUniqueness.Sanity.gbr_and_mlu_total_collapse_nonvacuous"
+      ],
+      "InfraBayesianUpdateUniqueness.kosoy_one_padded_uniqueness": [],
+      "InfraBayesianUpdateUniqueness.kosoy_scaleL_collapse_threshold": [
+        "InfraBayesianUpdateUniqueness.Sanity.kosoy_scaleL_collapse_threshold_nonvacuous"
+      ],
+      "InfraBayesianUpdateUniqueness.post_update_conservation_and_inconsistency": [
+        "InfraBayesianUpdateUniqueness.Sanity.post_update_conservation_and_inconsistency_nonvacuous"
+      ],
+      "InfraBayesianUpdateUniqueness.seqUpdate_eq_interEvents": [
+        "InfraBayesianUpdateUniqueness.Sanity.seqUpdate_eq_interEvents_nonvacuous"
+      ],
+      "InfraBayesianUpdateUniqueness.unified_scaleL_sharp": [
+        "InfraBayesianUpdateUniqueness.Sanity.unified_scaleL_sharp_nonvacuous"
+      ],
+      "InfraBayesianUpdateUniqueness.unified_scaleL_upper": [
+        "InfraBayesianUpdateUniqueness.Sanity.unified_scaleL_upper_nonvacuous"
+      ],
+      "InfraBayesianUpdateUniqueness.unitScale_basic_bound": [
+        "InfraBayesianUpdateUniqueness.Sanity.unitScale_basic_bound_nonvacuous"
+      ],
+      "InfraBayesianUpdateUniqueness.updateWidth_compose": [
+        "InfraBayesianUpdateUniqueness.Sanity.updateWidth_compose_nonvacuous"
+      ],
+      "InfraBayesianUpdateUniqueness.updateWidth_inter_le_min": [
+        "InfraBayesianUpdateUniqueness.Sanity.updateWidth_inter_le_min_nonvacuous"
+      ],
+      "InfraBayesianUpdateUniqueness.update_commutes_rows_and_eval": [
+        "InfraBayesianUpdateUniqueness.Sanity.update_commutes_rows_and_eval_nonvacuous"
+      ],
+      "InfraBayesianUpdateUniqueness.update_preserves_basic_infra": [
+        "InfraBayesianUpdateUniqueness.Sanity.update_preserves_basic_infra_nonvacuous"
+      ],
+      "InfraBayesianUpdateUniqueness.weak_pref_constant_one_abandonment": [
+        "InfraBayesianUpdateUniqueness.Sanity.weak_pref_constant_one_abandonment_nonvacuous"
       ]
     }
   },

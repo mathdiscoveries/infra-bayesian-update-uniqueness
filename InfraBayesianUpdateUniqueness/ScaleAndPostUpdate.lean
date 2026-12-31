@@ -15,12 +15,13 @@ import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
 
 /-!
-# Scale Evolution, Post-Update Conservation, and Uniqueness of the One-Padded Update (Parts 4.1, 4.2 upper, 4.3)
+# Scale Evolution, Post-Update Conservation, and Uniqueness of the One-Padded Update (Parts 4.1, 4.2 conservation, 4.3)
 
 Proves:
 - `crisp_update_scale_evolution_and_intrinsic` (Part 4.1)
 - `alpha_zero_scale_drop_and_attainment` (Part 4.1 `α = 0` witness & attainment)
-- `crisp_update_conservation` and `post_update_upper` (Part 4.2 conservation & upper bound)
+- `crisp_update_conservation` (Part 4.2). The upper bound follows in `SharpWitnesses.lean` using
+  `post_update_upper_of_conservation` from `MasterUpper.lean`.
 - `kosoy_one_padded_uniqueness` (Part 4.3)
 -/
 
@@ -550,9 +551,9 @@ lemma update_one_preserves_isUnitScale {n r : ℕ} {h : BasicInfra n r} (hu : Is
     simpa [evalRow] using h1
   rw [hsc1, ← hW, div_self hD.ne']
 
-/-- Helper: if `n ≥ 2` and `g z < 1`, there is a 2-row crisp `h` and singleton `E = {i}` with
-positive width such that `update h E g hD` has scale `2 / (1 + g z) > 1` (and intrinsic scale
-`≥ 2 / (1 + g z) > 1` whenever `0 < g z`). -/
+/-- For `n ≥ 2`, unit-range `g` and `g z < 1`, the proof chooses `i ≠ z` and constructs a two-row
+crisp example with positive width and pushed scale `2 / (1 + g z) > 1`. The lemma excludes unit
+scale for the update and, if `0 < g z`, for every equivalent finite representation. -/
 lemma non_one_breaks_unitScale {n : ℕ} (hn : 2 ≤ n) {g : Fin n → ℝ}
     (hg : ∀ i, 0 ≤ g i ∧ g i ≤ 1) {z : Fin n} (hz : g z < 1) :
     ∃ (h : BasicInfra n 2) (E : Finset (Fin n)) (hD : 0 < updateWidth h E g),
@@ -721,8 +722,8 @@ lemma non_one_breaks_unitScale {n : ℕ} (hn : 2 ≤ n) {g : Fin n → ℝ}
   have h1 := hu' idx
   linarith
 
-/-- Helper: if `n ≥ 3` and `g z = 0`, there is a 2-row crisp `h` and 2-point event `E = {i, j}`
-whose update has intrinsic scale `≥ 2 > 1` (breaking intrinsic unit-scale closure). -/
+/-- For `n ≥ 3` and `g z = 0`, the lemma gives a crisp update with no equivalent unit-scale
+representation. The proof forces a row of scale at least 2 in any equivalent representation. -/
 lemma zero_entry_breaks_intrinsic_unitScale {n : ℕ} (hn : 3 ≤ n) {g : Fin n → ℝ}
     {z : Fin n} (hz : g z = 0) :
     ∃ (h : BasicInfra n 2) (E : Finset (Fin n)) (hD : 0 < updateWidth h E g),
@@ -879,10 +880,9 @@ lemma zero_entry_breaks_intrinsic_unitScale {n : ℕ} (hn : 3 ≤ n) {g : Fin n 
   have h1 := hu' idx
   linarith
 
-/-- Helper (`n ≥ 2` intrinsic non-closure): for every `n ≥ 2`, unit-range `g`, and `z` with
-`g z < 1` (including `g z = 0`), the 2-row unit-scale basic infradistribution with rows
-`(δ_i, 0)` and `((1/2) δ_z, 1/2)` updated on `E = {i}` has positive width `D = (1 + g z)/2 ∈ [1/2, 1)`
-and admits NO equivalent unit-scale finite basic infradistribution on `[0, 1]^n`. -/
+/-- For `n ≥ 2`, unit-range `g` and `g z < 1`, choose `i ≠ z`. Updating the unit-scale rows
+`(δ_i, 0)` and `((1/2) δ_z, 1/2)` on `{i}` gives width `(1 + g z)/2 ∈ [1/2, 1)` and admits no
+equivalent unit-scale finite representation on the utility cube. -/
 lemma non_one_breaks_intrinsic_unitScale_two {n : ℕ} (hn : 2 ≤ n) {g : Fin n → ℝ}
     (hg : ∀ i, 0 ≤ g i ∧ g i ≤ 1) {z : Fin n} (hz : g z < 1) :
     ∃ (h : BasicInfra n 2) (E : Finset (Fin n)) (hD : 0 < updateWidth h E g),

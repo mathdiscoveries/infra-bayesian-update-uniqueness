@@ -90,13 +90,13 @@ def IsUnitScale {n r : ℕ} (h : BasicInfra n r) : Prop :=
 def glue {n : ℕ} (E : Finset (Fin n)) (f g : Fin n → ℝ) : Fin n → ℝ :=
   fun i => if i ∈ E then f i else g i
 
-/-- Lower probability `inf_{idx} m_idx(F)` of an event `F ⊆ Fin n`. -/
+/-- Minimum row mass `min_{idx} m_idx(F)` of `F ⊆ Fin n`, the lower probability on crisp inputs. -/
 noncomputable def lowerEventProb {n r : ℕ} (h : BasicInfra n r)
     (F : Finset (Fin n)) : ℝ :=
   Finset.univ.inf' (Finset.univ_nonempty_iff.mpr ⟨⟨0, h.rows_pos⟩⟩)
     (fun idx => eventMass (h.rows idx) F)
 
-/-- Upper probability `sup_{idx} m_idx(F)` of an event `F ⊆ Fin n`. -/
+/-- Maximum row mass `max_{idx} m_idx(F)` of `F ⊆ Fin n`, the upper probability on crisp inputs. -/
 noncomputable def upperEventProb {n r : ℕ} (h : BasicInfra n r)
     (F : Finset (Fin n)) : ℝ :=
   Finset.univ.sup' (Finset.univ_nonempty_iff.mpr ⟨⟨0, h.rows_pos⟩⟩)
@@ -293,8 +293,8 @@ def IsCondOpt {n r k m : ℕ} (h : BasicInfra n r) (dp : DecisionProblem n k m)
     eval (update h (dp.event j) (fun _ => α) (hD j)) (dp.util a) ≤
       eval (update h (dp.event j) (fun _ => α) (hD j)) (dp.util (π j))
 
-/-- Strict conditional preference for policy `π` under `α`-updating in every cell `E_j`:
-`π j` is the unique strict maximizer of `a ↦ h|_{E_j}^{(α)}(u(a))`. -/
+/-- Strict conditional preference among listed acts for policy `π` under `α`-updating in every
+cell `E_j`: `π j` is the unique strict maximizer of `a ↦ h|_{E_j}^{(α)}(u(a))` over the menu. -/
 def StrictCondPref {n r k m : ℕ} (h : BasicInfra n r) (dp : DecisionProblem n k m)
     (α : ℝ) (hD : ∀ j, 0 < updateWidth h (dp.event j) (fun _ => α))
     (π : Fin k → Fin m) : Prop :=
@@ -302,21 +302,21 @@ def StrictCondPref {n r k m : ℕ} (h : BasicInfra n r) (dp : DecisionProblem n 
     eval (update h (dp.event j) (fun _ => α) (hD j)) (dp.util a) <
       eval (update h (dp.event j) (fun _ => α) (hD j)) (dp.util (π j))
 
-/-- Standard Bayesian conditional expectation `(∑_{i ∈ E} m i * f i) / (∑_{i ∈ E} m i)`
-of a gamble `f` given event `E` under `a`-measure `μ`. -/
+/-- Event-weighted sum `∑_{i ∈ E} m i * f i` divided by the event mass `∑_{i ∈ E} m i`. This is a
+Bayesian conditional expectation for probability weights with positive event mass. -/
 noncomputable def condExp {n : ℕ} (μ : AMeasure n) (E : Finset (Fin n))
     (f : Fin n → ℝ) : ℝ :=
   (∑ i ∈ E, μ.m i * f i) / eventMass μ E
 
-/-- Walley's Generalized Bayes Rule (Full Bayesian Updating) on a finite generating set:
-minimum of Bayesian conditional expectations across all rows. -/
+/-- Minimum of `condExp` over all rows. For crisp inputs with every row assigning `E` positive mass,
+this is the minimum Bayesian conditional expectation over the rows, Walley's GBR. -/
 noncomputable def gbrEval {n r : ℕ} (h : BasicInfra n r)
     (E : Finset (Fin n)) (f : Fin n → ℝ) : ℝ :=
   Finset.univ.inf' (Finset.univ_nonempty_iff.mpr ⟨⟨0, h.rows_pos⟩⟩)
     (fun idx => condExp (h.rows idx) E f)
 
-/-- Gilboa-Schmeidler's Maximum Likelihood Updating (MLU) on a finite generating set:
-minimum of Bayesian conditional expectations over rows maximizing `m(E)`. -/
+/-- Minimum of `condExp` over the rows maximizing `m(E)`. For crisp inputs with positive maximum event
+mass, this is the minimum over the likelihood-maximizing rows, Gilboa-Schmeidler's MLU. -/
 noncomputable def mluEval {n r : ℕ} (h : BasicInfra n r)
     (E : Finset (Fin n)) (f : Fin n → ℝ) : ℝ :=
   (Finset.univ.filter (fun idx => eventMass (h.rows idx) E = upperEventProb h E)).inf'
@@ -340,8 +340,8 @@ theorem crisp_dynamic_inconsistency_upper {n r k m : ℕ} (hk : 2 ≤ k)
     V_ex h dp - V_alpha h dp π ≤ max (1 - α) (1 - 1 / (k : ℝ)) := by
   sorry
 
-/-- Part 1.1 Sharpness: for every `k ≥ 2`, `α ∈ [0, 1]`, and `ε > 0`, there is a crisp
-strict-preference witness achieving `V_blind - V_α ≥ max (1 - α) (1 - 1 / k) - ε`. -/
+/-- Part 1.1 Sharpness: for every `k ≥ 2`, `α ∈ [0, 1]`, and `ε > 0`, there is a crisp strict-preference
+witness among listed acts achieving `V_blind - V_α ≥ max (1 - α) (1 - 1 / k) - ε`. -/
 theorem crisp_dynamic_inconsistency_sharp {k : ℕ} (hk : 2 ≤ k)
     {α : ℝ} (hα0 : 0 ≤ α) (hα1 : α ≤ 1) {ε : ℝ} (hε : 0 < ε) :
     ∃ (n r m : ℕ) (h : BasicInfra n r) (dp : DecisionProblem n k m)
@@ -384,7 +384,7 @@ theorem unified_scaleL_upper {n r r' k m : ℕ} (hk : 2 ≤ k)
         ((((k : ℝ) - 1) / (k : ℝ)) * L)) := by
   sorry
 
-/-- Part 2 Sharpness: unified scale-`L` strict-preference witness achieving within `ε` of
+/-- Part 2 Sharpness: unified scale-`L` strict-preference witness among listed acts achieving within `ε` of
 `min 1 (max ((k * (1 - α) + α * (k - 1) * (L - 1)) / (k - (k - 1) * α)) (((k - 1) / k) * L))`. -/
 theorem unified_scaleL_sharp {k : ℕ} (hk : 2 ≤ k)
     {α L : ℝ} (hα0 : 0 ≤ α) (hα1 : α ≤ 1) (hL : 1 ≤ L) {ε : ℝ} (hε : 0 < ε) :
@@ -595,8 +595,8 @@ theorem alpha_zero_scale_drop_and_attainment :
 /-- Part 4.2: Exact Post-Update Conservation Law, Upper Bound, and Sharpness across arbitrary
 `t ≥ 1` sequential updates (`SeqUpdate`) from a crisp credal set. The compared sharpness clause
 quantifies `n, r, m` existentially; for each `ε > 0`, the proof construction provides a
-`(3k + 1)`-state strict-preference witness whose gap `V_blind - V_α` comes within `ε` of the
-post-update supremum `min 1 ((k - 1) / (k * α))`. -/
+`(3k + 1)`-state strict-preference witness among listed acts whose gap `V_blind - V_α` comes within `ε`
+of the post-update supremum `min 1 ((k - 1) / (k * α))`. -/
 theorem post_update_conservation_and_inconsistency {k t : ℕ} (hk : 2 ≤ k) (ht : 1 ≤ t)
     {α : ℝ} (hα0 : 0 < α) (hα1 : α ≤ 1) :
     (∀ {n r : ℕ} (h : BasicInfra n r) (_ : IsCrisp h) (F : Fin t → Finset (Fin n))

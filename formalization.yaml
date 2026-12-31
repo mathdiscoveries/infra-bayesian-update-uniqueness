@@ -30,16 +30,16 @@ sources:
     id: "https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory"
     type: other
     location: "https://www.lesswrong.com/posts/YAa4qcMyoucRS2Ykr/basic-inframeasure-theory"
-    relationship: background
-    note: "27 August 2020. Primary text checked at Definition 11, Proposition 15 and Corollaries 2–3. Composition with a fixed continuation yields the intersection rule for clopen events. Theorem 16 tracks widths and indexed rows in finite spaces."
+    relationship: adapts
+    note: "27 August 2020. Primary text checked at Definition 11, Proposition 15 and Corollaries 2–3. Composition with a fixed continuation yields the intersection rule for clopen events. update_commutes_rows_and_eval (Theorem 16) adapts this rule to finite spaces, for a fixed unit-range g and positive intersection width, and adds positivity of the other widths and equality of indexed rows. seqUpdate_eq_interEvents (Lemma 17) extends it to valid runs of t >= 0 steps."
   - title: "Less Basic Inframeasure Theory"
     authors:
       - "Diffractor"
     id: "https://www.lesswrong.com/posts/idP5E5XhJGh9T5Yq9/less-basic-inframeasure-theory"
     type: other
     location: "https://www.lesswrong.com/posts/idP5E5XhJGh9T5Yq9/less-basic-inframeasure-theory"
-    relationship: background
-    note: "16 December 2020. Primary text checked at Definition 7 and the ensuing discussion. Diffractor identifies preservation of cohomogeneity for g = 1 on minimal points. Theorem 21 treats necessity and preservation for indexed rows and for equivalent representations on the utility cube. The quantitative loss bounds are separate."
+    relationship: adapts
+    note: "16 December 2020. Primary text checked at Definition 7 and the ensuing discussion. Diffractor identifies preservation of cohomogeneity for g = 1 on minimal points. kosoy_one_padded_uniqueness (Theorem 21) adapts this. Its sufficiency direction, by update_one_preserves_isUnitScale, is preservation of unit scale at g = 1 in every indexed row of a finite family. Theorem 21 adds that g = 1 is necessary among unit-range continuations for n >= 2, both for indexed rows and for equivalent representations on the utility cube. The quantitative loss bounds are separate."
   - title: "Regret Bounds for Robust Online Decision Making"
     authors:
       - "Alexander Appel"
@@ -109,8 +109,8 @@ sources:
     id: "https://doi.org/10.1007/s11238-014-9471-y"
     type: paper
     location: "https://arxiv.org/abs/1302.5681"
-    relationship: background
-    note: "Theory and Decision 79(3) (2015), 415-450, doi:10.1007/s11238-014-9471-y, arXiv:1302.5681 (full text of open-access preprint arXiv:1302.5681v1 read directly, Section 2 and Proposition 1). Proves order independence and intersection reduction for likelihood updating of weighted probability sets, matching the unit-scale g = 1 special case on [0,1]^n (up to dropping zero-weight priors and merging identical posteriors); update_commutes_rows_and_eval and seqUpdate_eq_interEvents extend this to indexed row-level equality on all real gambles for general scale-L a-measures and arbitrary fixed unit-range g."
+    relationship: adapts
+    note: "Theory and Decision 79(3) (2015), 415-450, doi:10.1007/s11238-014-9471-y, arXiv:1302.5681 (full text of open-access preprint arXiv:1302.5681v1 read directly, Section 2 and Proposition 1). Proposition 1 proves order independence and intersection reduction for likelihood updating of weighted probability sets, matching the unit-scale g = 1 special case on [0,1]^n (up to dropping zero-weight priors and merging identical posteriors). update_commutes_rows_and_eval (Theorem 16) and seqUpdate_eq_interEvents (Lemma 17) adapt and extend this to equality of indexed rows, and of values on all real gambles, for finite basic infradistributions of any scale and any fixed unit-range g, when the intersection has positive width."
   - title: "Minimizing Regret in Dynamic Decision Problems"
     authors:
       - "Joseph Y. Halpern"

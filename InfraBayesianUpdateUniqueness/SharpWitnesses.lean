@@ -540,8 +540,8 @@ lemma alpha_zero_crisp_sharp {k : ℕ} (hk : 2 ≤ k) {ε : ℝ} (hε : 0 < ε) 
     linarith
   exact ⟨3 * k, k + 1, 2, h, dp, hD, fun _ => 0, hcrisp, hpref, by linarith⟩
 
-/-- Part 1.1 Sharpness: for every `k ≥ 2`, `α ∈ [0, 1]`, and `ε > 0`, there is a crisp
-strict-preference witness achieving `V_blind - V_α ≥ max (1 - α) (1 - 1 / k) - ε`. -/
+/-- Part 1.1 Sharpness: for every `k ≥ 2`, `α ∈ [0, 1]`, and `ε > 0`, there is a crisp strict-preference
+witness among listed acts achieving `V_blind - V_α ≥ max (1 - α) (1 - 1 / k) - ε`. -/
 theorem crisp_dynamic_inconsistency_sharp {k : ℕ} (hk : 2 ≤ k)
     {α : ℝ} (hα0 : 0 ≤ α) (hα1 : α ≤ 1) {ε : ℝ} (hε : 0 < ε) :
     ∃ (n r m : ℕ) (h : BasicInfra n r) (dp : DecisionProblem n k m)
@@ -664,7 +664,7 @@ theorem crisp_dynamic_inconsistency_sharp {k : ℕ} (hk : 2 ≤ k)
       rw [max_eq_right hbranch.le]
       exact ⟨3 * k, k + 1, 2, h, dp, hD, fun _ => 0, hcrisp, hpref, by linarith⟩
 
-/-- Part 2 Sharpness: unified scale-`L` strict-preference witness achieving within `ε` of
+/-- Part 2 Sharpness: unified scale-`L` strict-preference witness among listed acts achieving within `ε` of
 `min 1 (max ((k * (1 - α) + α * (k - 1) * (L - 1)) / (k - (k - 1) * α)) (((k - 1) / k) * L))`. -/
 theorem unified_scaleL_sharp {k : ℕ} (hk : 2 ≤ k)
     {α L : ℝ} (hα0 : 0 ≤ α) (hα1 : α ≤ 1) (hL : 1 ≤ L) {ε : ℝ} (hε : 0 < ε) :
@@ -1111,9 +1111,11 @@ lemma sum_fourK {k : ℕ} (F : Fin (4 * k) → ℝ) :
       (∑ j : Fin k, F (fourKEquiv k (3, j))) := by
   rw [← Equiv.sum_comp (fourKEquiv k), Fintype.sum_prod_type, Fin.sum_univ_four]
 
-/-- Part 1.2: Simultaneous total collapse (`V_blind - V ≥ 1 - ε`) of BOTH Walley's GBR and
-Gilboa-Schmeidler's MLU on a single `4k`-state crisp credal set with strictly positive
-`p(E_j) > 0` for all priors and cells and strict conditional preference in every cell. -/
+/-- Part 1.2: Existence of a finite crisp credal set, finite nonempty action menu, and
+deterministic policy achieving simultaneous total collapse (`V_blind - V ≥ 1 - ε`) of BOTH
+Walley's GBR and Gilboa-Schmeidler's MLU with strictly positive `p(E_j) > 0` for all priors and
+cells and strict conditional preference in every cell. The theorem quantifies `n, r, m`
+existentially; the proof constructs a `4k`-state, `2`-act witness. -/
 theorem gbr_and_mlu_total_collapse {k : ℕ} (hk : 2 ≤ k) {ε : ℝ} (hε : 0 < ε) :
     ∃ (n r m : ℕ) (h : BasicInfra n r) (dp : DecisionProblem n k m)
       (π : Fin k → Fin m),
@@ -1455,11 +1457,12 @@ theorem gbr_and_mlu_total_collapse {k : ℕ} (hk : 2 ≤ k) {ε : ℝ} (hε : 0 
       (Finset.mem_univ (1 : Fin 2)))
   exact ⟨4 * k, 1 + (k + k), 2, h, dp, fun _ => 0, hcrisp, hpos_mass, hgbr, hmlu, by linarith⟩
 
-/-! ### Part 4.2: Exact Post-Update Conservation, Upper Bound, and `(3k + 1)`-State Sharpness -/
+/-! ### Part 4.2: Exact Post-Update Conservation, Upper Bound, and Sharpness (`(3k + 1)`-State Crisp Family) -/
 
-/-- Part 4.2 Sharpness Witness: `(3k + 1)`-state crisp credal set and `t`-step history `F`
+/-- Part 4.2 Sharpness Witness: existence of a finite crisp credal set and `t`-step history `F`
 achieving `V_blind - V_α ≥ min 1 ((k - 1) / (k * α)) - ε` under strict conditional preference
-after updating on `⋂_s F_s`. -/
+after updating on `⋂_s F_s` (quantifying `n, r, m` existentially; the proof constructs a
+`(3k + 1)`-state witness). -/
 lemma post_update_inconsistency_sharp {k t : ℕ} (hk : 2 ≤ k) (ht : 1 ≤ t)
     {α : ℝ} (hα0 : 0 < α) (hα1 : α ≤ 1) {ε : ℝ} (hε : 0 < ε) :
     ∃ (n r m : ℕ) (h : BasicInfra n r) (F : Fin t → Finset (Fin n))
@@ -1823,8 +1826,9 @@ lemma post_update_inconsistency_sharp {k t : ℕ} (hk : 2 ≤ k) (ht : 1 ≤ t)
       (Finset.mem_univ (1 : Fin 2)))
   exact ⟨3 * k + 1, k + 2, 2, h, F, hDF, dp, hD_cells, fun _ => 0, hcrisp, hpref, by linarith⟩
 
-/-- Part 4.2: Exact Post-Update Conservation Law, Upper Bound, and `(3k + 1)`-State Sharpness
-across arbitrary `t ≥ 1` sequential updates (`SeqUpdate`) from a crisp credal set. -/
+/-- Part 4.2: Exact Post-Update Conservation Law, Upper Bound, and Sharpness across arbitrary
+`t ≥ 1` sequential updates (`SeqUpdate`) from a crisp credal set (the sharpness clause quantifies
+`n, r, m` existentially; the proof constructs a `(3k + 1)`-state witness). -/
 theorem post_update_conservation_and_inconsistency {k t : ℕ} (hk : 2 ≤ k) (ht : 1 ≤ t)
     {α : ℝ} (hα0 : 0 < α) (hα1 : α ≤ 1) :
     (∀ {n r : ℕ} (h : BasicInfra n r) (_ : IsCrisp h) (F : Fin t → Finset (Fin n))

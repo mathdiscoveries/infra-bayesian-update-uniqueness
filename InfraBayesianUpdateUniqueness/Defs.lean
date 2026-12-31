@@ -15,7 +15,7 @@ public import Mathlib.Basic.Real.Basic
 
 Finite-space `a`-measures, finite basic infradistributions, counterfactual `g`-updates
 (including constant-continuation `alpha`-updates), finite decision problems with `k`-cell
-signal partitions, ex-ante (`V_ex`), blind (`V_blind`), and updated (`V_alpha`) values,
+signal partitions, ex-ante (`V_ex`), blind (`V_blind`), and ex-ante policy (`V_alpha`) values,
 strict conditional preference, Walley's Generalized Bayes Rule (`gbrEval`), and
 Gilboa-Schmeidler's Maximum Likelihood Updating (`mluEval`).
 
@@ -95,13 +95,13 @@ def IsUnitScale {n r : ℕ} (h : BasicInfra n r) : Prop :=
 def glue {n : ℕ} (E : Finset (Fin n)) (f g : Fin n → ℝ) : Fin n → ℝ :=
   fun i => if i ∈ E then f i else g i
 
-/-- Lower probability `inf_{idx} m_idx(F)` of an event `F ⊆ Fin n`. -/
+/-- Minimum row mass `min_{idx} m_idx(F)` of `F ⊆ Fin n`, the lower probability on crisp inputs. -/
 noncomputable def lowerEventProb {n r : ℕ} (h : BasicInfra n r)
     (F : Finset (Fin n)) : ℝ :=
   Finset.univ.inf' (Finset.univ_nonempty_iff.mpr ⟨⟨0, h.rows_pos⟩⟩)
     (fun idx => eventMass (h.rows idx) F)
 
-/-- Upper probability `sup_{idx} m_idx(F)` of an event `F ⊆ Fin n`. -/
+/-- Maximum row mass `max_{idx} m_idx(F)` of `F ⊆ Fin n`, the upper probability on crisp inputs. -/
 noncomputable def upperEventProb {n r : ℕ} (h : BasicInfra n r)
     (F : Finset (Fin n)) : ℝ :=
   Finset.univ.sup' (Finset.univ_nonempty_iff.mpr ⟨⟨0, h.rows_pos⟩⟩)
@@ -298,8 +298,8 @@ def IsCondOpt {n r k m : ℕ} (h : BasicInfra n r) (dp : DecisionProblem n k m)
     eval (update h (dp.event j) (fun _ => α) (hD j)) (dp.util a) ≤
       eval (update h (dp.event j) (fun _ => α) (hD j)) (dp.util (π j))
 
-/-- Strict conditional preference for policy `π` under `α`-updating in every cell `E_j`:
-`π j` is the unique strict maximizer of `a ↦ h|_{E_j}^{(α)}(u(a))`. -/
+/-- Strict conditional preference among listed acts for policy `π` under `α`-updating in every
+cell `E_j`: `π j` is the unique strict maximizer of `a ↦ h|_{E_j}^{(α)}(u(a))` over the menu. -/
 def StrictCondPref {n r k m : ℕ} (h : BasicInfra n r) (dp : DecisionProblem n k m)
     (α : ℝ) (hD : ∀ j, 0 < updateWidth h (dp.event j) (fun _ => α))
     (π : Fin k → Fin m) : Prop :=
@@ -307,21 +307,21 @@ def StrictCondPref {n r k m : ℕ} (h : BasicInfra n r) (dp : DecisionProblem n 
     eval (update h (dp.event j) (fun _ => α) (hD j)) (dp.util a) <
       eval (update h (dp.event j) (fun _ => α) (hD j)) (dp.util (π j))
 
-/-- Standard Bayesian conditional expectation `(∑_{i ∈ E} m i * f i) / (∑_{i ∈ E} m i)`
-of a gamble `f` given event `E` under `a`-measure `μ`. -/
+/-- Event-weighted sum `∑_{i ∈ E} m i * f i` divided by the event mass `∑_{i ∈ E} m i`. This is a
+Bayesian conditional expectation for probability weights with positive event mass. -/
 noncomputable def condExp {n : ℕ} (μ : AMeasure n) (E : Finset (Fin n))
     (f : Fin n → ℝ) : ℝ :=
   (∑ i ∈ E, μ.m i * f i) / eventMass μ E
 
-/-- Walley's Generalized Bayes Rule (Full Bayesian Updating) on a finite generating set:
-minimum of Bayesian conditional expectations across all rows. -/
+/-- Minimum of `condExp` over all rows. For crisp inputs with every row assigning `E` positive mass,
+this is the minimum Bayesian conditional expectation over the rows, Walley's GBR. -/
 noncomputable def gbrEval {n r : ℕ} (h : BasicInfra n r)
     (E : Finset (Fin n)) (f : Fin n → ℝ) : ℝ :=
   Finset.univ.inf' (Finset.univ_nonempty_iff.mpr ⟨⟨0, h.rows_pos⟩⟩)
     (fun idx => condExp (h.rows idx) E f)
 
-/-- Gilboa-Schmeidler's Maximum Likelihood Updating (MLU) on a finite generating set:
-minimum of Bayesian conditional expectations over rows maximizing `m(E)`. -/
+/-- Minimum of `condExp` over the rows maximizing `m(E)`. For crisp inputs with positive maximum event
+mass, this is the minimum over the likelihood-maximizing rows, Gilboa-Schmeidler's MLU. -/
 noncomputable def mluEval {n r : ℕ} (h : BasicInfra n r)
     (E : Finset (Fin n)) (f : Fin n → ℝ) : ℝ :=
   (Finset.univ.filter (fun idx => eventMass (h.rows idx) E = upperEventProb h E)).inf'

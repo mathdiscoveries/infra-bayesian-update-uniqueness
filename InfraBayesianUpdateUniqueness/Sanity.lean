@@ -29,7 +29,8 @@ open InfraBayesianUpdateUniqueness
 
 /-! ### Reusable concrete fixtures -/
 
-/-- Uniform point-mass crisp infradistribution on `Fin 2`: `p = (1/2, 1/2)`, `b = 0`. -/
+/-- Single-row crisp infradistribution on `Fin 2` with uniform probability vector `(1/2, 1/2)`
+and zero offset. -/
 noncomputable def uniformTwo : BasicInfra 2 1 where
   rows := fun _ => ⟨![1 / 2, 1 / 2], 0⟩
   rows_pos := Nat.zero_lt_one

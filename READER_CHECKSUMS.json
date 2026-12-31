@@ -20,12 +20,12 @@
     },
     {
       "path": "Challenge.lean",
-      "source_sha256": "b5ed82119e731d3ab111bd91543e02ebaf81a01e6d26cfc74b602655028550e3",
+      "source_sha256": "af2b4d2a6b367fd49827808c59c0b911720a703736f46f972b75a715e8070149",
       "source_lines": 661,
-      "reader_sha256": "b5ed82119e731d3ab111bd91543e02ebaf81a01e6d26cfc74b602655028550e3",
+      "reader_sha256": "af2b4d2a6b367fd49827808c59c0b911720a703736f46f972b75a715e8070149",
       "reader_lines": 661,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "692cb69c7d4efad4dda11add935c2d7adc1d496b67a1943adcdceac2b95b1f95",
+      "dossier_sha256": "b5ed82119e731d3ab111bd91543e02ebaf81a01e6d26cfc74b602655028550e3",
       "dossier_code_sha256": "bee79a02309723e6f1a0308021929ef6d82327a77abe6d40f6ff520082f55555",
       "dossier_doc_slots": [
         [
@@ -283,6 +283,428 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "b5ed82119e731d3ab111bd91543e02ebaf81a01e6d26cfc74b602655028550e3",
+        "692cb69c7d4efad4dda11add935c2d7adc1d496b67a1943adcdceac2b95b1f95"
+      ]
+    },
+    {
+      "path": "InfraBayesianUpdateUniqueness/Defs.lean",
+      "source_sha256": "26f085d8085278f0179b3de17a9481ca036207f6ccecbe8d1c0e8322ffef40c0",
+      "source_lines": 334,
+      "reader_sha256": "26f085d8085278f0179b3de17a9481ca036207f6ccecbe8d1c0e8322ffef40c0",
+      "reader_lines": 334,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "dfcc8fe5630ccdfc70b13d471bacc39698bf87aa0a23642795b12f61f7280f5d",
+      "dossier_code_sha256": "7800b816b4123999c1baf068bac17621aee048c0bc1ea00f67bc493377b24492",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          190,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          218,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          225,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "InfraBayesianUpdateUniqueness/Sanity.lean",
+      "source_sha256": "568be43a85d05f50b26f634b27937ae346e80623776a98e23f1876f68978cf46",
+      "source_lines": 553,
+      "reader_sha256": "568be43a85d05f50b26f634b27937ae346e80623776a98e23f1876f68978cf46",
+      "reader_lines": 553,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "37a097ba9d157efe1852c7e22687b1b65c253c8cb5331988879a13d6c7cecae6",
+      "dossier_code_sha256": "e5337b0581cfc985aa6b1ae96b2249c85dcf046a580c31b0259a0dc106e57d65",
+      "dossier_doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "mod_doc"
+        ],
+        [
+          263,
+          false,
+          "mod_doc"
+        ],
+        [
+          372,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "InfraBayesianUpdateUniqueness/ScaleAndPostUpdate.lean",
+      "source_sha256": "0bba87b2666cefd8b92caa3abe50e0b7a515cc38875af440be9ada648bbd4f0a",
+      "source_lines": 1099,
+      "reader_sha256": "0bba87b2666cefd8b92caa3abe50e0b7a515cc38875af440be9ada648bbd4f0a",
+      "reader_lines": 1099,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "32eaf9f206ad62a3688580511bca735af45949a4d78517b91576a52fd0be821c",
+      "dossier_code_sha256": "ceaa2441b00b2fe5d0d6798963bb6a07c866dc46e8a3e0ffd737a5d7cfd98274",
+      "dossier_doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          271,
+          false,
+          "mod_doc"
+        ],
+        [
+          271,
+          false,
+          "decl_doc"
+        ],
+        [
+          484,
+          false,
+          "mod_doc"
+        ],
+        [
+          502,
+          false,
+          "decl_doc"
+        ],
+        [
+          669,
+          false,
+          "decl_doc"
+        ],
+        [
+          824,
+          false,
+          "decl_doc"
+        ],
+        [
+          934,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "InfraBayesianUpdateUniqueness/SharpWitnesses.lean",
+      "source_sha256": "8cffc9a6b7738c40d25598e10c8065047dfa3894636da1a61910f73898be1e85",
+      "source_lines": 2076,
+      "reader_sha256": "8cffc9a6b7738c40d25598e10c8065047dfa3894636da1a61910f73898be1e85",
+      "reader_lines": 2076,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "0871269d0ae4da87391454e3ec83593b4bd2c0044736bb966e5616d289229a52",
+      "dossier_code_sha256": "2b1865bf82a7a3d8ef7013673387368352a57e2cf2e4bc4850c12130ade5ce68",
+      "dossier_doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "mod_doc"
+        ],
+        [
+          43,
+          false,
+          "mod_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          233,
+          false,
+          "decl_doc"
+        ],
+        [
+          388,
+          false,
+          "decl_doc"
+        ],
+        [
+          487,
+          false,
+          "decl_doc"
+        ],
+        [
+          608,
+          false,
+          "decl_doc"
+        ],
+        [
+          834,
+          false,
+          "mod_doc"
+        ],
+        [
+          834,
+          false,
+          "decl_doc"
+        ],
+        [
+          868,
+          false,
+          "decl_doc"
+        ],
+        [
+          988,
+          false,
+          "decl_doc"
+        ],
+        [
+          1020,
+          false,
+          "mod_doc"
+        ],
+        [
+          1020,
+          false,
+          "decl_doc"
+        ],
+        [
+          1022,
+          false,
+          "decl_doc"
+        ],
+        [
+          1031,
+          false,
+          "decl_doc"
+        ],
+        [
+          1366,
+          false,
+          "mod_doc"
+        ],
+        [
+          1366,
+          false,
+          "decl_doc"
+        ],
+        [
+          1718,
+          false,
+          "decl_doc"
+        ],
+        [
+          1761,
+          false,
+          "decl_doc"
+        ],
+        [
+          1870,
+          false,
+          "decl_doc"
+        ]
       ]
     },
     {
@@ -304,33 +726,33 @@
     },
     {
       "path": "InfraBayesianUpdateUniqueness/fidelity.json",
-      "source_sha256": "ca1817c84d0a77652752c2ebe16a44673e497923a3d7e5c8cbdcfc9c689d60e0",
-      "source_lines": 1177,
-      "reader_sha256": "0d34aaa6c3cfbd6c907b42a4daae2efe74203cf5be57aadf2b594c9b5a564a7b",
-      "reader_lines": 1026,
-      "summary": "standalone reader metadata export; shipped source digests recomputed"
+      "source_sha256": "4f042bdf57f6a6b3844056014765a3c01d3eb628278f81e1561d5f0ae4513a02",
+      "source_lines": 769,
+      "reader_sha256": "3e28315afd098d7d21a6137cf97273ca1f1d8ab14a9b3c3abde1f32a9c3979eb",
+      "reader_lines": 728,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "InfraBayesianUpdateUniqueness/receipt.json",
-      "source_sha256": "42619d5aebd2922426787901b7553003f0db7587f6bc944ddece65def6ca1d20",
-      "source_lines": 3170,
-      "reader_sha256": "007768e17810dbad7f595bed3f5e3f339707660f9b701c133d88064c9facf488",
+      "source_sha256": "c366ec03344c054eb51f845ba933370f56c5dd14a4cf718bfb1e35a555db32aa",
+      "source_lines": 3191,
+      "reader_sha256": "186283adb9f8e6fb18ed6aabc630f7e3fb67ed8f574c6e1a627f788a2a65e9e4",
       "reader_lines": 2725,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "badf08a75f13ef038ca99a0163867e12e09db9dde9c47a2ee37c438521638efa",
+      "source_sha256": "38524f0d54d5fa2f2bd4a45a6584c3ea979c5ca54ca8d7c1ff8e3b317a5e864a",
       "source_lines": 87,
-      "reader_sha256": "c80e6a18a66b9196612d287b6bc8539a17618516d2a2837eb6b95ee72e7ea6ff",
+      "reader_sha256": "b0227c60007e6f25a1a98d752bac0db42ba74c243e44c277eb7531fcfd197217",
       "reader_lines": 89,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "a84eb065bc9b7642ec8a097b756893f60343a1ebab71dbe642f7f7b50b2d8523",
+      "source_sha256": "548a99c40e9018457deff380dfd3dc5c320e24b60b63e6a2b09bb1b8b7a66b82",
       "source_lines": 329,
-      "reader_sha256": "3aaf2b2c2a441f764b43510532dc8bb945ac5586c3f207cfe574ec95882aba62",
+      "reader_sha256": "ac453104d5749f04af89095690423d40bb4772b748afb6f715a854a7e473016c",
       "reader_lines": 329,
       "summary": "standalone reader metadata export"
     }
