@@ -1,4 +1,4 @@
-# InfraBayesianUpdateUniqueness (Lean 4)
+# Dynamic-inconsistency phase transitions, post-update collapse, and uniqueness of the one-padded update (Lean 4)
 
 > Generated and machine-checked by AI systems. No human mathematician has yet refereed the proof.
 

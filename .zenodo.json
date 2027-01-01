@@ -5,7 +5,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "Exact Dynamic-Inconsistency Phase Transitions, Post-Update Collapse, and Scale-Invariance Uniqueness of the One-Padded Infra-Bayesian Update",
+  "title": "Dynamic-inconsistency phase transitions, post-update collapse, and uniqueness of the one-padded update",
   "description": "For finite basic infradistributions, alpha in [0,1], k>=2 cells, finite nonempty menus, deterministic policies, [0,1] utilities, and positive cell widths, we prove finite suprema of dynamic-inconsistency loss (ex-ante minus policy value). On crisp credal sets, conditionally optimal policies lose <=max(1-alpha,1-1/k), sharp within epsilon>0 under strict preference among listed acts; Generalized Bayes and Maximum Likelihood updating lose >=1-epsilon on one crisp set with positive cell mass per prior. Under scale-L representations, L>=1, loss is <=min(1,max((k(1-alpha)+alpha(k-1)(L-1))/(k-(k-1)alpha),((k-1)/k)L)), tight within epsilon>0, crossing at k/(2k-1) for L<k/(k-1) and hitting 1 at alpha=1 if and only if L>=k/(k-1). Fixed unit-range g-updating commutes under positive intersection width and equates t>=0 sequential runs with intersection updates on real gambles. After t>=1 valid sequential alpha-updates from crisp starts, alpha in (0,1], conservation gives min(1,(k-1)/(k alpha)). Unit-range g=1 uniquely closes unit-scale models, row/intrinsic, n>=2; alpha=1 uniquely joins closure, zero separation, and unit-scale 1-1/k protection, t>=0. Fourteen main and four supporting results are Lean 4 checked. Companion archive page: https://mathdiscoveries.org/results/infra-bayesian-update-uniqueness",
   "upload_type": "software",
   "access_right": "open",

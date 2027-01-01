@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Exact Dynamic-Inconsistency Phase Transitions, Post-Update Collapse, and Scale-Invariance Uniqueness of the One-Padded Infra-Bayesian Update"
+  name: "Dynamic-inconsistency phase transitions, post-update collapse, and uniqueness of the one-padded update"
   description: "Dynamic-inconsistency loss is the best precommitted policy's ex-ante value minus a conditionally optimal policy's. For fixed k>= 2 cells, \\alpha in [0,1] and L>= 1, we find its suprema over finite basic infradistributions and menus, deterministic policies, [0,1] utilities, and positive cell widths. Crisp credal sets give supremum max(1-\\alpha,1-1/k); Generalized Bayes and Maximum Likelihood lose at least 1-\\varepsilon, for any \\varepsilon>0, on one crisp set with positive cell masses. Scale-L representations give supremum min(1,max((k(1-\\alpha)+\\alpha(k-1)(L-1))/(k-(k-1)\\alpha),((k-1)/k)L)), crossing at k/(2k-1) for L<k/(k-1), reaching 1 at \\alpha=1 exactly when L>= k/(k-1). Fixed unit-range off-event g-updating commutes under positive intersection width; valid t>= 0 histories equal intersection updates. After t>= 1 valid \\alpha-updates from crisp starts (\\alpha in (0,1]), conservation gives supremum min(1,(k-1)/(k\\alpha)). Only g= 1 preserves unit scale (n>= 2), for updated rows and up to equivalent representation; only \\alpha=1 jointly preserves this, zero crisp-versus-unit-scale separation, and loss at most 1-1/k across valid unit-scale histories. Lean 4 verifies fourteen main and four supporting results. Companion archive page: https://mathdiscoveries.org/results/infra-bayesian-update-uniqueness"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["91B06", "60A86", "91B16"]
 
 sources:
-  - title: "Exact Dynamic-Inconsistency Phase Transitions, Post-Update Collapse, and Scale-Invariance Uniqueness of the One-Padded Infra-Bayesian Update"
+  - title: "Dynamic-inconsistency phase transitions, post-update collapse, and uniqueness of the one-padded update"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25515315"
