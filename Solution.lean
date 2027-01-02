@@ -8,7 +8,7 @@ module
 public import InfraBayesianUpdateUniqueness
 
 /-!
-# Palomar Solution: Exact Dynamic-Inconsistency Phase Transitions, Post-Update Collapse, and Scale-Invariance Uniqueness of the One-Padded Infra-Bayesian Update
+# Palomar Solution: Dynamic-inconsistency phase transitions, post-update collapse, and uniqueness of the one-padded update
 
 Re-exports the definitions of `InfraBayesianUpdateUniqueness/Defs.lean` and all 18 proved
 theorems matching `Challenge.lean` and `comparator.json`:

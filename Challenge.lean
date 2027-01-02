@@ -11,7 +11,7 @@ public import Mathlib.Data.Finset.Lattice.Fold
 public import Mathlib.Basic.Real.Basic
 
 /-!
-# Palomar Challenge: Exact Dynamic-Inconsistency Phase Transitions, Post-Update Collapse, and Scale-Invariance Uniqueness of the One-Padded Infra-Bayesian Update
+# Palomar Challenge: Dynamic-inconsistency phase transitions, post-update collapse, and uniqueness of the one-padded update
 
 Definitions verbatim as in `InfraBayesianUpdateUniqueness/Defs.lean`; 18 compared theorems
 matched by `Solution.lean` via `comparator.json`.

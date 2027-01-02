@@ -156,7 +156,7 @@ sources:
     type: paper
     location: "https://doi.org/10.1016/j.jmateco.2007.04.005"
     relationship: background
-    note: "Journal of Mathematical Economics 43 (2007), 888-899, Zbl 1193.91053 (zbMATH and Crossref metadata read; paywalled full text unread). Consequentialism and coherence characterization of full Bayesian updating for Choquet capacities."
+    note: "Journal of Mathematical Economics 43 (2007), 888-899, Zbl 1193.91053 (zbMATH and Crossref metadata read; paywalled full text unread). Eichberger, Grant and Kelsey proposed a characterization of full Bayesian updating for capacities. Horie (2013) gives a counterexample to unrestricted conditional certainty equivalence consistency and a relaxed axiom."
   - title: "Relative Maximum Likelihood Updating of Ambiguous Beliefs"
     authors:
       - "Xiaoyu Cheng"
